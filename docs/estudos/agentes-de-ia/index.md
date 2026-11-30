@@ -5,6 +5,7 @@ Como agentes de IA (coding agents e agentes de decisão em geral) são construí
 ## Conteúdo
 
 - [Harness e Pi](harness-e-pi.md) — o que é um harness, e o Pi (pi.dev) como estudo de caso de harness minimalista.
+- [Engenharia de harness: estudo de onze sistemas](engenharia-de-harness-onze-sistemas.md) — análise de código-fonte de onze coding agents (Claude Code, Codex, Aider, Pi etc.): sete subsistemas, 29 padrões, as duas ausências (frameworks e RAG) e 18 recomendações.
 - [Otimização de tokens e roteamento de modelos](otimizacao-tokens-roteamento.md) — o caso Portal/Spotify, roteamento nativo no Claude Code e o padrão "codebase wiki".
 - [Portal by Spotify: 90% menos tokens](portal-spotify-shunt.md) — estudo detalhado do artigo do Spotify: modos, hooks do plugin shunt, scripts, lições e limites.
 - [Fine-tuning agêntico: a abordagem da Meta](fine-tuning-agentico-meta.md) — "aprender" sem retreinar pesos, via edição validada de arquivos de conhecimento/procedimento.
@@ -12,5 +13,5 @@ Como agentes de IA (coding agents e agentes de decisão em geral) são construí
 - [Dreaming e memória de agentes (Lamis Mukta)](dreaming-memoria-agentes.md) — da memória dentro da sessão ao "dreaming" fora dela: primitivas de contexto, guardrails de produção e a API oficial.
 - [Camada de critério: julgamento humano para agentes](camada-de-criterio.md) — um arquivo de critério por orquestrador, agente e skill, a ordem das decisões e como medir o ganho com casos reservados.
 
-!!! note "Por que esses sete estão juntos"
+!!! note "Por que esses oito estão juntos"
     Todos tratam do mesmo problema de fundo — como fazer um agente de IA raciocinar bem sem desperdiçar tempo/dinheiro/contexto em trabalho que não precisa do modelo mais caro/forte. Harness é a infraestrutura geral; roteamento de tokens é a otimização de custo tático; fine-tuning agêntico da Meta é a otimização de qualidade/conhecimento ao longo do tempo; Jev é um modelo inteiro desenhado só para a parte de "decisão/roteamento" desse ciclo. Dreaming e memória tratam de como o agente acumula aprendizado entre sessões, e a camada de critério, de como ele herda o julgamento de um especialista, ambos sem trocar o modelo.

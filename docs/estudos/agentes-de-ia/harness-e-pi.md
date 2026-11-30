@@ -78,3 +78,6 @@ O núcleo do Pi é deliberadamente "burro": apenas **quatro ferramentas** — `r
 | Filosofia | "Você constrói os próprios limites" | "Você customiza dentro de limites definidos" |
 
 É basicamente o oposto filosófico: o Pi dá um núcleo mínimo e deixa por conta do usuário construir/instalar o resto; o Claude Code já vem com bastante orquestração pronta (sandbox, permissões, sub-agentes), e a customização acontece dentro desses limites.
+
+!!! tip "Para ir além"
+    O artigo [Engenharia de harness: estudo de onze sistemas](engenharia-de-harness-onze-sistemas.md) compara o código de onze harnesses (incluindo Pi e Claude Code) em sete subsistemas, com 29 padrões de projeto e 18 recomendações de design.
