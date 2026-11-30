@@ -1,0 +1,64 @@
+# RADIX HEAP E DIJKSTRA COM PESOS INTEIROS PEQUENOS
+
+**Capítulo 9 da revista:** *Radix Heap: Acelerando o Dijkstra com Pesos Inteiros Pequenos* (Lucas Pavanelli).
+
+**Referências aprofundadas:** Ahuja, Mehlhorn, Orlin & Tarjan (1990), *Faster algorithms for the shortest path problem*; Dial (1969), *Algorithm 360*; Costa, Castro & de Freitas (2025), *Exploring monotone priority queues for Dijkstra optimization*.
+
+## 1. O problema
+
+O Dijkstra com *binary heap* custa $O((V+E)\log V)$. Se os pesos são **inteiros pequenos** (máximo $C$), dá para explorar duas propriedades:
+
+1. A fila é **monótona**: as chaves extraídas nunca diminuem.
+2. As chaves na fila estão sempre num intervalo $[d,\,d+C]$, onde $d$ é a última chave extraída.
+
+Filas de prioridade que aproveitam isso são ditas **monotone priority queues**.
+
+## 2. Linha do tempo
+
+| Estrutura | Ano | Custo |
+|---|---|---|
+| Dial (buckets) | 1969 | $O(E+VC)$ |
+| Radix heap (Ahuja et al.) | 1990 | $O(E+V\log C)$ |
+| Radix heap + Fibonacci (two-level) | 1990 | $O(E+V\sqrt{\log C})$ |
+
+O **Dial** usa um vetor circular de $C+1$ baldes; é ótimo se $C$ é minúsculo, mas lento ao varrer baldes vazios quando $C$ cresce.
+
+## 3. Como funciona o radix heap
+
+Guarda $\lceil\log_2(C+1)\rceil+1$ baldes. Para uma chave $x$ e a última chave mínima extraída $\text{last}$, o balde de $x$ é o índice do bit mais significativo em que $x$ e $\text{last}$ diferem:
+
+$$b(x)=\begin{cases}0 & x=\text{last}\\ \lfloor\log_2(x\oplus\text{last})\rfloor+1 & \text{caso contrário}\end{cases}$$
+
+- **push** $(x)$: coloca no balde $b(x)$ em $O(1)$.
+- **pop**: se o balde 0 está vazio, acha o primeiro balde $i>0$ não vazio, descobre o mínimo $m$ dele, define $\text{last}\leftarrow m$ e **redistribui** os elementos desse balde — cada um cai para um balde estritamente menor.
+
+!!! note "Por que o custo amortizado é $O(\log C)$"
+    Um elemento só pode mover para balde de índice menor, e há $O(\log C)$ baldes. Logo cada elemento é redistribuído no máximo $O(\log C)$ vezes, e o custo total das operações é $O(n\log C)$ para $n$ inserções.
+
+## 4. Código compacto (chaves de 32 bits)
+
+```cpp
+struct RadixHeap {
+    vector<pair<uint32_t,int>> b[33]; uint32_t last = 0; size_t sz = 0;
+    static int bk(uint32_t x, uint32_t l) { return x == l ? 0 : 32 - __builtin_clz(x ^ l); }
+    void push(uint32_t k, int v) { b[bk(k,last)].emplace_back(k,v); sz++; }
+    pair<uint32_t,int> pop() {
+        if (b[0].empty()) {
+            int i = 1; while (b[i].empty()) i++;
+            last = min_element(b[i].begin(), b[i].end())->first;
+            for (auto &p : b[i]) b[bk(p.first,last)].push_back(p);
+            b[i].clear();
+        }
+        auto r = b[0].back(); b[0].pop_back(); sz--; return r;
+    }
+};
+```
+
+No Dijkstra, use *lazy deletion*: ao extrair $(d,v)$ com $d>\text{dist}[v]$, ignore.
+
+## 5. Quando vale a pena
+
+- Pesos inteiros (ou que se discretizam) e grafos grandes ($10^6$ arestas).
+- Ganho prático típico de 2–5× sobre `priority_queue`, por ter melhor localidade de cache.
+- **Não** funciona com pesos negativos nem reais arbitrários (a monotonicidade e o limite $C$ se perdem).
+- O trabalho de Costa et al. (2025) compara empiricamente essas filas monótonas e é bom ponto de partida para decidir entre Dial, radix heap e heap binário.

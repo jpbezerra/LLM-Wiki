@@ -98,6 +98,16 @@ nav:
           - "LLM.C: GPT EM C/CUDA": estudos/llm-do-zero/llm-c-kernels.md
           - NANOCHAT: estudos/llm-do-zero/nanochat.md
           - AUTORESEARCH: estudos/llm-do-zero/autoresearch.md
+      - REVISTA MARATONA SBC (REFERÊNCIAS):
+          - estudos/maratona-sbc/index.md
+          - KMP COMO AUTÔMATO: estudos/maratona-sbc/kmp-automato.md
+          - OFFLOAD COGNITIVO E PROGRAMAÇÃO: estudos/maratona-sbc/offload-cognitivo-programacao.md
+          - HISTÓRICO UFPEL E PERFIS DE EDITORES: estudos/maratona-sbc/historico-ufpel-e-perfis.md
+          - D&C, MONGE E MEDIANAS: estudos/maratona-sbc/divisao-e-conquista-medianas.md
+          - RAIZ QUADRADA E BATCHES: estudos/maratona-sbc/raiz-quadrada-batches.md
+          - PUSH-RELABEL: estudos/maratona-sbc/push-relabel.md
+          - HARDWARE DAS SEDES: estudos/maratona-sbc/hardware-sedes-maratona.md
+          - RADIX HEAP E DIJKSTRA: estudos/maratona-sbc/radix-heap-dijkstra.md
       - OTIMIZAÇÃO DE JOINS (BANCOS DE DADOS): estudos/otimizacao-de-joins.md
       - "BEND2: TIPOS DEPENDENTES E PROVAS FORMAIS": estudos/bend2-tipos-dependentes-provas-formais.md
   - Faculdade:
