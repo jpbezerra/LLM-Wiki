@@ -2,7 +2,10 @@
 
 **Capítulo 7 da revista:** *Push-Relabel* (Bernardo Amorim, Kaio Vieira).
 
-**Referências aprofundadas:** Goldberg & Tarjan (1988), *A new approach to the maximum-flow problem*; Cheriyan & Maheshwari (1989), *Analysis of preflow push algorithms for maximum network flow*; Edmonds & Karp (1972); Dinitz (1970); implementação KACTL de Simon Lindholm (2015).
+**Referências do capítulo (5):** Goldberg & Tarjan (1988); Cheriyan & Maheshwari (1989); Edmonds & Karp (1972); Dinitz (1970); implementação KACTL de Simon Lindholm (2015).
+
+!!! note "Fonte"
+    Escrita após ler o PDF. O capítulo prova corretude e a complexidade $O(n^2m)$ do algoritmo genérico (Lemas 1–6, Teorema 1) e cita que escolher sempre o vértice ativo de **maior altura** melhora para $O(n^2\sqrt m)$ (Cheriyan–Maheshwari), com a KACTL como implementação enxuta. Notação do artigo: $n=|V|$, $m=|E|$. O restante é aprofundamento meu.
 
 ## 1. Contexto histórico: três gerações de fluxo máximo
 
@@ -10,7 +13,7 @@
 |---|---|---|
 | Edmonds–Karp (1972) | Ford–Fulkerson com caminho aumentante mais curto (BFS) | $O(VE^2)$ |
 | Dinitz (1970) | Grafo de níveis + fluxo bloqueante | $O(V^2E)$ |
-| Goldberg–Tarjan (1988) | **Preflow**: empurra fluxo localmente, sem caminhos s–t completos | $O(V^2E)$ genérico, $O(V^3)$ com FIFO, $O(V^2\sqrt E)$ com maior rótulo |
+| Goldberg–Tarjan (1988) | **Preflow**: empurra fluxo localmente, sem caminhos s–t completos | $O(V^2E)$ genérico (Teorema 1 do capítulo), $O(V^3)$ com FIFO, $O(V^2\sqrt E)$ com maior rótulo |
 
 A mudança de paradigma: os dois primeiros mantêm um **fluxo válido** e o aumentam; o push-relabel mantém um **preflow** (permite *excesso* nos vértices) e vai corrigindo até o excesso sumir.
 

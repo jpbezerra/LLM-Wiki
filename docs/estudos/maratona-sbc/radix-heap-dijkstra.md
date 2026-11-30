@@ -2,7 +2,10 @@
 
 **Capítulo 9 da revista:** *Radix Heap: Acelerando o Dijkstra com Pesos Inteiros Pequenos* (Lucas Pavanelli).
 
-**Referências aprofundadas:** Ahuja, Mehlhorn, Orlin & Tarjan (1990), *Faster algorithms for the shortest path problem*; Dial (1969), *Algorithm 360*; Costa, Castro & de Freitas (2025), *Exploring monotone priority queues for Dijkstra optimization*.
+**Referências do capítulo (3):** Ahuja, Mehlhorn, Orlin & Tarjan (1990); Costa, Castro & de Freitas (2025); Dial (1969).
+
+!!! note "Fonte"
+    Escrita após ler o PDF. Dados do capítulo: bucket de $k$ = $b+1$, onde $b$ é o bit mais significativo em que $k$ difere de $u$ (bucket 0 só para $k=u$); com $u=0$, a chave $13=1101_2$ cai no bucket 4 (faixa 8–15); 65 buckets cobrem valores de 64 bits; custo $O(m+n\log C)$. **Variante de dois níveis** (base $K=16$): $O(m+n\log C/\log\log C)$, que nos experimentos do autor supera a de um nível em quase todos os cenários. **Experimentos** (grid, sparse, dense, layered): com $C=10$ o radix vence em todas as famílias, até ~1,7× mais rápido em grafos esparsos, ~1,8× com $C=10^3$; o cruzamento está entre $10^3$ e $10^6$; regra prática: trocar quando $C\lesssim10^3$ e o grafo é grande e esparso, e manter o binary heap para $C\ge10^6$ ou grafos pequenos e densos. O código completo do autor está em github.com/pavalucas/monotone-dijkstra.
 
 ## 1. O problema
 
@@ -59,7 +62,7 @@ No Dijkstra, use *lazy deletion*: ao extrair $(d,v)$ com $d>\text{dist}[v]$, ign
 ## 5. Quando vale a pena
 
 - Pesos inteiros (ou que se discretizam) e grafos grandes ($10^6$ arestas).
-- Ganho prático típico de 2–5× sobre `priority_queue`, por ter melhor localidade de cache.
+- No benchmark do autor o ganho chegou a ~1,7–1,8× sobre o binary heap (não é um ganho de ordens de grandeza).
 - **Não** funciona com pesos negativos nem reais arbitrários (a monotonicidade e o limite $C$ se perdem).
 - O trabalho de Costa et al. (2025) compara empiricamente essas filas monótonas e é bom ponto de partida para decidir entre Dial, radix heap e heap binário.
 
@@ -72,6 +75,8 @@ Chaves inseridas com $\text{last}=0$: $5,\,9,\,3$. Em binário: $5=101$, $9=1001
 | 5 | 101 | 3 |
 | 9 | 1001 | 4 |
 | 3 | 011 | 2 |
+
+(Convenção: balde = índice do bit mais significativo + 1, como no capítulo; com $u=0$, 13 = 1101₂ cai no balde 4.)
 
 `pop`: balde 0 vazio; primeiro balde não vazio é o 2 (chave 3), logo $\text{last}=3$ e sai 3. Depois, balde 3 (chave 5): $\text{last}=5$, e o 5 é extraído. O 9 ($1001\oplus 0101=1100$) permanece no balde 4 até virar o mínimo. As chaves **nunca voltam** a um balde de índice maior, que é a base da prova.
 

@@ -1,11 +1,11 @@
 # PROGRAMAÇÃO COMPETITIVA — REFERÊNCIAS APROFUNDADAS
 
-Estudo das referências do livro *Revista Maratona SBC de Programação* (SBC/SOL, 2026): capítulos **1 a 7, 9 e 11**. O capítulo **8** (hardware das sedes) foi removido, e os capítulos **10** (*Teoria de Roles para Formar Equipes de ICPC*) e **12** (*UnB na Final Nacional 2020–2025*) ficaram de fora a pedido.
+Estudo dos capítulos da *Revista Maratona SBC de Programação* (SBC/SOL, 2026), **a partir dos PDFs**, com as referências de cada capítulo aprofundadas. Entram os capítulos **1 a 7, 9 e 11**. Os capítulos **8** (hardware das sedes), **10** (teoria de roles) e **12** (UnB) ficaram de fora a pedido.
 
 Fonte: <https://books-sol.sbc.org.br/index.php/sbc/catalog/book/212>
 
-!!! warning "Como as referências foram atribuídas"
-    O catálogo do livro publica **uma lista única** de referências, sem dizer qual vem de qual capítulo. A atribuição abaixo é **inferida pelo tema** das referências e pode ter erros; as referências claramente exclusivas dos capítulos 10 e 12 não foram tratadas. A confirmação exata exige abrir o PDF de cada capítulo.
+!!! note "Como cada página é organizada"
+    "O que o capítulo diz" segue o artigo; "Aprofundamento" é material meu a partir de conhecimento geral e está separado para não se confundir com a fonte. A página do catálogo traz uma lista única de referências, então as referências por capítulo vêm das listas finais dos próprios PDFs.
 
 ## Conteúdo
 
@@ -13,11 +13,10 @@ Fonte: <https://books-sol.sbc.org.br/index.php/sbc/catalog/book/212>
 |---|---|---|
 | 1 | KMP como autômato | [KMP como autômato](kmp-automato.md) |
 | 2 | Offload cognitivo e IA | [Offload cognitivo](offload-cognitivo-programacao.md) |
-| 3 e 5 | Perfis de editores; UFPel | [Histórico e perfis](historico-ufpel-e-perfis.md) |
-| 4 e 11 | D&C opt, Monge, medianas | [D&C e medianas](divisao-e-conquista-medianas.md) |
-| 6 | Batches, raiz quadrada | [Raiz quadrada](raiz-quadrada-batches.md) |
+| 3 | Telemetria de editores de código | [Editores de código](editores-telemetria-maratona.md) |
+| 4 | D&C optimization | [D&C optimization](divisao-e-conquista.md) |
+| 5 | Caso UFPel | [UFPel](ufpel-reconstrucao.md) |
+| 6 | Batches e raiz quadrada | [Raiz quadrada e batches](raiz-quadrada-batches.md) |
 | 7 | Push-Relabel | [Push-Relabel](push-relabel.md) |
 | 9 | Radix heap | [Radix heap](radix-heap-dijkstra.md) |
-
-!!! note "Por que estão juntos"
-    Todos vêm do mesmo livro e giram em torno da programação competitiva: técnicas de algoritmos (1, 4, 6, 7, 9, 11) e o contexto humano e educacional (2, 3, 5).
+| 11 | Medianas (Crystal Peak) | [Medianas](medianas-crystal-peak.md) |

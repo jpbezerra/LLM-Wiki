@@ -1,42 +1,51 @@
 # KMP COMO AUTÔMATO
 
-**Capítulo 1 da revista:** *A Interpretação de Autômatos para o Algoritmo KMP* (Arthur Botelho, Leonardo Riether).
+**Capítulo 1 da revista:** *A Interpretação de Autômatos para o Algoritmo KMP* (Arthur Botelho e Leonardo Riether, UnB).
 
-**Referências aprofundadas aqui:** Botelho, *The automaton interpretation for the KMP algorithm*; Riether, *KMP: the automaton interpretation* e o *KMP simulator* (leoriether.github.io).
+**Referências do capítulo (5):** Botelho, *The automaton interpretation for the KMP algorithm* (Codeforces blog 146191); Riether, *KMP: the automaton interpretation* (post) e *KMP simulator*; *Caderno de problemas* e *Editorial* da Fase Zero da Maratona SBC 2025.
 
-## 1. O problema e a ideia
+!!! note "Fonte"
+    Esta página foi escrita depois de ler o PDF do capítulo. A parte "O que o capítulo diz" segue o artigo; "Aprofundamento" é material meu, a partir de conhecimento geral de algoritmos.
 
-Dado um padrão $P$ de tamanho $m$ e um texto $T$ de tamanho $n$, encontrar todas as ocorrências de $P$ em $T$. O KMP resolve em $O(n+m)$ usando a **função de falha** (ou *prefix function*) $\pi$:
+## O que o capítulo diz
 
-$$\pi[i] = \text{tamanho do maior prefixo próprio de } P[0..i] \text{ que também é sufixo de } P[0..i].$$
+**Problema:** casamento de cadeias — dados texto $S$ e padrão $P$, achar todas as subcadeias de $S$ iguais a $P$.
 
-A visão tradicional é "se der mismatch, volte para $\pi[j-1]$". A **interpretação de autômato** reformula isso: o KMP simula um **DFA** cujos estados são $0,1,\dots,m$ (quantos caracteres do padrão já casaram) e cuja transição $\delta(j, c)$ diz para qual estado ir ao ler o caractere $c$.
+### 1. Um NFA simples
 
-## 2. Construindo o DFA a partir de $\pi$
+Constrói-se um autômato não-determinístico com $|P|+1$ estados em sequência ($0\ldots|P|$). O estado $i<|P|$ tem uma aresta para $i+1$ consumindo $P_i$; o estado 0 tem um **laço que consome qualquer caractere** ($\Sigma$); o estado $|P|$ aceita. A leitura é vista como **threads**: o laço do estado 0 cria uma nova thread a cada caractere (sempre pode começar um casamento), threads sem aresta compatível "morrem", e uma thread que chega a $|P|$ é um casamento (inclusive sobrepostos).
+
+!!! example "Exemplo do artigo: $P=S=\texttt{abaa}$"
+    Threads ativas após cada letra lida: `a` → $\{0,1\}$; `b` → $\{0,2\}$; `a` → $\{0,1,3\}$; `a` → $\{0,1,4\}$ (casamento no estado 4, a thread do estado 1 morre).
+
+Simulação ingênua custa $O(|S|\cdot|P|)$.
+
+### 2. Líder e vizinho
+
+- Só há $|P|+1$ configurações alcançáveis. A **thread líder** (a mais avançada, no estado $i$) determina todas as outras: as threads à esquerda são consequência de que os últimos $i$ caracteres lidos casam com o prefixo de tamanho $i$ de $P$.
+- Quando o líder falha, o novo líder é o **vizinho**: a thread ativa mais avançada depois do líder. Se o vizinho também falha, tenta-se o vizinho do vizinho, até casar ou voltar ao estado 0.
+- Pré-calcula-se `vizinho[i]` (o estado da thread vizinha quando o líder está em $i$). Isso é exatamente a **função de prefixo** $\pi$: `vizinho[i]` $=\pi[i]$, o maior prefixo-sufixo.
+
+### 3. Complexidade (argumento amortizado do artigo)
+
+A cada caractere lido o líder avança no máximo 1. Cada falha troca o líder pelo vizinho, que é um estado **menor** ($\text{vizinho}[l]<l$). Como a posição não pode ficar negativa, o total de decrementos não passa do total de incrementos: no máximo $2|S|$ transições na busca e $2|P|$ no pré-cálculo, logo $O(|S|+|P|)$.
+
+### 4. O DFA explícito e por que ele importa
+
+O argumento amortizado **quebra quando o processamento ramifica**: (1) **DP sobre cadeias**, ao testar vários caracteres no fim de uma cadeia; (2) **busca em grafos** que mantém uma cadeia, ramificando por aresta. Nesses casos pré-calcula-se, para todo estado e todo caractere do alfabeto, o próximo líder: o **DFA do KMP**, com transições em $O(1)$.
+
+!!! tip "Caso real citado"
+    Problema B (*Busca Periódica*) da Fase Zero da Maratona SBC 2025: achar a periodicidade mínima de cadeias formadas por caminhos a partir da raiz de uma árvore. Com o vetor `vizinho` amortizado, a DFS na árvore estoura o tempo; a solução oficial constrói o DFA e roda em $O(26\cdot N)$.
+
+## Aprofundamento
+
+### Função de prefixo e ligação com o DFA
+
+$$\pi[i]=\text{tamanho do maior prefixo próprio de } P[0..i] \text{ que também é sufixo de } P[0..i].$$
 
 $$\delta(j,c)=\begin{cases} j+1 & \text{se } j<m \text{ e } P[j]=c\\ \delta(\pi[j-1],c) & \text{se } j>0 \text{ e } P[j]\neq c\\ 0 & \text{se } j=0 \text{ e } P[0]\neq c\end{cases}$$
 
-Ou seja: a transição de falha **reaproveita** a linha do estado $\pi[j-1]$, que já foi calculada. Isso dá uma construção em $O(m\cdot|\Sigma|)$, com $|\Sigma|$ o tamanho do alfabeto, e uma varredura do texto em exatamente $n$ passos (sem laço de retrocesso).
-
-!!! example "Padrão `abab`"
-    $\pi=[0,0,1,2]$, estados 0–4. No estado 3 (já casou `aba`), lendo `b` vai para 4 (ocorrência completa). Lendo `a` há mismatch: usa-se a linha do estado $\pi[2]=1$, onde $P[1]=\texttt{b}\neq\texttt{a}$, e de novo a linha de $\pi[0]=0$, onde `a` leva ao estado 1. Logo $\delta(3,a)=1$. Conferir a tabela completa no simulador de Riether é um bom exercício.
-
-## 3. Por que essa visão importa
-
-- **Complexidade clara:** cada caractere do texto causa *uma* transição; a amortização do KMP clássico (potencial = $j$) fica óbvia.
-- **Generaliza:** o mesmo DFA vira o **autômato de Aho-Corasick** (vários padrões, árvore de prefixos + links de falha) e permite **DP sobre autômato** (contar strings de tamanho $L$ que contêm/evitam um padrão: estado da DP = estado do DFA).
-- **Problemas de competição:** contar strings que evitam um padrão, achar menor string que contém vários padrões, e períodos de prefixos ($i-\pi[i]$ é o menor período).
-
-## 4. Aprofundamento: propriedades úteis de $\pi$
-
-1. **Período:** se $p=i+1-\pi[i]$ divide $i+1$, então $P[0..i]$ é $(i+1)/p$ repetições de um bloco de tamanho $p$.
-2. **Todos os *borders*:** os prefixos que também são sufixos de $P[0..i]$ são $\pi[i], \pi[\pi[i]-1], \dots$ (a *cadeia de falha*).
-3. **Equivalência com a função Z:** $\pi$ e $Z$ são conversíveis em $O(n)$.
-
-!!! tip "Para estudar"
-    Rodar o *KMP simulator* de Riether com `aabaab` e `abababc` e desenhar o DFA no papel antes de olhar a resposta.
-
-## 5. Código completo e prova de complexidade
+A linha de falha **reaproveita** a linha de $\pi[j-1]$, já calculada, o que dá construção em $O(m\,|\Sigma|)$.
 
 ```cpp
 vector<int> prefix_function(const string &p) {
@@ -49,15 +58,6 @@ vector<int> prefix_function(const string &p) {
     }
     return pi;
 }
-// ocorrências de p em t: calcule pi de p + '#' + t e procure pi[i] == |p|
-```
-
-**Por que é $O(m)$:** $\pi[i]\le\pi[i-1]+1$, então $j$ cresce no máximo 1 por iteração do `for`, e cada passo do `while` o reduz em pelo menos 1. Como $j\ge 0$, o total de passos do `while` é limitado pelo total de incrementos, ou seja, $O(m)$.
-
-### Construindo o DFA explicitamente
-
-```cpp
-// aut[j][c]: próximo estado a partir do estado j lendo c (alfabeto de 26 letras)
 vector<array<int,26>> build_dfa(const string &p) {
     int m = p.size(); auto pi = prefix_function(p);
     vector<array<int,26>> aut(m + 1);
@@ -70,30 +70,31 @@ vector<array<int,26>> build_dfa(const string &p) {
 }
 ```
 
-O estado $m$ (padrão completo) também tem transições (usa $\pi[m-1]$), o que permite achar ocorrências sobrepostas.
+!!! example "Padrão `abab`"
+    $\pi=[0,0,1,2]$. No estado 3 (casou `aba`), lendo `b` vai para 4. Lendo `a` há mismatch e usa-se a linha do estado $\pi[2]=1$, onde $P[1]=\texttt{b}\neq\texttt{a}$, depois a linha de $\pi[0]=0$, onde `a` leva a 1. Logo $\delta(3,a)=1$.
 
-## 6. DP sobre o autômato: o uso mais poderoso
+### Propriedades úteis de $\pi$
 
-Contar strings de comprimento $L$ sobre um alfabeto de tamanho $\sigma$ que **não contêm** o padrão $P$:
+1. **Período:** se $p=i+1-\pi[i]$ divide $i+1$, então $P[0..i]$ é repetição de um bloco de tamanho $p$.
+2. **Todos os *borders*:** $\pi[i],\ \pi[\pi[i]-1],\dots$ (cadeia de falha).
+3. **Equivalência com a função Z** em $O(n)$.
 
-$$f[\ell+1][\delta(j,c)] \mathrel{+}= f[\ell][j]\quad\text{para todo estado } j<m,\ c\in\Sigma\ \text{com}\ \delta(j,c)<m.$$
+### DP sobre o autômato
 
-Resposta: $\sum_{j<m} f[L][j]$. Custo $O(L\,m\,\sigma)$. Como a transição é linear, para $L$ enorme usa-se **exponenciação de matriz** $m\times m$: $O(m^3\log L)$.
+Para contar strings de comprimento $L$ que **não contêm** $P$:
 
-!!! example "Evitar `aa` em strings binárias"
-    $P=\texttt{aa}$, estados $\{0,1\}$: de 0, `a`→1, `b`→0; de 1, `a`→morto, `b`→0. A matriz é $\begin{pmatrix}1&1\\1&0\end{pmatrix}$ e o número de strings de tamanho $L$ é um Fibonacci. Exatamente a contagem clássica de binários sem dois 1s seguidos.
+$$f[\ell+1][\delta(j,c)] \mathrel{+}= f[\ell][j]\quad\text{para todo } j<m,\ c\in\Sigma\ \text{com}\ \delta(j,c)<m.$$
 
-## 7. Generalizações
+Custo $O(L\,m\,\sigma)$; para $L$ gigante, exponenciação de matriz $m\times m$ em $O(m^3\log L)$. Exemplo: evitar `aa` em strings binárias dá a matriz $\begin{pmatrix}1&1\\1&0\end{pmatrix}$, ou seja, Fibonacci.
 
-| Estrutura | Para quê | Relação com KMP |
-|---|---|---|
-| Aho–Corasick | Vários padrões ao mesmo tempo | Trie + links de falha (falha = $\pi$ generalizado) |
-| Função Z | Prefixos comuns em cada posição | Equivalente a $\pi$ em informação |
-| Suffix automaton | Todas as substrings | Autômato mínimo de sufixos |
-| Hashing | Comparação probabilística | Alternativa, sem prova determinística |
+### Generalizações
 
-## 8. Problemas para praticar
+| Estrutura | Para quê |
+|---|---|
+| Aho–Corasick | Vários padrões (trie + links de falha) |
+| Função Z | Prefixos comuns por posição |
+| Suffix automaton | Todas as substrings |
 
-- CSES: *String Matching*, *Finding Borders*, *Finding Periods*, *Pattern Positions*.
-- Codeforces 126B *Password* (border que também aparece no meio).
-- DP com autômato: contar strings que evitam/contêm um padrão (módulo $10^9+7$).
+### Para praticar
+
+CSES *String Matching*, *Finding Borders*, *Finding Periods*; CF 126B *Password*; e o problema *Busca Periódica* da Fase Zero 2025 (caderno e editorial citados acima).

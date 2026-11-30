@@ -1,83 +1,64 @@
 # OFFLOAD COGNITIVO, IA E PROGRAMAÇÃO COMPETITIVA
 
-**Capítulo 2 da revista:** *Aprendizagem na Era do Offload Cognitivo e o Papel da Programação Competitiva* (Gabriel P. Falcão, Mariana G. Ramires).
+**Capítulo 2 da revista:** *Aprendizagem na Era do Offload Cognitivo e o Papel da Programação Competitiva* (Gabriel P. Falcão e Mariana G. Ramires, UFMS).
 
-**Referências aprofundadas:** Sparrow, Liu & Wegner (2011); Gerlich (2025); Wing (2006); Jiang et al. (2026), Hou et al. (2024), Wang et al. (2024) — surveys de LLMs em engenharia de software; Stack Overflow Developer Survey 2025; Semenkin et al. (2024); Valovy & Buchalcevova (2023); Pereira Filho et al. (SBIE 2023); Fialho et al. (2025); Bortolini et al. (2025); Watanabe & França (2025); Silva (2006) e Satur & Silva (2020) sobre informação. As quatro últimas são de IA fora da computação (educação, saúde, judiciário); aparecem como contexto de uso da IA na sociedade.
+**Referências do capítulo (15):** Fialho et al. (2025, IA na educação básica); Watanabe & França (2025, IA no judiciário); Bortolini et al. (2025, ética da IA na saúde); Jiang et al. (2026, LLMs para geração de código); Wang et al. (2024, LLMs para teste); Gerlich (2025); Stack Overflow Developer Survey 2025; Hou et al. (2024); Sparrow, Liu & Wegner (2011); Pereira Filho et al. (SBIE 2023); Valovy & Buchalcevova (2023); Malheiro da Silva (2006); Satur & Malheiro da Silva (2020); Nogueira & Pozzer (2023); Wing (2006).
 
-## 1. O conceito: offload cognitivo
+!!! note "Fonte"
+    Escrita após ler o PDF. As seções "O que o capítulo diz" seguem o artigo; "Aprofundamento" é conhecimento geral meu e está marcado como tal.
 
-**Offload cognitivo** é delegar a um recurso externo (anotação, buscador, IA) uma tarefa que o cérebro faria. Não é ruim em si; o risco é **perder a prática** da habilidade delegada.
+## O que o capítulo diz
 
-## 2. Evidências
+### Tese
 
-### O efeito Google (Sparrow et al., *Science*, 2011)
+IA, em especial LLMs, está presente em educação básica, judiciário, medicina e, de forma ainda mais disruptiva, na computação. O **offload cognitivo** é o fenômeno em que o esforço analítico e o raciocínio são integralmente terceirizados à IA, reduzindo estímulos cognitivos essenciais (Gerlich, 2025). A **programação competitiva** é proposta como prática pedagógica de contraposição, em especial a Maratona SBC, que anualmente reúne milhares de estudantes de centenas de instituições.
 
-Quando as pessoas esperam ter acesso futuro a uma informação, **lembram menos da informação em si** e mais de **onde encontrá-la**. É a "memória transativa" estendida à internet: o buscador vira parte do sistema de memória.
+### Dados e estudos citados
 
-### IA e pensamento crítico (Gerlich, *Societies*, 2025)
-
-Estudo com amostra mista (questionários + entrevistas) associa **maior uso de ferramentas de IA a menor pensamento crítico**, com o offload cognitivo como mediador, e efeito mais forte nos mais jovens. É **correlacional**: não prova causalidade (pessoas com menos hábito crítico podem usar mais IA).
-
-### Pensamento computacional (Wing, CACM, 2006)
-
-Defende que pensar computacionalmente (abstração, decomposição, algoritmos) é uma habilidade fundamental, "como ler, escrever e aritmética". É o argumento de fundo para a programação competitiva como treino: **resolver o problema** é o exercício.
-
-## 3. LLMs na engenharia de software
-
-| Fonte | Contribuição |
+| Fonte | O que o capítulo reporta |
 |---|---|
-| Hou et al. (2024), revisão sistemática | Mapeia o uso de LLMs em tarefas de engenharia de software |
-| Jiang et al. (2026) | Panorama de LLMs para geração de código |
-| Wang et al. (2024) | LLMs para teste de software |
-| Semenkin et al. (2024), JetBrains | Autocomplete de linha inteira rodando local no IDE |
-| Valovy & Buchalcevova (2023) | Efeitos psicológicos da programação assistida por IA em estudantes e profissionais |
-| Stack Overflow Survey 2025 | Adoção e confiança em IA entre desenvolvedores |
-| Pereira Filho et al. (SBIE 2023) | Qualidade das respostas do ChatGPT a conteúdo de programação para iniciantes |
+| Stack Overflow Survey 2025 | **84%** dos respondentes usam ou planejam usar IA no fluxo de desenvolvimento |
+| Hou et al. (2024); Jiang et al. (2026); Wang et al. (2024) | LLMs aplicados a geração/compreensão de código, documentação, testes, depuração e manutenção |
+| Sparrow, Liu & Wegner (2011) | **Efeito Google**: tende-se a memorizar menos o que se acredita poder recuperar depois por meios digitais |
+| Pereira Filho, Souza & Paula (SBIE 2023) | ChatGPT acertou **mais de 80%** de questões de programação introdutória, mas deu soluções excessivamente complexas ou sem explicação |
+| Valovy & Buchalcevova (2023) | Estudo com **38 estudantes** de engenharia de software e **5 profissionais** (GenAI como ChatGPT e Copilot); percepção geral positiva, mas **80% (4 de 5)** dos estudantes entrevistados disseram que aprenderiam melhor os fundamentos sem a interferência inicial da IA |
+| Malheiro da Silva (2006) | Informação só ganha sentido quando interpretada e apropriada pelo sujeito |
+| Satur & Malheiro da Silva (2020) | A sociedade exige competências para localizar, compreender, avaliar criticamente e usar informação |
+| Nogueira & Pozzer (2023) | Em um projeto preparatório para a Maratona, participantes relataram evolução no desempenho e na percepção do próprio aprendizado |
+| Wing (2006) | Pensamento computacional como habilidade fundamental |
 
-## 4. A tese para a programação competitiva
+### Argumentos
 
-A maratona é um espaço onde a IA **não está disponível** na prova (e problemas são desenhados para exigir ideia, não só código). Isso a torna um ambiente de **treino deliberado**: o esforço de achar a solução sozinho é o que consolida o conhecimento. A pergunta que o capítulo levanta é **o que treinar** quando a IA resolve o mecânico: a modelagem, a análise de complexidade e a verificação de correção.
+1. A IA virou parte do cotidiano ("vibe coding": foco em formular o problema e avaliar soluções), então a pergunta deixa de ser *se* usar e passa a ser **como incorporá-la sem comprometer competências fundamentais**.
+2. A aprendizagem em computação ocorre durante a resolução de problemas: formular hipóteses, achar erros, comparar abordagens, refinar.
+3. O **raciocínio computacional** (abstração, decomposição, reconhecimento de padrões, algoritmos) fica *mais* relevante: quanto menor o esforço para produzir código, maior a importância de entender o problema que o código resolve.
+4. A programação competitiva dá problemas **inéditos**, erros como parte natural do processo, análise de complexidade e decisão sob restrições.
+5. **Exemplo do artigo:** um LLM sugere rapidamente um Dijkstra correto, mas modelar o problema como grafo, ver que as restrições permitem o algoritmo, avaliar a complexidade e verificar a correção continuam sendo do estudante.
+6. A IA pode atuar como **tutor** no treino (explicar conceitos, sugerir testes, analisar implementações), mas nas competições oficiais consultas externas são proibidas.
 
-!!! warning "Cuidado ao ler os estudos"
-    Quase todos os dados sobre IA e cognição são **recentes e correlacionais**, com autorrelato. Leia como hipótese forte, não como fato estabelecido.
+## Aprofundamento (conhecimento geral meu)
 
-## 5. Uma regra prática de estudo
+### Limites das evidências
 
-1. Tente o problema sem ajuda por um tempo fixo.
-2. Só depois peça pista (não a solução) à IA ou ao editorial.
-3. Reimplemente do zero, sem copiar.
-4. Anote o **padrão** (ex.: "mediana → busca binária + $\pm1$") num caderno de técnicas.
+- O estudo de Valovy & Buchalcevova tem amostra pequena e os 80% referem-se a **4 de 5** estudantes entrevistados: serve como sinal qualitativo, não como estatística.
+- O número de 84% do Stack Overflow mede **adoção**, não efeito sobre a aprendizagem.
+- O efeito Google (2011) é um estudo de laboratório com estudantes; replicações de efeitos de priming tiveram resultados mistos, então convém tratá-lo como evidência sugestiva.
 
-## 6. Aprofundando o efeito Google
+### Offload bom vs. ruim
 
-Sparrow et al. (2011) usaram quatro experimentos. Em resumo (conforme o artigo): (1) pensar em questões difíceis ativa conceitos ligados a buscadores; (2) quem acreditava que a informação ficaria salva lembrava menos dela; (3) as pessoas lembravam melhor **onde** a informação estava salva do que o **conteúdo**; (4) lembravam melhor o caminho (pasta) do que o conteúdo. A leitura de **memória transativa** — saber quem/onde sabe — se estende ao buscador.
+- **Dificuldades desejáveis** (Bjork): recuperar com esforço, espaçar e intercalar tipos de problema produzem retenção mais durável do que receber a resposta pronta.
+- **Efeito de reversão da expertise:** o apoio que ajuda iniciantes pode ser desnecessário a quem já domina o tema.
+- **Rotina vs. raciocínio:** delegar sintaxe e boilerplate libera atenção; delegar a modelagem elimina o que se quer treinar.
 
-Limites: amostras de estudantes universitários, tarefas curtas de laboratório; replicações posteriores do efeito de "priming" por palavras tiveram resultado misto, então convém tratar o resultado como evidência sugestiva e não como lei.
-
-## 7. Offload bom vs offload ruim
-
-Distinção útil da psicologia da aprendizagem (conhecimento geral, não das referências):
-
-- **Dificuldades desejáveis** (Bjork): recuperar a informação com esforço, espaçar o estudo e intercalar tipos de problema produzem retenção mais durável do que reler ou receber a resposta pronta.
-- **Efeito de reversão da expertise:** apoios que ajudam iniciantes (exemplos resolvidos) atrapalham ou são desnecessários para quem já domina o tema.
-- **Offload de rotina vs offload de raciocínio:** delegar sintaxe, boilerplate e formatação libera atenção; delegar a **modelagem do problema** elimina justamente a parte que se quer treinar.
-
-## 8. Mapeando para programação competitiva
-
-| Etapa do problema | Delegar à IA? |
+| Etapa de um problema | Delegar à IA durante o treino? |
 |---|---|
-| Lembrar sintaxe da STL | Sim, baixo risco |
-| Gerar casos de teste e brute force | Com cuidado: você deve entender o brute |
-| Achar a observação-chave | Evitar enquanto treina |
-| Provar complexidade | Evitar; treina rigor |
+| Lembrar sintaxe/STL | Sim, baixo risco |
+| Gerar casos de teste e brute force | Com cuidado, entendendo o brute |
+| Achar a observação-chave | Evitar |
+| Provar complexidade | Evitar |
 | Depurar WA | Pedir pista, não correção |
 
-## 9. Como ler os surveys de LLM em engenharia de software
+### Perguntas em aberto
 
-Os três surveys (Hou, Jiang, Wang) são **mapeamentos da literatura**, não experimentos: mostram o que foi feito (código, teste, reparo), com viés para benchmarks como HumanEval. Já Semenkin et al. descrevem um sistema (autocomplete local de linha inteira) com métricas do produto. Esses tipos de evidência respondem perguntas diferentes: capacidade técnica da IA, e **não** efeito na aprendizagem humana, que é o assunto de Gerlich e de Valovy & Buchalcevova.
-
-## 10. Perguntas abertas para estudar
-
-1. O treino em maratona transfere para o trabalho real quando a IA faz parte do ambiente?
-2. Que parte do esforço de resolução é "necessária" para aprender (ver *dificuldades desejáveis*)?
-3. Como medir pensamento crítico de modo que não seja só autorrelato?
+1. O treino de maratona transfere para o trabalho real quando a IA faz parte do ambiente?
+2. Como medir pensamento crítico sem depender de autorrelato (Gerlich usa questionários)?

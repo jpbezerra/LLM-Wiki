@@ -1,80 +1,82 @@
-# DECOMPOSIÇÃO EM RAIZ QUADRADA E PROCESSAMENTO EM BATCHES
+# PROCESSAMENTO EM BATCHES COM DECOMPOSIÇÃO EM RAIZ QUADRADA
 
-**Capítulo 6 da revista:** *Processamento em Batches com Decomposição em Raiz Quadrada* (Paulo Correia).
+**Capítulo 6 da revista:** *Processamento em Batches com Decomposição em Raiz Quadrada* (Paulo Correia, UFPE). Motivado pelo editorial do problema *Xenia and Tree* (Codeforces).
 
-**Referências aprofundadas (atribuídas por tema):** Codeforces 438 (análise de Mikhail Tikhomirov); problema *Queries on the Tree* (CodeCraft IIIT Hyderabad); *Euler Tour Technique* (USACO Guide); editorial de Pavel Kholkin (Codeforces Round #199, Div. 2); *Delta Encoding* (Wikipedia).
+**Referências do capítulo (4):** Qi, Wang & Wang, *Euler Tour Technique* (USACO Guide); Kholkin, *Codeforces Round #199 (Div. 2) Editorial* (blog 8800, com *Xenia and Tree*); *Queries on the Tree* (2015 CodeCraft IIIT Hyderabad Replay, CF Gym 100589 A); Wikipedia, *Delta Encoding*.
 
-## 1. A ideia central
+!!! note "Fonte"
+    Escrita após ler o PDF. Em uma versão anterior desta página eu havia atribuído a este capítulo o CF 438; ele pertence ao capítulo 4 (algoritmo de Mo).
 
-Em vez de manter uma estrutura **sempre atualizada** (log por operação), acumulam-se as operações em um **batch** de tamanho $B$ e **reconstrói-se** tudo a cada $B$ operações:
+## O que o capítulo diz
 
-$$\text{custo total}\approx \underbrace{\tfrac{Q}{B}\cdot R}_{\text{reconstruções}}+\underbrace{Q\cdot B}_{\text{consultas ao batch}},$$
+### A ideia
 
-com $R$ o custo de reconstruir (por exemplo $O(n)$). Escolhendo $B=\sqrt{n}$ obtém-se $O\bigl((n+Q)\sqrt n\bigr)$.
+Troca-se dinamismo por **reconstruções periódicas**: em vez de atualizar a estrutura principal a cada operação, acumulam-se as modificações num vetor `batch` e aplica-se tudo de uma vez.
 
-## 2. O padrão em três passos
+### Problema introdutório
 
-1. **Estrutura estática** $S$, construída em $O(R)$ e que responde rápido a consultas sem as modificações recentes.
-2. **Buffer** com até $B$ modificações pendentes.
-3. **Consulta** = resposta de $S$ **corrigida** por varrer o buffer em $O(B)$.
+Array $a$ de tamanho $N$ e $Q$ consultas: (1) $l\ r\ x$: somar $x$ em $[l,r]$; (2) $i$: imprimir $a_i$. (Resolvível com segment tree; usado só para introduzir a técnica.)
 
-Quando o buffer enche, aplica-se tudo em $S$ e esvazia-se. É uma versão manual de "reconstrução periódica", útil quando a estrutura estática é simples, mas dinamizá-la é difícil.
+### Solução geral
 
-## 3. Aplicação a árvores: Euler Tour
+Guarda as atualizações no `batch`. Numa consulta, percorre todo o batch somando a contribuição de cada uma: correto, mas $O(Q^2)$ no pior caso. Limitando o batch a $T$ atualizações, com $C_c$ o custo da contribuição de uma atualização e $C_a$ o de aplicar o batch:
 
-Em *Queries on the Tree*, atualizações em subárvore e consultas de caminho viram intervalos num vetor após o **Euler tour**: atribui-se a cada vértice $v$ um intervalo $[tin_v,tout_v)$, e subárvore = intervalo contíguo. Daí aplicam-se as técnicas de array — incluindo raiz quadrada em blocos ou batches.
+$$O\bigl(Q\cdot T\cdot C_c + C_a\cdot (Q/T) + N\bigr).$$
 
-!!! example "Batches sobre uma árvore"
-    A cada $B$ consultas, reconstroem-se somas de prefixo/profundidade sobre o Euler tour em $O(n)$. As $\le B$ atualizações pendentes são tratadas por teste de ancestralidade em $O(1)$: $u$ é ancestral de $v$ se $tin_u\le tin_v<tout_u$.
+### Solução 1 (soma em intervalo, consulta pontual)
 
-## 4. Blocos clássicos e *segment tree beats* (CF 438)
+Contribuição: testar $l\le i\le r$ ($C_c=O(1)$). Estrutura global: um vetor; aplicação do batch por **delta encoding** em $O(N+T)$. Complexidade $O\bigl(Q(T+N/T)+Q+N\bigr)$, minimizada em $T=\Theta(\sqrt N)$:
 
-O CF 438 D (*The Child and Sequence*) pede soma em intervalo, **módulo em intervalo** e atribuição pontual. Dividindo em blocos com soma e **máximo** do bloco, o módulo é aplicado só em blocos onde $\max\ge x$ — e cada elemento pode ser reduzido pela metade no máximo $O(\log V)$ vezes ($a \bmod x < a/2$ quando $a\ge x$), dando um custo amortizado excelente.
+$$O\bigl(Q\sqrt N+N+Q\bigr).$$
 
-## 5. Delta encoding
+### Queries on the Tree (CodeCraft 2015)
 
-Guardar **diferenças** entre elementos consecutivos ($d_i=a_i-a_{i-1}$) transforma "somar $v$ num intervalo" em duas atualizações pontuais ($d_l\mathrel{+}=v$, $d_{r+1}\mathrel{-}=v$). Dentro de batches, é o jeito de acumular modificações de intervalo em $O(1)$ cada e aplicá-las todas com um único passe de soma de prefixos em $O(n)$.
+Árvore com $N$ nós enraizada em 1, moedas zero. Tipo 1: `d x` soma $x$ moedas a todos os nós à distância $d$ da raiz; tipo 2: `u` imprime a soma da subárvore de $u$.
 
-## 6. Escolhendo $B$
+- **Estrutura global:** vetor com a soma de moedas de cada subárvore.
+- **Aplicar o batch:** acumular as atualizações pendentes por profundidade em `add` e fazer uma **DFS** que recalcula as somas das subárvores, $C_a=O(N+T)$.
+- **Consulta:** **Euler tour** (tempo de entrada $tin$ e saída $tout$; $u$ está na subárvore de $v$ sse $tin[v]\le tin[u]\le tout[v]$). Para cada profundidade $d$ guarda-se `lvl[d]` com os $tin$ dos vértices nela, em ordem. Para cada atualização $(d_i,x_i)$ pendente, conta-se por **duas buscas binárias** quantos nós de `lvl[d_i]` estão em $[tin[u],tout[u]]$: $C_c=O(\log N)$.
+- **Total:** $O\bigl(N+Q(T\log N+N/T)\bigr)$; com $T=\Theta(\sqrt N)$, $O(N+Q\sqrt N\log N)$.
 
-- Teoria: $B=\sqrt n$ equilibra os dois termos.
-- Prática: constantes diferentes de $R$ e do custo do buffer deslocam o ótimo; vale testar $B\in[\sqrt{n}/4,\,4\sqrt{n}]$.
-- Comparação com estruturas log: $O(n\sqrt n)$ perde para $O(n\log n)$ assintoticamente, mas ganha em simplicidade, localidade de memória e quando a operação não é composável em segment tree.
+### Considerações do autor
 
-## 7. Esqueleto de decomposição em blocos
+Técnica simples e útil quando atualizações individuais são difíceis de aplicar e as consultas podem absorver um pequeno custo extra, sem estruturas mais sofisticadas.
+
+## Aprofundamento
+
+### Delta encoding
+
+Guardar $d_i=a_i-a_{i-1}$ transforma "somar $x$ em $[l,r]$" em $d_l\mathrel{+}=x$ e $d_{r+1}\mathrel{-}=x$ (duas escritas $O(1)$); um único passe de soma de prefixos reconstrói o array em $O(N)$. É por isso que aplicar um batch de $T$ intervalos custa $O(N+T)$, e não $O(NT)$.
+
+### Escolha de $T$ na prática
+
+$T=\sqrt N$ equilibra os termos em teoria; constantes de $C_c$ e $C_a$ deslocam o ótimo, e vale testar $T\in[\sqrt N/4,\,4\sqrt N]$. No caso das árvores, o fator $\log N$ do lado da consulta sugere $T$ menor que $\sqrt N$.
+
+### Esqueleto geral
 
 ```cpp
-const int B = 320;                       // ~ sqrt(n)
-int a[N], blk[N / B + 2], lazy[N / B + 2];
-void range_add(int l, int r, int v) {    // [l, r]
-    int bl = l / B, br = r / B;
-    if (bl == br) { for (int i = l; i <= r; i++) a[i] += v, blk[bl] += v; return; }
-    for (int i = l; i < (bl + 1) * B; i++) a[i] += v, blk[bl] += v;
-    for (int b = bl + 1; b < br; b++) lazy[b] += v, blk[b] += v * B;
-    for (int i = br * B; i <= r; i++) a[i] += v, blk[br] += v;
+vector<tuple<int,int,int>> batch;       // atualizações pendentes
+void flush() { /* aplicar batch em O(N+T) e esvaziar */ }
+void update(int l, int r, int x) {
+    batch.emplace_back(l, r, x);
+    if ((int)batch.size() >= T) flush();
 }
-// consulta de soma segue o mesmo padrão: pontas elemento a elemento, blocos inteiros via blk[]
+ll query(int i) {
+    ll v = base[i];                      // estrutura global
+    for (auto [l, r, x] : batch) if (l <= i && i <= r) v += x;
+    return v;
+}
 ```
 
-Cada operação toca $O(B)$ elementos soltos e $O(n/B)$ blocos.
+### Relação com outras técnicas
 
-## 8. Algoritmo de Mo: raiz quadrada em consultas offline
-
-Ordene as consultas $[l,r]$ por $(\lfloor l/B\rfloor,\ r)$ (alternando a ordem de $r$ em blocos pares/ímpares) e mova dois ponteiros mantendo um estado com `add(x)`/`remove(x)`. Custo $O\bigl((n+Q)\sqrt n\bigr)$ movimentos. Com **Mo com atualizações**, escolhe-se $B=n^{2/3}$ e o custo vira $O(n^{5/3})$.
-
-!!! example "Aplicação: elementos distintos em intervalo"
-    Estado = `cnt[x]` e `distintos`. `add(x)`: `if(cnt[x]++==0) distintos++`. `remove(x)`: `if(--cnt[x]==0) distintos--`. Em CF 86D *Powerful array* o estado é $\sum \text{cnt}[x]^2\,x$.
-
-## 9. Quando usar o quê
-
-| Situação | Ferramenta |
+| Técnica | Quando |
 |---|---|
-| Operações online, composíveis | Segment tree / BIT |
-| Consultas offline, estado fácil de adicionar/remover | Mo |
-| Operação difícil de compor, atualização em blocos | Blocos de $\sqrt n$ |
-| Muitas atualizações de intervalo, poucas consultas | Delta encoding + batches |
-| Recalcular tudo é barato ($O(n)$) | Batches com reconstrução |
+| Segment tree / BIT | Operações online, composíveis |
+| Batches | Aplicar uma atualização é difícil, reconstruir em $O(N)$ é fácil |
+| Blocos de $\sqrt N$ | Operação difícil de compor, atualização em blocos |
+| Mo (cap. 4) | Consultas offline com estado fácil de adicionar/remover |
 
-## 10. Problemas para praticar
+### Para praticar
 
-CF 220B *Little Elephant and Array*, CF 86D *Powerful array*, CF 13E *Holes* (decomposição com saltos), CF 438D *The Child and Sequence*, CSES *Range Update Queries*.
+*Xenia and Tree* (CF 342E, citado no editorial da Round #199), *Queries on the Tree* (CF Gym 100589 A).
