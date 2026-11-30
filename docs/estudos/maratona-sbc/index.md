@@ -1,6 +1,6 @@
 # PROGRAMAÇÃO COMPETITIVA — REFERÊNCIAS APROFUNDADAS
 
-Estudo das referências do livro *Revista Maratona SBC de Programação* (SBC/SOL, 2026): capítulos **1 a 9 e 11**. Os capítulos **10** (*Teoria de Roles para Formar Equipes de ICPC*) e **12** (*UnB na Final Nacional 2020–2025*) ficaram de fora a pedido.
+Estudo das referências do livro *Revista Maratona SBC de Programação* (SBC/SOL, 2026): capítulos **1 a 7, 9 e 11**. O capítulo **8** (hardware das sedes) foi removido, e os capítulos **10** (*Teoria de Roles para Formar Equipes de ICPC*) e **12** (*UnB na Final Nacional 2020–2025*) ficaram de fora a pedido.
 
 Fonte: <https://books-sol.sbc.org.br/index.php/sbc/catalog/book/212>
 
@@ -17,8 +17,7 @@ Fonte: <https://books-sol.sbc.org.br/index.php/sbc/catalog/book/212>
 | 4 e 11 | D&C opt, Monge, medianas | [D&C e medianas](divisao-e-conquista-medianas.md) |
 | 6 | Batches, raiz quadrada | [Raiz quadrada](raiz-quadrada-batches.md) |
 | 7 | Push-Relabel | [Push-Relabel](push-relabel.md) |
-| 8 | Hardware das sedes | [Hardware das sedes](hardware-sedes-maratona.md) |
 | 9 | Radix heap | [Radix heap](radix-heap-dijkstra.md) |
 
 !!! note "Por que estão juntos"
-    Todos vêm do mesmo livro e giram em torno da programação competitiva: técnicas de algoritmos (1, 4, 6, 7, 9, 11), o ambiente de prova (8), e o contexto humano e educacional (2, 3, 5).
+    Todos vêm do mesmo livro e giram em torno da programação competitiva: técnicas de algoritmos (1, 4, 6, 7, 9, 11) e o contexto humano e educacional (2, 3, 5).

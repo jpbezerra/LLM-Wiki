@@ -58,3 +58,37 @@ Ou seja, "mediana" quase sempre vira **busca binária + soma de sinais**, o que 
 
 !!! tip "Receita"
     Viu "mediana de subarray/subsequência" → defina $b_i=\pm1$ por limiar $x$, busque $x$ binariamente, mantenha sobre $b$ prefixos/estrutura. Viu DP com custo de intervalo e `opt` crescente → D&C.
+
+## 6. Por que Monge implica $\text{opt}$ monótono
+
+Suponha $j_1=\text{opt}(i)$ e $i'>i$. Para qualquer $j<j_1$, aplicando Monge a $j<j_1<i<i'$:
+
+$$C(j,i)+C(j_1,i')\le C(j,i')+C(j_1,i).$$
+
+Como $j_1$ é ótimo para $i$, vale $dp[j_1]+C(j_1,i)\le dp[j]+C(j,i)$. Somando as duas desigualdades, $dp[j_1]+C(j_1,i')\le dp[j]+C(j,i')$, ou seja, $j$ nunca vence $j_1$ em $i'$. Logo $\text{opt}(i')\ge\text{opt}(i)$.
+
+## 7. Comparação das técnicas de otimização de DP
+
+| Técnica | Condição | Custo por camada/DP |
+|---|---|---|
+| D&C opt | Monge (opt monótono) | $O(n\log n)$ por camada |
+| Knuth | $\text{opt}[i][j-1]\le\text{opt}[i][j]\le\text{opt}[i+1][j]$ | $O(n^2)$ para DP de intervalo |
+| Convex Hull Trick | Custo da forma $a_jb_i$ | $O(n)$ ou $O(n\log n)$ |
+| SMAWK | Totalmente monótona | $O(n)$ por camada |
+| Aliens trick (Lagrange) | $dp$ convexo em $k$ | $O(n\log C)$ no total, sem fator $K$ |
+
+O **aliens trick** troca a restrição "exatamente $k$ segmentos" por uma penalidade $\lambda$ por segmento e faz busca binária em $\lambda$, eliminando a dimensão $k$.
+
+## 8. Mediana: exemplo resolvido
+
+Dado $a_1..a_n$, contar subarrays cuja mediana (superior) é $\ge x$. Defina $b_i=+1$ se $a_i\ge x$ e $-1$ caso contrário. A mediana superior do subarray é $\ge x$ se e só se $\sum b\ge 0$ no subarray. Com prefixos $P_i$, conta-se pares $j<i$ com $P_i\ge P_j$ (BIT ou merge sort), em $O(n\log n)$. Para a mediana **máxima** de um subarray de tamanho $\ge k$, faz-se busca binária em $x$ e sliding minimum dos prefixos em $O(n\log V)$.
+
+!!! warning "Convenção de mediana"
+    Defina logo se a mediana de tamanho par é a inferior, a superior ou a média. A conversão para $\pm1$ muda o limiar ($\ge0$ vs $>0$) conforme a convenção.
+
+## 9. Problemas para praticar
+
+- CF 321E *Ciel and Gondolas* (D&C opt clássico, custo por prefixos 2D).
+- CF 868F (D&C + custo incremental) e CF 1527E *Partition Array*.
+- CSES *Subarray Squares*; ICPC WF 2017 *Money for Nothing*.
+- Para medianas: qualquer problema "mediana de subarray $\ge x$" via $\pm1$.

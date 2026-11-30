@@ -40,3 +40,41 @@ Guardar **diferenças** entre elementos consecutivos ($d_i=a_i-a_{i-1}$) transfo
 - Teoria: $B=\sqrt n$ equilibra os dois termos.
 - Prática: constantes diferentes de $R$ e do custo do buffer deslocam o ótimo; vale testar $B\in[\sqrt{n}/4,\,4\sqrt{n}]$.
 - Comparação com estruturas log: $O(n\sqrt n)$ perde para $O(n\log n)$ assintoticamente, mas ganha em simplicidade, localidade de memória e quando a operação não é composável em segment tree.
+
+## 7. Esqueleto de decomposição em blocos
+
+```cpp
+const int B = 320;                       // ~ sqrt(n)
+int a[N], blk[N / B + 2], lazy[N / B + 2];
+void range_add(int l, int r, int v) {    // [l, r]
+    int bl = l / B, br = r / B;
+    if (bl == br) { for (int i = l; i <= r; i++) a[i] += v, blk[bl] += v; return; }
+    for (int i = l; i < (bl + 1) * B; i++) a[i] += v, blk[bl] += v;
+    for (int b = bl + 1; b < br; b++) lazy[b] += v, blk[b] += v * B;
+    for (int i = br * B; i <= r; i++) a[i] += v, blk[br] += v;
+}
+// consulta de soma segue o mesmo padrão: pontas elemento a elemento, blocos inteiros via blk[]
+```
+
+Cada operação toca $O(B)$ elementos soltos e $O(n/B)$ blocos.
+
+## 8. Algoritmo de Mo: raiz quadrada em consultas offline
+
+Ordene as consultas $[l,r]$ por $(\lfloor l/B\rfloor,\ r)$ (alternando a ordem de $r$ em blocos pares/ímpares) e mova dois ponteiros mantendo um estado com `add(x)`/`remove(x)`. Custo $O\bigl((n+Q)\sqrt n\bigr)$ movimentos. Com **Mo com atualizações**, escolhe-se $B=n^{2/3}$ e o custo vira $O(n^{5/3})$.
+
+!!! example "Aplicação: elementos distintos em intervalo"
+    Estado = `cnt[x]` e `distintos`. `add(x)`: `if(cnt[x]++==0) distintos++`. `remove(x)`: `if(--cnt[x]==0) distintos--`. Em CF 86D *Powerful array* o estado é $\sum \text{cnt}[x]^2\,x$.
+
+## 9. Quando usar o quê
+
+| Situação | Ferramenta |
+|---|---|
+| Operações online, composíveis | Segment tree / BIT |
+| Consultas offline, estado fácil de adicionar/remover | Mo |
+| Operação difícil de compor, atualização em blocos | Blocos de $\sqrt n$ |
+| Muitas atualizações de intervalo, poucas consultas | Delta encoding + batches |
+| Recalcular tudo é barato ($O(n)$) | Batches com reconstrução |
+
+## 10. Problemas para praticar
+
+CF 220B *Little Elephant and Array*, CF 86D *Powerful array*, CF 13E *Holes* (decomposição com saltos), CF 438D *The Child and Sequence*, CSES *Range Update Queries*.

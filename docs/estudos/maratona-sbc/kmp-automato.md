@@ -35,3 +35,65 @@ Ou seja: a transição de falha **reaproveita** a linha do estado $\pi[j-1]$, qu
 
 !!! tip "Para estudar"
     Rodar o *KMP simulator* de Riether com `aabaab` e `abababc` e desenhar o DFA no papel antes de olhar a resposta.
+
+## 5. Código completo e prova de complexidade
+
+```cpp
+vector<int> prefix_function(const string &p) {
+    int m = p.size(); vector<int> pi(m, 0);
+    for (int i = 1; i < m; i++) {
+        int j = pi[i-1];
+        while (j > 0 && p[i] != p[j]) j = pi[j-1];
+        if (p[i] == p[j]) j++;
+        pi[i] = j;
+    }
+    return pi;
+}
+// ocorrências de p em t: calcule pi de p + '#' + t e procure pi[i] == |p|
+```
+
+**Por que é $O(m)$:** $\pi[i]\le\pi[i-1]+1$, então $j$ cresce no máximo 1 por iteração do `for`, e cada passo do `while` o reduz em pelo menos 1. Como $j\ge 0$, o total de passos do `while` é limitado pelo total de incrementos, ou seja, $O(m)$.
+
+### Construindo o DFA explicitamente
+
+```cpp
+// aut[j][c]: próximo estado a partir do estado j lendo c (alfabeto de 26 letras)
+vector<array<int,26>> build_dfa(const string &p) {
+    int m = p.size(); auto pi = prefix_function(p);
+    vector<array<int,26>> aut(m + 1);
+    for (int j = 0; j <= m; j++)
+        for (int c = 0; c < 26; c++) {
+            if (j < m && p[j] - 'a' == c) aut[j][c] = j + 1;
+            else aut[j][c] = j == 0 ? 0 : aut[pi[j-1]][c];
+        }
+    return aut;
+}
+```
+
+O estado $m$ (padrão completo) também tem transições (usa $\pi[m-1]$), o que permite achar ocorrências sobrepostas.
+
+## 6. DP sobre o autômato: o uso mais poderoso
+
+Contar strings de comprimento $L$ sobre um alfabeto de tamanho $\sigma$ que **não contêm** o padrão $P$:
+
+$$f[\ell+1][\delta(j,c)] \mathrel{+}= f[\ell][j]\quad\text{para todo estado } j<m,\ c\in\Sigma\ \text{com}\ \delta(j,c)<m.$$
+
+Resposta: $\sum_{j<m} f[L][j]$. Custo $O(L\,m\,\sigma)$. Como a transição é linear, para $L$ enorme usa-se **exponenciação de matriz** $m\times m$: $O(m^3\log L)$.
+
+!!! example "Evitar `aa` em strings binárias"
+    $P=\texttt{aa}$, estados $\{0,1\}$: de 0, `a`→1, `b`→0; de 1, `a`→morto, `b`→0. A matriz é $\begin{pmatrix}1&1\\1&0\end{pmatrix}$ e o número de strings de tamanho $L$ é um Fibonacci. Exatamente a contagem clássica de binários sem dois 1s seguidos.
+
+## 7. Generalizações
+
+| Estrutura | Para quê | Relação com KMP |
+|---|---|---|
+| Aho–Corasick | Vários padrões ao mesmo tempo | Trie + links de falha (falha = $\pi$ generalizado) |
+| Função Z | Prefixos comuns em cada posição | Equivalente a $\pi$ em informação |
+| Suffix automaton | Todas as substrings | Autômato mínimo de sufixos |
+| Hashing | Comparação probabilística | Alternativa, sem prova determinística |
+
+## 8. Problemas para praticar
+
+- CSES: *String Matching*, *Finding Borders*, *Finding Periods*, *Pattern Positions*.
+- Codeforces 126B *Password* (border que também aparece no meio).
+- DP com autômato: contar strings que evitam/contêm um padrão (módulo $10^9+7$).

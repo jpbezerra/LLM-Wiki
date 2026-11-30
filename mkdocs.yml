@@ -106,7 +106,6 @@ nav:
           - D&C, MONGE E MEDIANAS: estudos/maratona-sbc/divisao-e-conquista-medianas.md
           - RAIZ QUADRADA E BATCHES: estudos/maratona-sbc/raiz-quadrada-batches.md
           - PUSH-RELABEL: estudos/maratona-sbc/push-relabel.md
-          - HARDWARE DAS SEDES: estudos/maratona-sbc/hardware-sedes-maratona.md
           - RADIX HEAP E DIJKSTRA: estudos/maratona-sbc/radix-heap-dijkstra.md
       - OTIMIZAÇÃO DE JOINS (BANCOS DE DADOS): estudos/otimizacao-de-joins.md
       - "BEND2: TIPOS DEPENDENTES E PROVAS FORMAIS": estudos/bend2-tipos-dependentes-provas-formais.md

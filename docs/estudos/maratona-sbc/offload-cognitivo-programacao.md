@@ -47,3 +47,37 @@ A maratona é um espaço onde a IA **não está disponível** na prova (e proble
 2. Só depois peça pista (não a solução) à IA ou ao editorial.
 3. Reimplemente do zero, sem copiar.
 4. Anote o **padrão** (ex.: "mediana → busca binária + $\pm1$") num caderno de técnicas.
+
+## 6. Aprofundando o efeito Google
+
+Sparrow et al. (2011) usaram quatro experimentos. Em resumo (conforme o artigo): (1) pensar em questões difíceis ativa conceitos ligados a buscadores; (2) quem acreditava que a informação ficaria salva lembrava menos dela; (3) as pessoas lembravam melhor **onde** a informação estava salva do que o **conteúdo**; (4) lembravam melhor o caminho (pasta) do que o conteúdo. A leitura de **memória transativa** — saber quem/onde sabe — se estende ao buscador.
+
+Limites: amostras de estudantes universitários, tarefas curtas de laboratório; replicações posteriores do efeito de "priming" por palavras tiveram resultado misto, então convém tratar o resultado como evidência sugestiva e não como lei.
+
+## 7. Offload bom vs offload ruim
+
+Distinção útil da psicologia da aprendizagem (conhecimento geral, não das referências):
+
+- **Dificuldades desejáveis** (Bjork): recuperar a informação com esforço, espaçar o estudo e intercalar tipos de problema produzem retenção mais durável do que reler ou receber a resposta pronta.
+- **Efeito de reversão da expertise:** apoios que ajudam iniciantes (exemplos resolvidos) atrapalham ou são desnecessários para quem já domina o tema.
+- **Offload de rotina vs offload de raciocínio:** delegar sintaxe, boilerplate e formatação libera atenção; delegar a **modelagem do problema** elimina justamente a parte que se quer treinar.
+
+## 8. Mapeando para programação competitiva
+
+| Etapa do problema | Delegar à IA? |
+|---|---|
+| Lembrar sintaxe da STL | Sim, baixo risco |
+| Gerar casos de teste e brute force | Com cuidado: você deve entender o brute |
+| Achar a observação-chave | Evitar enquanto treina |
+| Provar complexidade | Evitar; treina rigor |
+| Depurar WA | Pedir pista, não correção |
+
+## 9. Como ler os surveys de LLM em engenharia de software
+
+Os três surveys (Hou, Jiang, Wang) são **mapeamentos da literatura**, não experimentos: mostram o que foi feito (código, teste, reparo), com viés para benchmarks como HumanEval. Já Semenkin et al. descrevem um sistema (autocomplete local de linha inteira) com métricas do produto. Esses tipos de evidência respondem perguntas diferentes: capacidade técnica da IA, e **não** efeito na aprendizagem humana, que é o assunto de Gerlich e de Valovy & Buchalcevova.
+
+## 10. Perguntas abertas para estudar
+
+1. O treino em maratona transfere para o trabalho real quando a IA faz parte do ambiente?
+2. Que parte do esforço de resolução é "necessária" para aprender (ver *dificuldades desejáveis*)?
+3. Como medir pensamento crítico de modo que não seja só autorrelato?

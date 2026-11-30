@@ -66,3 +66,41 @@ A implementação do KACTL é um exemplo compacto com relabel global e gap, boa 
 - Redes densas ou grandes onde Dinic degenera.
 - Corte mínimo (segmentação de imagem, projeto de seleção/*project selection*), emparelhamento máximo e fluxos em grafos bipartidos grandes.
 - Dinic costuma ser suficiente e mais simples; push-relabel com heurísticas é o plano B quando o TLE aparece.
+
+## 7. Prova do limite de relabels (esboço)
+
+**Lema 1.** Em qualquer momento, se $v$ é ativo, existe caminho residual de $v$ até $s$ (o excesso veio de $s$ e pode ser devolvido).
+
+**Lema 2.** Daí $h(v)\le h(s)+(|V|-1)=2|V|-1$, e como a altura só aumenta, cada vértice sofre $\le 2|V|-1$ relabels: total $O(V^2)$.
+
+**Pushes saturantes** ($\delta=c_f$): entre dois saturantes na mesma aresta $(u,v)$, ambas as alturas precisam subir (primeiro $v$ acima de $u$ para devolver, depois $u$ acima de $v$): $O(V)$ por aresta, total $O(VE)$.
+
+**Pushes não saturantes:** argumento de potencial $\Phi=\sum_{v\ \text{ativo}}h(v)$; cada um reduz $\Phi$ (o vértice deixa de ser ativo) e as demais operações aumentam $\Phi$ em $O(V^2E)$ no total. Daí o $O(V^2E)$ do genérico; com a regra FIFO sai $O(V^3)$.
+
+## 8. Exemplo pequeno
+
+Rede: $s\to a$ (cap 3), $s\to b$ (cap 2), $a\to t$ (cap 2), $a\to b$ (cap 1), $b\to t$ (cap 3).
+
+1. Inicializa: $h(s)=4$, resto 0; satura $s\to a$ e $s\to b$: $e(a)=3$, $e(b)=2$.
+2. $a$ ativo, mas $h(a)=0$ não é maior que $h(t)=0$: relabel $h(a)=1$. Push $a\to t$ de 2 ($e(a)=1$), push $a\to b$ de 1 (agora $h(b)$ precisa ser 0 para ser admissível; está) → $e(b)=3$.
+3. $b$: relabel $h(b)=1$, push $b\to t$ de 3. Fim: fluxo $=5$, igual ao corte $\{a\to t, b\to t\}=2+3$.
+
+## 9. Aplicações clássicas com corte mínimo
+
+- **Seleção de projetos** (lucro com dependências): fonte→projeto com capacidade = lucro, ferramenta→sumidouro com custo, dependência com capacidade $\infty$. Lucro máximo = soma dos lucros $-$ corte mínimo.
+- **Emparelhamento bipartido máximo** (ver Hopcroft–Karp, mais simples para unitários).
+- **Corte mínimo de vértices:** divide cada vértice em $v_{in}\to v_{out}$ com capacidade 1.
+
+## 10. Comparação prática
+
+| | Dinic | Push-Relabel |
+|---|---|---|
+| Pior caso | $O(V^2E)$ | $O(V^2\sqrt E)$ (maior rótulo) |
+| Grafos unitários | $O(E\sqrt V)$ | Sem ganho especial |
+| Esparso comum | Muito rápido | Similar |
+| Denso/grande | Pode degenerar | Costuma ganhar |
+| Código | Curto | Médio, mas há versões prontas |
+
+## 11. Problemas para praticar
+
+CSES: *Download Speed*, *Police Chase* (corte mínimo), *School Dance* (emparelhamento), *Distinct Routes* (caminhos disjuntos nas arestas). Em geral, tente Dinic primeiro e use push-relabel só se o tempo apertar.

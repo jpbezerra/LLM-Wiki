@@ -62,3 +62,50 @@ No Dijkstra, use *lazy deletion*: ao extrair $(d,v)$ com $d>\text{dist}[v]$, ign
 - Ganho prático típico de 2–5× sobre `priority_queue`, por ter melhor localidade de cache.
 - **Não** funciona com pesos negativos nem reais arbitrários (a monotonicidade e o limite $C$ se perdem).
 - O trabalho de Costa et al. (2025) compara empiricamente essas filas monótonas e é bom ponto de partida para decidir entre Dial, radix heap e heap binário.
+
+## 6. Exemplo de execução
+
+Chaves inseridas com $\text{last}=0$: $5,\,9,\,3$. Em binário: $5=101$, $9=1001$, $3=011$.
+
+| Chave | $x\oplus 0$ | balde |
+|---|---|---|
+| 5 | 101 | 3 |
+| 9 | 1001 | 4 |
+| 3 | 011 | 2 |
+
+`pop`: balde 0 vazio; primeiro balde não vazio é o 2 (chave 3), logo $\text{last}=3$ e sai 3. Depois, balde 3 (chave 5): $\text{last}=5$, e o 5 é extraído. O 9 ($1001\oplus 0101=1100$) permanece no balde 4 até virar o mínimo. As chaves **nunca voltam** a um balde de índice maior, que é a base da prova.
+
+## 7. Dijkstra com radix heap
+
+```cpp
+vector<ll> dijkstra(int s, const vector<vector<pair<int,int>>> &g) {
+    vector<ll> d(g.size(), INF); RadixHeap h;
+    d[s] = 0; h.push(0, s);
+    while (h.sz) {
+        auto [du, u] = h.pop();
+        if (du > d[u]) continue;           // entrada obsoleta
+        for (auto [v, w] : g[u])
+            if (d[v] > du + w) { d[v] = du + w; h.push(d[v], v); }
+    }
+    return d;
+}
+```
+
+Requisito: as chaves empurradas são sempre $\ge$ `last`, o que vale porque $w\ge 0$. Chaves de 32 bits limitam $d$ a $<2^{32}$; use 64 bits (`__builtin_clzll`, 65 baldes) para distâncias maiores.
+
+## 8. Escolha da estrutura
+
+| Cenário | Escolha |
+|---|---|
+| Pesos pequenos, $C\le 10^3$ | Dial (baldes circulares) |
+| Pesos até $2^{32}$ ou mais | Radix heap |
+| Pesos reais ou negativos | `priority_queue` / Bellman–Ford |
+| Grafo pequeno | `priority_queue` basta, sem ganho |
+
+## 9. Por que a localidade de cache importa
+
+O radix heap só lê e escreve vetores sequenciais curtos, ao contrário das trocas aleatórias do heap binário. Em grafos com milhões de arestas, é o acesso à memória, e não a contagem de operações, que domina o tempo — por isso os ganhos práticos superam o que a diferença $\log V$ vs $\log C$ sugere.
+
+## 10. Problemas para praticar
+
+CSES *Shortest Routes I*, Library Checker *Shortest Path*, e qualquer problema de grade com pesos 0/1 (aí basta uma deque, caso extremo do Dial com $C=1$).
