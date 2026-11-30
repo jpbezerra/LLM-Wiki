@@ -1,6 +1,6 @@
-# REVISTA MARATONA SBC DE PROGRAMAÇÃO — REFERÊNCIAS APROFUNDADAS
+# PROGRAMAÇÃO COMPETITIVA — REFERÊNCIAS APROFUNDADAS
 
-Estudo das referências da *Revista Maratona SBC de Programação* (SBC/SOL, 2026): capítulos **1 a 9 e 11**. Os capítulos **10** (*Teoria de Roles para Formar Equipes de ICPC*) e **12** (*UnB na Final Nacional 2020–2025*) ficaram de fora a pedido.
+Estudo das referências do livro *Revista Maratona SBC de Programação* (SBC/SOL, 2026): capítulos **1 a 9 e 11**. Os capítulos **10** (*Teoria de Roles para Formar Equipes de ICPC*) e **12** (*UnB na Final Nacional 2020–2025*) ficaram de fora a pedido.
 
 Fonte: <https://books-sol.sbc.org.br/index.php/sbc/catalog/book/212>
 

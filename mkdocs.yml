@@ -98,7 +98,7 @@ nav:
           - "LLM.C: GPT EM C/CUDA": estudos/llm-do-zero/llm-c-kernels.md
           - NANOCHAT: estudos/llm-do-zero/nanochat.md
           - AUTORESEARCH: estudos/llm-do-zero/autoresearch.md
-      - REVISTA MARATONA SBC (REFERÊNCIAS):
+      - PROGRAMAÇÃO COMPETITIVA (REFERÊNCIAS):
           - estudos/maratona-sbc/index.md
           - KMP COMO AUTÔMATO: estudos/maratona-sbc/kmp-automato.md
           - OFFLOAD COGNITIVO E PROGRAMAÇÃO: estudos/maratona-sbc/offload-cognitivo-programacao.md
