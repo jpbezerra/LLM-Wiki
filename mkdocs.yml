@@ -88,6 +88,16 @@ nav:
           - estudos/computacao-quantica-ibm/index.md
           - AULA 1 - SISTEMAS ÚNICOS: estudos/computacao-quantica-ibm/aula-1.md
           - AULA 1 - IMPLEMENTAÇÃO EM QISKIT: estudos/computacao-quantica-ibm/aula-1-qiskit.md
+      - LLM DO ZERO:
+          - estudos/llm-do-zero/index.md
+          - MICROGRAD E AUTOGRAD: estudos/llm-do-zero/micrograd-autograd.md
+          - MICROGPT: estudos/llm-do-zero/microgpt.md
+          - MAKEMORE: estudos/llm-do-zero/makemore.md
+          - TOKENIZAÇÃO E BPE: estudos/llm-do-zero/tokenizacao-bpe.md
+          - TRANSFORMER E GPT (NANOGPT): estudos/llm-do-zero/transformer-gpt-nanogpt.md
+          - "LLM.C: GPT EM C/CUDA": estudos/llm-do-zero/llm-c-kernels.md
+          - NANOCHAT: estudos/llm-do-zero/nanochat.md
+          - AUTORESEARCH: estudos/llm-do-zero/autoresearch.md
       - OTIMIZAÇÃO DE JOINS (BANCOS DE DADOS): estudos/otimizacao-de-joins.md
       - "BEND2: TIPOS DEPENDENTES E PROVAS FORMAIS": estudos/bend2-tipos-dependentes-provas-formais.md
   - Faculdade:

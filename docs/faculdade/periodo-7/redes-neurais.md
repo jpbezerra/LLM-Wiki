@@ -851,3 +851,6 @@ Divisão em conjuntos de **Treinamento, Validação e Teste**, estatisticamente 
 ### Entrega
 
 Apresentação final com todos os integrantes do grupo, cobrindo a estrutura experimental e a interpretação dos resultados, com entrega de PPT e código ao final do semestre. Repositório de apoio da disciplina: [github.com/RomeroBarata/IF702-redes-neurais](https://github.com/RomeroBarata/IF702-redes-neurais).
+
+!!! tip "Veja também"
+    Para construir tudo isso do zero (autograd, makemore, GPT, tokenizador, nanochat), veja a seção [LLM do zero](../../estudos/llm-do-zero/index.md).
