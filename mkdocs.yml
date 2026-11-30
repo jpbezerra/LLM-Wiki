@@ -85,6 +85,9 @@ nav:
           - "JEV: MODELOS DE DECISÃO": estudos/agentes-de-ia/jev-modelos-decisao.md
           - DREAMING E MEMÓRIA DE AGENTES (LAMIS MUKTA): estudos/agentes-de-ia/dreaming-memoria-agentes.md
           - "CAMADA DE CRITÉRIO: JULGAMENTO HUMANO PARA AGENTES": estudos/agentes-de-ia/camada-de-criterio.md
+          - ENGENHARIA DE CONTEXTO PARA AGENTES (ANTHROPIC): estudos/agentes-de-ia/engenharia-de-contexto-anthropic.md
+          - "COOKBOOK: FERRAMENTAS DE CONTEXT ENGINEERING": estudos/agentes-de-ia/cookbook-ferramentas-contexto.md
+          - "MEMENTO: LLMS QUE GERENCIAM O PRÓPRIO CONTEXTO": estudos/agentes-de-ia/memento-contexto-aprendido.md
       - COMPUTAÇÃO QUÂNTICA (IBM):
           - estudos/computacao-quantica-ibm/index.md
           - AULA 1 - SISTEMAS ÚNICOS: estudos/computacao-quantica-ibm/aula-1.md
