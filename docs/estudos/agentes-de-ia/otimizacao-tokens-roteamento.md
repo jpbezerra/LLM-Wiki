@@ -7,6 +7,8 @@
 
 Artigo: [Portal by Spotify cut my Claude Code token usage by 90%](https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90).
 
+Detalhes do plugin, dos hooks e das lições em [Portal by Spotify: 90% menos tokens](portal-spotify-shunt.md).
+
 **Ideia central**: a maior parte do que um agente de código faz **não é raciocínio, é I/O** — ler vários arquivos grandes para responder uma pergunta simples, ou gerar boilerplate repetitivo (testes, stubs de config) seguindo padrões já existentes. Isso consome tokens caros do modelo principal sem precisar da "inteligência" dele.
 
 ### Arquitetura em 3 camadas
