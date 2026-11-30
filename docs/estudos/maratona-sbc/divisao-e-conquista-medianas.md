@@ -2,7 +2,7 @@
 
 **Capítulos 4 e 11 da revista:** *Introdução à Otimização por Divisão e Conquista* (Pedro V. Sousa da Silva, André L. P. Guedes) e *Um Problema Interessante sobre Medianas* (Ivan Henrique Costa Petrin).
 
-**Referências aprofundadas:** Codeforces 868F *Yet Another Minimization Problem*; BOJ 11001 *Cooking*; CSES *Subarray Squares* (Laaksonen); ICPC WF 2017 *Money for Nothing*; Victor Sena Molero, *Algoritmos em matrizes monótonas e Monge convexas* (2021); Arvind Ramaswami, *A technique for some median-related problems*. (Atribuição ao capítulo por tema — a revista não separa as referências por capítulo.)
+**Referências aprofundadas:** Codeforces 868F *Yet Another Minimization Problem*; BOJ 11001 (Baekjoon); CSES *Subarray Squares* (Laaksonen); ICPC WF 2017 *Money for Nothing*; Victor Sena Molero, *Algoritmos em matrizes monótonas e Monge convexas* (2021); Arvind Ramaswami, *A technique for some median-related problems*. (Atribuição ao capítulo por tema — a revista não separa as referências por capítulo.)
 
 ## 1. A DP que se quer acelerar
 
@@ -40,7 +40,7 @@ Isso implica $\text{opt}$ monótono. Exemplos: $C(j,i)=(S_i-S_j)^2$ (soma de pre
 
 !!! example "Exemplos dos problemas das referências"
     - **CF 868F:** particionar um array em $k$ segmentos minimizando a soma de pares iguais em cada segmento → D&C opt + Mo-like.
-    - **BOJ 11001:** custo $T_j(i - j)$... versão com custo linear/Monge, resolvida direto por D&C opt.
+    - **BOJ 11001 (Baekjoon):** problema de D&C opt citado pelo capítulo; não verifiquei o enunciado, então confira-o antes de usá-lo como exemplo.
     - **CSES Subarray Squares:** minimizar soma dos quadrados das somas de $k$ subarrays → o mesmo esquema, com $C(j,i)=(S_i-S_j)^2$.
 
 ## 4. Matrizes monótonas e SMAWK
