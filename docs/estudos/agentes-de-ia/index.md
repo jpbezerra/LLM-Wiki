@@ -9,6 +9,7 @@ Como agentes de IA (coding agents e agentes de decisão em geral) são construí
 - [Portal by Spotify: 90% menos tokens](portal-spotify-shunt.md) — estudo detalhado do artigo do Spotify: modos, hooks do plugin shunt, scripts, lições e limites.
 - [Fine-tuning agêntico: a abordagem da Meta](fine-tuning-agentico-meta.md) — "aprender" sem retreinar pesos, via edição validada de arquivos de conhecimento/procedimento.
 - [Jev: modelos de decisão](jev-modelos-decisao.md) — um modelo "System One" feito para decisões estruturadas em vez de prosa, e seu desempenho como juiz barato.
+- [Dreaming e memória de agentes (Lamis Mukta)](dreaming-memoria-agentes.md) — da memória dentro da sessão ao "dreaming" fora dela: guardrails de produção, API oficial e a camada de critério.
 
-!!! note "Por que esses cinco estão juntos"
-    Todos tratam do mesmo problema de fundo — como fazer um agente de IA raciocinar bem sem desperdiçar tempo/dinheiro/contexto em trabalho que não precisa do modelo mais caro/forte. Harness é a infraestrutura geral; roteamento de tokens é a otimização de custo tático; fine-tuning agêntico da Meta é a otimização de qualidade/conhecimento ao longo do tempo; Jev é um modelo inteiro desenhado só para a parte de "decisão/roteamento" desse ciclo.
+!!! note "Por que esses seis estão juntos"
+    Todos tratam do mesmo problema de fundo — como fazer um agente de IA raciocinar bem sem desperdiçar tempo/dinheiro/contexto em trabalho que não precisa do modelo mais caro/forte. Harness é a infraestrutura geral; roteamento de tokens é a otimização de custo tático; fine-tuning agêntico da Meta é a otimização de qualidade/conhecimento ao longo do tempo; Jev é um modelo inteiro desenhado só para a parte de "decisão/roteamento" desse ciclo. Dreaming e memória tratam de como o agente acumula aprendizado entre sessões, sem trocar o modelo.
