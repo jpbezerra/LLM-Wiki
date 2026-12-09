@@ -3,7 +3,7 @@
 !!! note "Sobre esta página"
     Disciplina **CIN0161 – Tecnologia, Diversidade, Equidade e Inclusão (TDEI)**, do Centro de Informática (CIn) da UFPE. A disciplina aborda Diversidade e Inclusão sob a perspectiva de Engenharia de Software, cobrindo **cinco dimensões de diversidade** (gênero/sexualidade, raça/etnia, idade, deficiência e neurodivergência) sob **duas perspectivas**: a dos usuários (requisitos de software) e a das equipes de desenvolvimento (aspectos humanos de Engenharia de Software), além de alguns aspectos de sustentabilidade. Boa parte do material é composta por **artigos acadêmicos** (não apenas slides), lidos previamente pelos alunos para discussão em sala — por isso esta página resume fielmente o conteúdo de cada artigo, além dos slides do professor quando existentes.
 
-    Esta página cobre as aulas para as quais já havia material disponível no momento da escrita (Aulas 1, 2, 4, 5, 6, 7, 8, 9, 10 e 11). As demais aulas do cronograma serão adicionadas conforme o material for disponibilizado.
+    Esta página cobre as aulas para as quais já havia material disponível no momento da escrita (Aulas 1, 2 e 4 a 14). As demais aulas do cronograma serão adicionadas conforme o material for disponibilizado.
 
 ## Aula 1 — Apresentação da disciplina
 
@@ -365,7 +365,229 @@ Estudos sobre **Developer Experience (DX)** de pessoas LGBTQIA+ em times ágeis 
 !!! warning "Retrocesso das iniciativas de DEI"
     Os slides documentam o retrocesso das iniciativas de DEI, com efeito direto sobre a pesquisa e as iniciativas voltadas a grupos como o público LGBTQIAPN+: ordens executivas nos EUA (jan. 2025) contra programas de DEI; organizações como *Girls in Tech* e *Women Who Code* encerraram ou se reestruturaram; Meta encerrou metas de representação; Google removeu Pride Month/Black History Month do Google Agenda; Amazon removeu seções sobre equidade racial e **direitos LGBTQ+** do site; Microsoft dispensou sua equipe de DEI; interrupção de ~2.000 projetos da NSF (US$ 697 milhões), incluindo o **GenderMag**; queda estimada de 10% nas publicações sobre DEI em Engenharia de Software entre 2024 e 2025. Relatório **"Diversity Wins"** (McKinsey, 2020), citado nos mesmos slides como contraponto de mercado: diversidade de gênero na diretoria associada a 25% mais chance de lucratividade acima da média; diferença de 48% de desempenho entre empresas mais e menos diversas.
 
-## Aulas 12 a 16
+## Aula 12 — Gestão de Diversidade e Inclusão em equipes de software
+
+!!! note "Nota sobre numeração"
+    O material das Aulas 12 a 14 chegou num lote único de PDFs, sem o cronograma oficial junto. A divisão em três aulas e a numeração abaixo foram inferidas pelo conteúdo e pela ordem dos arquivos. O mesmo lote trazia de novo materiais já resumidos nas Aulas 10 e 11 (Kohl & Prikladnicki, Canedo et al., Guzmán et al., Rodríguez-Pérez et al. e os slides "Diversidade e Inclusão em Equipes de Software").
+
+Esta aula muda o foco das barreiras para as **práticas**: o que empresas e times fazem, ou deveriam fazer, para construir e manter equipes diversas.
+
+### Times diversos no Google
+
+**"Building and Sustaining Ethnically, Racially, and Gender Diverse Software Engineering Teams: A Study at Google"** (Dagan, Sarma, Chang et al.) — os autores identificaram alguns dos times mais diversos em gênero e raça do Google e entrevistaram **20 pessoas** (11 engenheiros de grupos sub-representados e 9 gestores). A análise temática, validada por *member-checking*, achou abordagens comuns de recrutamento, contratação e promoção de um ambiente inclusivo que formam um **ciclo de retroalimentação positivo**: um time inclusivo atrai pessoas diversas, que tornam o time mais inclusivo.
+
+!!! tip "Recomendações práticas"
+    - **Combinar top-down e bottom-up**: ações da liderança e ações de cada membro do time se reforçam.
+    - **Diversidade na liderança**: engenheiros de grupos sub-representados procuram diversidade também nos gestores.
+    - **Práticas obrigatórias de contratação**: por exemplo, entrevistar pelo menos **5 candidatos** antes de escolher.
+    - **Accountability**: gestores explicam o processo de decisão à liderança do time (ex.: o VP), mostrando que o grupo de candidatos era diverso.
+    - **Technical allyship**: pessoas em qualquer nível do time podem atuar como aliadas técnicas e ter papel ativo e duradouro na inclusão.
+
+O artigo lembra que a evidência sobre os benefícios da diversidade é mista, mas cita resultados positivos: estilos cognitivos diversos aumentam a novidade das features (Pretorius), diversidade de gênero e de tempo de casa predizem produtividade (Vasilescu), e a presença de mulheres reduz os *community smells* (Catolino).
+
+### Um modelo de gestão de D&I
+
+**"Towards a model for Managing Diversity and Inclusion in Software Development Teams"** (Miranda & Prikladnicki, PUCRS) parte da constatação de que não existe um modelo único para gerir diversidade, e de que muitos modelos se limitam a recrutar perfis diferentes. Os autores propõem um modelo inicial em **três etapas**:
+
+| Etapa | Foco | Principal desafio observado |
+| --- | --- | --- |
+| **Inclusão** | Chegada da pessoa à organização e ao time. Não é uma etapa estática. | O acolhimento da pessoa ingressante |
+| **Desenvolvimento** | Estratégias para **reter** pessoas de grupos de diversidade, valorizando suas contribuições | A compreensão do processo de inclusão pelos demais colaboradores |
+| **Representação** | Visibilidade desses grupos na mídia, na liderança e em funções-chave | — |
+
+A contribuição central é defender que D&I seja pensada **de forma estruturada** nos times, e não como ações soltas.
+
+### Maternidade em Engenharia de Software
+
+**"Investigating the Perceived Impact of Maternity on Software Engineering: a Women's Perspective"** (Rocha, Canedo, Pereira et al.) — survey com **141 mães** de vários países que trabalham na academia ou em empresas globais de tecnologia, analisado com métodos mistos.
+
+!!! note "Principais achados"
+    - Desafios socioculturais: **equilíbrio entre trabalho e vida**, piadas de mau gosto e **assédio moral**.
+    - Os preconceitos deixam as mulheres inseguras e com baixa confiança no próprio trabalho.
+    - Em geral **não há rede de apoio** durante e depois da licença-maternidade, o que gera sobrecarga.
+    - **61%** relatam ter uma ou nenhuma mulher em cargos de liderança no time ou departamento.
+
+O estudo mostra uma **interseccionalidade** pouco explorada: os desafios de ser mulher em TIC se ampliam quando ela é mãe.
+
+## Aula 13 — Neurodivergência em equipes de software
+
+Material central: slides **"Conexões neurodiversas: Neurodivergência, tecnologia e as novas fronteiras da pesquisa no CIn-UFPE"** (Kiev Gama), adaptados de uma palestra em Bari (jan. 2026), mais os artigos da linha de pesquisa do professor.
+
+!!! warning "Aviso dos próprios slides"
+    Se identificar com alguns dos desafios não significa ter TDAH ou autismo. Vídeos de 1 minuto no TikTok não são diagnóstico, que só um profissional pode fazer. Essas condições são um **espectro**, e um transtorno não define quem a pessoa é.
+
+### Conceitos base
+
+**Funções executivas (FE)** são os processos cognitivos de controle do comportamento. Os slides as dividem em dois grupos:
+
+| FE "frias" (cold) | FE "quentes" (hot) |
+| --- | --- |
+| Planejamento e organização | Regulação emocional |
+| Memória de trabalho | Motivação |
+| Atenção | Adiamento da gratificação |
+| Controle inibitório | Tolerância à frustração |
+
+Não há consenso sobre quais construtos compõem as FE: um livro de 2012 mapeia 33 deles, e a lista depende do autor.
+
+- **TDAH**: condição duradoura, da infância à vida adulta, que é um transtorno de **autorregulação** e do funcionamento executivo. Também envolve aspectos afetivos, de recompensa e de motivação. Afeta cerca de 5% a 7,1% da população mundial.
+- **TEA**: condição duradoura que afeta comunicação, comportamento e processamento sensorial. Manifesta-se de forma diferente em cada pessoa e tem **3 níveis**, conforme a intensidade do suporte necessário.
+- **Coocorrência**: TDAH e TEA aparecem juntos com frequência, muitas vezes com ansiedade generalizada, TOC e distúrbios do sono.
+- **Neurodiversidade**: perspectiva que vê essas condições como **variações naturais** do funcionamento cognitivo, e não como "transtornos".
+
+!!! example "Por que isso importa para quem faz software"
+    Desafios típicos de devs neurodivergentes: começar e terminar tarefas (procrastinação, inércia, dificuldade de trocar de contexto); desempenho afetado por FE ou sobrecarga sensorial; ansiedade por *masking*; síndrome do impostor; dificuldade de priorizar; **estimativa de esforço** prejudicada pela "cegueira temporal" (TDAH) ou pelo planejamento rígido (TEA); barreiras de colaboração por diferenças de comunicação ou fadiga social. Os slides resumem: "saiba você ou não, provavelmente existem devs neurodivergentes na sua equipe".
+
+### Uma lacuna na pesquisa
+
+O primeiro artigo sobre o tema em ES saiu no **ASSETS'15** (Morris, Begel & Wiedermann), e a lacuna continuou grande depois disso. O SLR de Rodríguez-Pérez et al. (2021) confirma que a pesquisa é escassa.
+
+**"Diversity and Inclusion Initiatives in Brazilian Software Development Companies: Comparing the Perspectives of Managers and Developers"** (Poncell & Gama, SBES 2022) comparou as visões de gestores e desenvolvedores sobre D&I. As empresas tratam D&I tanto como **ferramenta de negócio** (desempenho, imagem) quanto como resposta à desigualdade do mercado. Os desenvolvedores percebem o ambiente como acolhedor, mas com espaço para melhorar. A **neurodiversidade** apareceu como um grupo sub-representado e esquecido nas iniciativas, o que motivou a linha de pesquisa seguinte.
+
+### A linha de pesquisa do CIn
+
+1. **Estudo piloto (Gama & Lacerda, SBES 2023)** — *"Understanding and Supporting Neurodiverse Software Developers in Agile Teams"*, em parceria com a psicóloga Aline Lacerda (CFCH). Até então o foco da área em neurodiversidade estava nos **usuários**, não nos desenvolvedores. O estudo achou muitos desafios específicos de ES e concluiu que a neurodiversidade pode ser uma **vantagem competitiva** se o ambiente for adaptado. Nas palavras de um participante, depois de revelar a condição o gestor passou a propor "fazer de um jeito diferente que funcione melhor para você".
+
+2. **Estudo de caso sobre TDAH (Liebel, Langlois & Gama, ICSE-SEIS 2024)** — estudo qualitativo exploratório (19 entrevistas) com pessoas com TDAH trabalhando em ES.
+    - **Desafios**: organizar e estimar tarefas, manter a atenção, lidar com relações no trabalho, além de questões de saúde física e mental.
+    - **Pontos fortes**: criatividade, bom desempenho em resolver quebra-cabeças e capacidade de pensar à frente.
+
+3. **Grounded Theory sociotécnica (Gama, Liebel, Goulão, Lacerda & Lacerda, ICSE-SEIS 2025)** — *"A Socio-Technical Grounded Theory on the Effect of Cognitive Dysfunctions in the Performance of Software Developers with ADHD and Autism"*, com **25 pessoas neurodivergentes** (TEA e/ou TDAH) e **5 neurotípicas** para comparação.
+
+!!! note "Resumo da teoria"
+    - **Disfunções cognitivas**: dificuldade de iniciar tarefas desinteressantes ou desconhecidas; quebra do *flow*, que gera frustração; **hiperfoco** a ponto de esquecer necessidades básicas; problemas de organização, planejamento e flexibilidade cognitiva; desregulação emocional e **sensibilidade à rejeição**.
+    - **Jornada individual**: muitas pessoas reconhecem os traços em vídeos do YouTube ou depois do diagnóstico dos filhos. TCC e medicação são comuns, e o autoconhecimento pós-diagnóstico melhora a autoaceitação e as estratégias de trabalho.
+    - **Adaptações**: pair programming e co-working por call como *accountability* externa; **TDD** e divisão de tarefas para começar e planejar; horários flexíveis, menos reuniões e espaços silenciosos; calendários e alarmes; líderes que reorganizam o time nos dias ruins.
+    - Um instrumento validado de funções executivas (I-FERA II) mostrou diferenças entre os grupos neurotípico e neurodivergente.
+
+!!! tip "Implicações para a prática"
+    1. **Adaptar as práticas ágeis**: tarefas pequenas e bem definidas, com TDD para ajudar a começar.
+    2. **Apoiar o início das tarefas e o foco**: pair programming, de preferência com colegas conhecidos, comunicação escrita e calls abertas.
+    3. **Promover comunicação inclusiva**: treinamento e mentoria para membros neurodivergentes e neurotípicos.
+    4. **Flexibilizar o ambiente**: espaços silenciosos, remoto ou híbrido, ajustes sensoriais (luz, som, temperatura).
+    5. **Consciência e empatia na liderança**: reconhecer sinais e responder com flexibilidade, **sem patologizar**.
+    6. **Institucionalizar a inclusão**: políticas de neurodiversidade na organização toda e grupos de afinidade, indo além de adaptações individuais.
+    7. **Manter times estáveis**: menos trocas de composição reduzem a carga cognitiva e a ansiedade social.
+    8. **Respeitar a autonomia**: apoiar as estratégias pessoais sem impor nenhuma.
+
+    Segundo os autores, já existiam muitos guias de acomodação de neurodivergentes no trabalho, mas **nenhum focado em engenheiros de software**.
+
+### Do catálogo às cartas (NeurAgile)
+
+**"From Catalog to Cards: A Two-Cycle Experience of Applying Neuroinclusive Agile Practices in Software Engineering Team-Based Learning"** (C. Lacerda, Gama & A. Lacerda) relata dois ciclos de **pesquisa-ação** em disciplinas de ES:
+
+| Ciclo | O que foi feito | Resultado |
+| --- | --- | --- |
+| 1 | **Catálogo de Recomendações Neuroinclusivas para Times Ágeis**: **34 recomendações** em 3 categorias (**Práticas Ágeis**, **Comunicação e Interação Social**, **Liderança e Organização**), aplicado com **117 alunos em 17 times** | As recomendações eram viáveis, mas o formato de catálogo dificultava a adoção e a compreensão |
+| 2 | O catálogo virou um **kit de cartas físicas**, avaliado com **14 alunos** (neurotípicos e neurodivergentes) num questionário Likert de 7 pontos sobre utilidade, facilidade de uso, de aprendizado e satisfação | Alta utilidade e facilidade de aprendizado percebidas, com destaque para recomendações que **reduzem a carga cognitiva** |
+
+As cartas seguem um estilo "alexandrino", inspirado em *design patterns* e nas cartas de Mary Shaw, com frente e verso. Como cartas físicas têm alcance limitado, elas viraram um web app: **neuragile.cin.ufpe.br**. Limitações: ainda não se sabe quais práticas são mais eficazes, nem toda prática boa para uma pessoa com TDAH serve para todas, e falta validar com profissionais (até agora só foi usado com estudantes).
+
+### LLMs como apoio
+
+LLMs podem ajudar a iniciar e quebrar tarefas, priorizar, planejar e gerenciar o tempo, e comunicar. Um exemplo citado é o **Tether**, ferramenta de produtividade para devs com TDAH que acompanha a atividade em segundo plano, usa IA para ajudar a priorizar (menos fadiga de decisão), lembra de fazer pausas (contra o hiperfoco) e usa **gamificação** contra a procrastinação.
+
+## Aula 14 — Acolhimento de pessoas com deficiência em equipes de software
+
+Aula convidada de **Thayssa Águila da Rocha** (doutoranda em Computação na UFPA, grupo HIT), com questionário de percepção antes e depois da aula e discussão em grupos.
+
+### Contexto: a lacuna de empregabilidade
+
+!!! danger "Números"
+    - A taxa de emprego de PcD no Brasil é de **26,6%**, contra **60,7%** das pessoas sem deficiência (IBGE, 2023). Nos EUA, os números são 45% e 81%.
+    - Só **1,27%** das vagas formais abertas no Brasil em 2025 foram ocupadas por PcD, mesmo com a **Lei de Cotas** (Lei 8.213/1991) e a **Lei Brasileira de Inclusão** (2015).
+    - Nas vagas de desenvolvimento de software entre 2020 e 2025, a deficiência **física** caiu de 47,9% para 38,6%, e a **intelectual** subiu de 4,8% para **23,6%** (MTE).
+
+O **trabalho remoto** no Brasil foi de 5,8% (2019) para 8,4% (2022) e recuou para 7,9% em 2025. Para PcD, ele reduz barreiras de deslocamento e amplia a autonomia, mas traz desafios próprios de comunicação, coordenação e visibilidade do trabalho. A crítica central da aula: PcD ainda são tratadas sobretudo como **usuárias a acomodar**, raramente como **colegas e protagonistas**.
+
+### Bases teóricas
+
+**Engenharia de Software e CSCW.** Times de desenvolvimento são **sistemas sociotécnicos**. O **Distributed Collaboration Framework** (Olson & Olson, 2014) explica o que faz a colaboração remota funcionar:
+
+| Fator | O que significa |
+| --- | --- |
+| *Common ground* | Saber o que o outro sabe, não pensar igual |
+| *Work coupling* | Quais atividades exigem proximidade física |
+| *Technology readiness* | Estabilidade, acessibilidade e disponibilidade das ferramentas |
+| *Readiness for collaboration* | Confiança e compromisso no time |
+| *Organizational management* | Estrutura organizacional e montagem do time |
+
+Os arranjos de trabalho possíveis são co-localizado, distribuído, remoto-first e híbrido (Santos & Ralph, 2022).
+
+**HCI crítica.**
+
+- **Capacitismo** (*ableism*): sistema que atribui valor a corpos e mentes conforme normas de normalidade e produtividade, muitas vezes sem intenção explícita de discriminar (Sum et al., 2024).
+- **Disability Justice** (2005): movimento liderado por ativistas negros, indígenas e queer com deficiência. Tira a acessibilidade do lugar de "conserto técnico" e a coloca como questão de **poder, equidade e interdependência**.
+- **Interdependência**: depender de pessoas e de tecnologia não é falha individual, é uma condição de todos (Bennett, Rosner & Taylor, 2020).
+- **"Nada sobre nós, sem nós"**: pesquisa e design precisam centrar a voz das PcD, não de intermediários como cuidadores ou especialistas (Spiel et al., 2020).
+
+**Acessibilidade social** (Jang, Carrington & Begel, 2026): acesso não é só a tecnologia funcionar, é algo social, relacional e político. Uma cadeira de rodas pode funcionar perfeitamente e ainda haver problema de acessibilidade se a pessoa sofre preconceito ou depende sempre de terceiros por mau planejamento. O conceito se operacionaliza em **três praxes** em ciclo:
+
+| Praxe | Pergunta |
+| --- | --- |
+| **Artefato** | O que estamos criando? (apps, próteses, sistemas de comunicação) |
+| **Ecossistema** | Como o acesso é negociado entre pessoas? (família, comunidade, instituições) |
+| **Epistemologia** | Quem define o que é acessibilidade? |
+
+**Engenharia Semiótica** (de Souza, 2005). Um signo é algo que representa algo para alguém, e semiose é o processo contínuo de interpretação. Na interface, cada ícone, rótulo ou mensagem de erro é um signo. A **metacomunicação** é a mensagem que o designer envia ao usuário por meio do sistema (o "preposto do designer"): codificada **uma vez** no design e decodificada **a cada interação**.
+
+!!! note "PcD como desenvolvedoras, pela Engenharia Semiótica (Rocha et al., IHC 2026 – WoPES)"
+    O artigo parte de que a falta de acessibilidade costuma ser atribuída à falta de empatia e de conhecimento de normas, e que a indústria trata acessibilidade como **requisito de conformidade**, não como atributo de qualidade. A proposta é ligar os atributos da metacomunicação às vantagens de ter **PcD em papéis centrais** de todo o processo de desenvolvimento.
+
+**Padrões.** As **WCAG** (W3C) organizam a acessibilidade digital nos princípios **POUR** (**P**erceptível, **O**perável, Compreensível/***U**nderstandable*, **R**obusto), com critérios em três níveis (A, AA, AAA). No Brasil, dialogam com normas da ABNT e com o **e-MAG** (Modelo de Acessibilidade em Governo Eletrônico). Ainda assim, **conformidade técnica sozinha não garante inclusão**.
+
+### A linha de pesquisa da autora
+
+| # | Estudo | Achado principal |
+| --- | --- | --- |
+| 1 | **SLR, CSCW 2025** | De **572 → 39** artigos: pessoas cegas ou com baixa visão dominam a pesquisa, programação é o papel mais comum e PcD criam *workarounds* para participar |
+| 2 | SLR (versão prévia), ESEM 2024 | Além da crise de diversidade, há uma **crise de inclusão** de PcD como membros de times |
+| 3 | **Diagnóstico de campo, ICSE-SEIS 2026** | 99 respostas e 14 entrevistas: a comunicação parece inclusiva para líderes e colegas, mas só as PcD relatam **barreiras invisíveis** |
+| 4 | **Hackathon afirmativo, CHASE 2025** e LLMs, WASHES 2026 | Iniciativa da indústria com 211 inscrições, 50 participantes, **10 contratações** e 146 pessoas no banco de talentos. Num focus group com 14 propostas, a inovação inclusiva cresce quando PcD **lideram**, e não só se beneficiam |
+| 5 | Pesquisa-ação (tese) | Em andamento |
+
+### SLR: "How are People with Disabilities Embraced in Software Development Teams?" (CSCW 2025)
+
+Revisão de estudos de 2013 a 2023, com codebook adaptado de Mack et al. Dos 572 artigos iniciais, 50 foram lidos por completo e 39 ficaram.
+
+!!! danger "Uma pesquisa concentrada"
+    - **74%** dos estudos focam em pessoas **cegas ou com baixa visão**. Neurodivergentes, pessoas com deficiência motora e pessoas surdas somam só um quarto da literatura.
+    - **38 de 40** menções a papéis no time são de **programador(a)**. Testador, designer e gerente juntos aparecem menos de 4 vezes.
+    - Só **15%** dos estudos (6 de 39) têm PcD como **coautoras**, e a maioria nem relata características da autoria.
+    - **33%** propõem ferramenta ou artefato, e 87% são empíricos, mas poucos avaliam soluções em uso real.
+
+    Conclusão: sabe-se pouco sobre outros tipos de deficiência e outros papéis, e a pesquisa é feita majoritariamente **sem PcD à mesa**.
+
+### Diagnóstico de campo: trabalho remoto e PcD (ICSE-SEIS 2026)
+
+**"Challenges and Enablers: Remote Work for People with Disabilities in Software Development Teams"** (Rocha, Teran, Mota, de Souza, Gama & Pinto) ouviu **líderes**, **colegas** e **PcD**.
+
+| | Líderes | Colegas | PcD |
+| --- | --- | --- | --- |
+| **Barreiras** | Reconhecem a necessidade de adaptações, mas as acham administráveis. Comunicação exige preparo extra (ex.: intérpretes). Às vezes **desconhecem a deficiência** de quem lideram | Veem o time como inclusivo, com poucas barreiras explícitas. Muitos não percebem diferença de tratamento, o que pode **invisibilizar** necessidades | Ferramentas pouco acessíveis e leitores de tela, falta de formatos alternativos. **Comunicação fragmentada** e preferências desalinhadas (escrito x vídeo). Confusão na atribuição de tarefas e pouca documentação. **Isolamento** e sobrecarga, agravados pelo remoto |
+| **Facilitadores** | Inclusão intencional e espaço de feedback. Processos ágeis bem definidos e documentação clara | Apoio proativo. Canais de comunicação claros (chat, vídeo, intérpretes). Reconhecimento do engajamento das PcD | Cultura colaborativa e respeitosa. Comunicação clara por múltiplos canais. Flexibilidade e empatia. Benefícios do próprio trabalho remoto |
+
+Na comunicação, **só PcD** relatam percepções neutras (9,5%), uma barreira invisível para líderes e colegas. A coordenação é bem avaliada, mas PcD relatam mais dificuldade com a clareza das tarefas. A cooperação é alta em todos os grupos.
+
+!!! tip "Implicações"
+    **Para a indústria**: políticas de divulgação e adaptação; treinar líderes e colegas em comunicação inclusiva; monitorar barreiras invisíveis com ciclos de feedback e auditorias de acessibilidade; investir em ferramentas compatíveis com tecnologias assistivas.
+
+    **Para a pesquisa**: pesquisar **com** PcD, não só **sobre** elas; combinar dados qualitativos com rastros comportamentais (repositórios, logs); fazer estudos longitudinais, interorganizacionais e interculturais; avaliar intervenções com ferramentas acessíveis.
+
+### Hackathon afirmativo (CHASE 2025)
+
+**"Affirmative Hackathon for Software Developers with Disabilities: An Industry Initiative"** relata a experiência da **Zup Innovation**, empresa brasileira, num hackathon **totalmente remoto** para atrair devs PcD, inspirado em empresas que captam talentos com hackathons e cursos. O problema tem dois lados: PcD têm dificuldade de achar vagas, e as empresas não têm profissionais com experiência em contratação e gestão inclusivas. Resultado: **50 participantes**, **10 contratações** e **146 pessoas** no banco de talentos.
+
+### Leitura complementar: as ondas da IHC
+
+Um artigo curto do workshop CAPAihc (IHC 2017) discute as **três ondas da IHC** à luz da teoria de **Bruno Latour**, junto com autores das Ciências Sociais (Eco, Geertz, Foucault, Spivak, Deleuze e Guattari). O objetivo é propor uma abordagem **transdisciplinar** para estudar o design e o uso de tecnologia, aproximando IHC e Ciências Sociais. Isso dá base para a virada crítica da IHC usada nesta aula.
+
+### Perguntas para discussão
+
+1. Você já estudou ou trabalhou num projeto com alguém com deficiência? O que funcionou e o que teria facilitado a participação dessa pessoa?
+2. Como o lema "nada sobre nós, sem nós" mudaria o design de um produto que você está desenvolvendo?
+3. Por que barreiras de comunicação ficam invisíveis para líderes e colegas? O que as tornaria visíveis?
+
+## Aulas 15 e 16
 
 !!! warning "Sem material disponível"
     Ainda não há material disponibilizado para estas aulas no momento da escrita desta página. A página será atualizada conforme o conteúdo for liberado ao longo do semestre.
