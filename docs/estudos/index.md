@@ -5,7 +5,7 @@ Resumos e anotações de tópicos que estudo por conta própria, fora da grade d
 ## Conteúdo
 
 - [NÚMEROS COMPLEXOS](numeros-complexos.md)
-- [AGENTES DE IA](agentes-de-ia/index.md) — harness e Pi, roteamento de tokens, fine-tuning agêntico (Meta), modelos de decisão (Jev), dreaming e memória de agentes, camada de critério.
+- [AGENTES DE IA](agentes-de-ia/index.md) — harness e Pi, roteamento de tokens, fine-tuning agêntico (Meta), modelos de decisão (Jev), dreaming e memória de agentes, camada de critério, travas para pipelines de ML.
 - [COMPUTAÇÃO QUÂNTICA (IBM)](computacao-quantica-ibm/index.md) — curso "Understanding Quantum Information and Computation" (IBM Quantum), aula a aula.
 - [LLM DO ZERO: A TRILHA DO KARPATHY](llm-do-zero/index.md) — sete repositórios (micrograd a autoresearch) para entender como um LLM é construído, treinado e melhorado por um agente.
 - [OTIMIZAÇÃO DE JOINS (BANCOS DE DADOS)](otimizacao-de-joins.md)
