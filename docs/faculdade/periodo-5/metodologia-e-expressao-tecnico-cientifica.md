@@ -63,9 +63,9 @@ Também compartilha o mesmo objeto das outras ciências, mas com finalidades dif
 O mapa conceitual abaixo situa esses quatro tipos como ramificações de um único "conhecimento": o **filosófico** nasce do raciocínio e da reflexão, gerando conceitos subjetivos; o **empírico (senso comum)** é obtido de ações não planejadas; o **teológico** se origina da crença e da fé, dependente de crenças individuais e da formação moral, e não está sujeito a negação ou confirmação; já o **científico** decorre do conhecimento sistemático, sujeito à natureza e à comprovação, com base na metodologia científica.
 
 ??? note "Mapas de referência (tabela e diagrama originais)"
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%201.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%201.webp)
 
 ## Ciência
 
@@ -81,7 +81,7 @@ O conhecimento científico é:
 **Validade do trabalho científico:** para que um trabalho tenha validade científica, é necessário que ele se enquadre na ciência (utilizando o método científico) e que tenha finalidade científica (produzindo um resultado verificável) — a combinação dessas duas condições é o que gera uma contribuição científica legítima.
 
 ??? note "Diagrama de referência"
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%202.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%202.webp)
 
 ## Método Científico
 
@@ -130,7 +130,7 @@ O ponto de partida do método dialético na pesquisa é a análise crítica do o
 **O caminho do método:** o ciclo indutivo-dedutivo parte da **observação** de fatos, que leva à **formulação** de hipóteses gerais; essas hipóteses passam por **verificação**, consolidando-se em **leis**. A partir das leis, nova **formulação** gera hipóteses ainda mais gerais, que passam por **verificação dedutiva** até se tornarem **teorias**; por fim, a **dedução** a partir de uma hipótese fecha o ciclo em um **sistema** teórico coerente.
 
 ??? note "Diagrama de referência"
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%203.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%203.webp)
 
 O método científico, de forma geral, é composto por hipóteses, leis e formas de raciocínio.
 
@@ -160,7 +160,7 @@ Uma hipótese é um pressuposto — uma tentativa de explicar o que ainda não s
 **Esquema da hipótese:** um modelo científico relaciona uma variável dependente a uma variável independente através de uma função, $Y = f \cdot X$, onde a função representa os parâmetros e relacionamentos internos do modelo.
 
 ??? note "Diagrama de referência"
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%204.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%204.webp)
 
 **Tipos de variáveis** envolvidas em uma hipótese:
 
@@ -182,18 +182,18 @@ As seções abaixo cobrem as principais classificações e metodologias de pesqu
 De forma resumida, a pesquisa científica se classifica em quatro eixos: quanto à **natureza** (básica ou aplicada), quanto aos **objetivos** (exploratória, descritiva ou explicativa), quanto aos **procedimentos** (experimental, operacional ou estudo de caso) e, dentro dos procedimentos, quanto ao **local** (laboratório e/ou campo).
 
 ??? note "Slides originais (outline e diagrama)"
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%205.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%205.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%206.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%206.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%207.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%207.webp)
 
 ### Pesquisa quanto à natureza
 
 A pesquisa científica, quanto à natureza, se divide em **Pesquisa Básica ou Fundamental** — que gera conhecimentos sem finalidade imediata, mas que são posteriormente utilizados pela pesquisa aplicada — e **Pesquisa Aplicada** — que gera produtos, processos e conhecimentos com finalidade imediata. Ambas, em conjunto, visam à melhoria da qualidade de vida.
 
 ??? note "Diagrama de referência"
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%208.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%208.webp)
 
 | | Pesquisa Básica | Pesquisa Tecnológica/Aplicada |
 |---|---|---|
@@ -328,9 +328,9 @@ A revisão de literatura serve para conhecer o que já existe, identificar oport
 - Inserir o pesquisador no contexto histórico, para mostrar familiaridade com o estado da arte.
 
 ??? note "Slides originais"
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%209.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%209.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%2010.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%2010.webp)
 
 ### Tipos de revisão
 
@@ -352,7 +352,7 @@ A revisão de literatura serve para conhecer o que já existe, identificar oport
 | | Síntese dos Dados | |
 
 ??? note "Diagrama de referência"
-    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%2011.png)
+    ![image.png](../../assets/faculdade/periodo5/metodologia-e-expressao-tecnico-cientifica/image%2011.webp)
 
 **Processo da revisão de escopo**: pergunta ampla → protocolo recomendado (ex: PRISMA-ScR) → busca → mapeamento/categorização dos dados → relatório descritivo.
 

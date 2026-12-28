@@ -20,9 +20,9 @@ Um **silogismo** é uma inferência em que uma proposição (a conclusão) decor
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%201.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%201.webp)
 
 ### Sentenças
 
@@ -33,7 +33,7 @@ Um **silogismo** é uma inferência em que uma proposição (a conclusão) decor
 - **Objeto → categoria** (classificação de um indivíduo específico):
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%202.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%202.webp)
 
 - **Categoria → categoria**, subdividida em:
 
@@ -50,7 +50,7 @@ Uma **contradição** ocorre quando a combinação de sentenças declarativas le
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%203.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%203.webp)
 
 **Tipo 2 — identificadas pelo quadrado de oposições**
 
@@ -62,7 +62,7 @@ Para identificar contradições do tipo 2, usamos o **quadrado de oposições**,
 - **O** — Algum $A$ não é $B$ (existencial negativa)
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%204.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%204.webp)
 
 | Relação | Condição | Exemplo |
 |---|---|---|
@@ -76,7 +76,7 @@ Para identificar contradições do tipo 2, usamos o **quadrado de oposições**,
 Um **ato de inferência** é o ato de tirar uma conclusão a partir de um conjunto de sentenças (as premissas).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%205.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%205.webp)
 
 **Validade do ato de inferência**
 
@@ -84,13 +84,13 @@ Um ato de inferência é **válido** (logicamente seguro) quando, em toda situa�
 
 !!! example "Válido com conclusão verdadeira"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%206.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%206.webp)
 
     O ato de inferência é válido e a conclusão também é verdadeira.
 
 !!! example "Válido com conclusão não verdadeira no mundo real"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%207.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%207.webp)
 
     O ato de inferência é válido, mas a conclusão não é verdadeira — está logicamente correto, mas não corresponde à realidade (uma premissa é falsa).
 
@@ -105,7 +105,7 @@ Um ato de inferência é **inválido** quando existe uma situação em que as pr
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%208.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%208.webp)
 
     Ato de inferência inválido: não é porque eu não possuo todo o ouro do mundo que eu não sou rico — a conclusão é falsa.
 
@@ -125,39 +125,39 @@ Diagramas de Venn são uma ferramenta visual útil para checar a validade de um 
 
 !!! example "Exemplo 1"
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%209.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%209.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/cb623669-c75b-4d1c-8699-b85946f84419.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/cb623669-c75b-4d1c-8699-b85946f84419.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/cbc75a60-98a0-4814-add1-94cca88d9f4d.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/cbc75a60-98a0-4814-add1-94cca88d9f4d.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/ce407048-6eae-4565-9912-764d1712e3f2.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/ce407048-6eae-4565-9912-764d1712e3f2.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/bfcd1549-a0a9-43b1-ad85-22b08267ec55.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/bfcd1549-a0a9-43b1-ad85-22b08267ec55.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/785399aa-ad17-4e14-b0a1-20ea3e578f04.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/785399aa-ad17-4e14-b0a1-20ea3e578f04.webp)
 
     O ato de inferência é **válido**.
 
 !!! example "Exemplo 2"
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2010.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2010.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/14818dc2-9b16-4cb7-b6d9-67dec568cf94.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/14818dc2-9b16-4cb7-b6d9-67dec568cf94.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/204a6ca2-f315-4459-b1c0-f1a95ed26a8d.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/204a6ca2-f315-4459-b1c0-f1a95ed26a8d.webp)
 
     Como existe um caso em que as premissas são verdadeiras, mas a conclusão não é, este ato de inferência **não é válido**.
 
 !!! example "Exemplo 3"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2011.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2011.webp)
 
     O ato de inferência é **válido**.
 
 !!! example "Exemplo 4"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2012.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2012.webp)
 
     O ato de inferência **não é válido**.
 
@@ -170,17 +170,17 @@ Quando essa inconsistência não é imediatamente aparente, dizemos que $C$ cont
 !!! example "Contradição implícita"
     1. $C = \{$"Todo humano é mortal", "Nenhum anjo é mortal", "Gabriel é um anjo", "Gabriel é humano"$\}$ — contradição implícita.
 
-    2. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2013.png)
+    2. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2013.webp)
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2014.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2014.webp)
 
-    3. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2015.png)
+    3. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2015.webp)
 
         ??? note "Imagens de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2016.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2016.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2017.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2017.webp)
 
         Logo, a inferência é inválida.
 
@@ -188,30 +188,30 @@ $C$ também é inconsistente se houver uma **contradição explícita**:
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2018.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2018.webp)
 
 !!! example "Determinando consistência"
     Determine e justifique se o seguinte conjunto de sentenças é consistente:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2019.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2019.webp)
 
     O conjunto de sentenças é **consistente**, pois existe um caso em que $x$ é $B$ — ou seja, existe um caso em que o conjunto inteiro é verdadeiro:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2020.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2020.webp)
 
 ### Paradoxos
 
 !!! warning "Paradoxo do Barbeiro"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2021.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2021.webp)
 
     Se o barbeiro barbeia a si mesmo, há uma contradição (ele só barbeia quem não se barbeia). Se o barbeiro não barbeia a si mesmo, então ele se encaixa na categoria de quem o barbeiro deveria barbear — mas essa categoria é ele mesmo, então ele deveria se barbear.
 
 !!! warning "Paradoxo de Russell"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2022.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2022.webp)
 
 ## Lógica Simbólica de Boole e Frege
 
@@ -228,19 +228,19 @@ A lógica simbólica de Frege é um método preciso de representação e manipul
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2023.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2023.webp)
 
     Representando como conjunto:
 
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2024.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2024.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2025.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2025.webp)
 
     O conjunto é consistente se cada argumento resultar em `1`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2026.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2026.webp)
 
     Há um caso em que as três proposições valem `1`, logo é um conjunto consistente.
 
@@ -251,80 +251,80 @@ A **sintaxe** compreende as regras de formação (sem se preocupar com o signifi
 **Alfabeto**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2027.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2027.webp)
 
 $\Sigma^*$ representa o conjunto de **todas** as sequências (expressões) construídas a partir do alfabeto $\Sigma$, incluindo a sequência vazia.
 
 **Conjunto $\Sigma^*$**
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2028.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2028.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2029.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2029.webp)
 
 Note que há muitas expressões em $\Sigma^*$ que não têm nenhum significado lógico válido.
 
 **Definição dos operadores**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2030.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2030.webp)
 
 ### Conjuntos indutivos
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2031.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2031.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2032.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2032.webp)
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2033.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2033.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2034.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2034.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2035.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2035.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2036.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2036.webp)
 
 ### Expressões legítimas
 
 Um conjunto indutivo que contém apenas as expressões, construídas a partir do alfabeto $\Sigma$, que têm significado lógico válido (dentro da lógica simbólica/álgebra booleana) — esse conjunto é chamado de $\langle expr \rangle$ ou **PROP**.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2037.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2037.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2038.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2038.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2039.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2039.webp)
 
 $\langle expr \rangle$ é o **fecho indutivo** de $X$ sobre $F$.
 
 **Definindo $\langle expr \rangle$ — de cima para baixo**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2040.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2040.webp)
 
 **Definindo $\langle expr \rangle$ — de baixo para cima**
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2041.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2041.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2042.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2042.webp)
 
 **Relacionando as duas definições**
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2043.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2043.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2044.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2044.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2045.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2045.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2046.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2046.webp)
 
 ### Conjuntos livremente gerados
 
-Seja $A$ um conjunto qualquer e $X$ um subconjunto de $A$ (analogia a $A = $ PROP). Suponha que $F$ seja um conjunto de funções sobre $A$, cada uma com sua aridade. O fecho indutivo $X^{+v}$ sob $F$ é dito **livremente gerado** se:
+Seja $A$ um conjunto qualquer e $X$ um subconjunto de $A$ (analogia a $A = \text{PROP}$). Suponha que $F$ seja um conjunto de funções sobre $A$, cada uma com sua aridade. O fecho indutivo $X^{+v}$ sob $F$ é dito **livremente gerado** se:
 
 - As funções de $F$ são **injetoras** quando restritas a entradas de $X^{+v}$ (para checar, fazemos uma prova por indução: se $f(x) = f(y)$ então $x = y$; equivalentemente, se $x \neq y$ então $f(x) \neq f(y)$).
 - Quaisquer duas funções distintas de $F$ têm conjuntos-imagem (sob $X^{+v}$) **disjuntos**.
@@ -332,30 +332,30 @@ Seja $A$ um conjunto qualquer e $X$ um subconjunto de $A$ (analogia a $A = $ PRO
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2047.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2047.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2048.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2048.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2049.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2049.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2050.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2050.webp)
 
     A resposta é **não**: o elemento $a$ é representado tanto por $*(b, c)$ quanto por $*(c, b)$; logo $*$ não é uma função injetora.
 
 **PROP é livremente gerado**
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2051.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2051.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2052.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2052.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2053.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2053.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2054.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2054.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2055.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2055.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2056.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2056.webp)
 
 Com isso, fica provado que PROP é livremente gerado.
 
@@ -368,37 +368,37 @@ Como PROP é um conjunto **livremente gerado**, podemos definir funções **recu
 - Número de símbolos de uma expressão:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image.webp)
 
 - Número de parênteses à esquerda:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%201.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%201.webp)
 
 - Número de parênteses à direita:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%202.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%202.webp)
 
 - Número total de parênteses:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%203.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%203.webp)
 
 - Número de operadores:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%204.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%204.webp)
 
 - Subexpressões de uma expressão:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%205.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%205.webp)
 
 - **Posto** (altura da árvore sintática) de uma expressão:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%206.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%206.webp)
 
 Uma vez definidas essas funções recursivas sobre os elementos de PROP, podemos provar propriedades sobre eles usando **indução matemática**.
 
@@ -406,41 +406,41 @@ Uma vez definidas essas funções recursivas sobre os elementos de PROP, podemos
 
 !!! example "Para toda $\varphi \in$ PROP, o número de parênteses de $\varphi$ é par"
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%207.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%207.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%208.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%208.webp)
 
 !!! example "Para toda $\varphi \in$ PROP, o número total de símbolos de $\varphi$ é, no mínimo, igual ao número de operadores de $\varphi$"
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%209.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%209.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2010.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2010.webp)
 
 !!! example "Para toda $\varphi \in$ PROP, o número de parênteses à esquerda é igual ao número de parênteses à direita"
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2011.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2011.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2012.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2012.webp)
 
 !!! example "Para toda $\varphi \in$ PROP, o número de subfórmulas é, no máximo, o dobro do número de operadores mais 1"
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2013.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2013.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2014.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2014.webp)
 
 !!! example "Para toda $\varphi \in$ PROP, o posto de $\varphi$ é, no máximo, igual ao número total de símbolos de $\varphi$"
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2015.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2015.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2016.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2016.webp)
 
 !!! example
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2017.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2017.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2018.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2018.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2019.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2019.webp)
 
 ### Semântica
 
@@ -449,7 +449,7 @@ A **semântica** está relacionada ao valor matemático (de verdade) de uma expr
 **Definição formal**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2057.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2057.webp)
 
 A função `Valor` atribui uma valoração (`0` ou `1`) a cada elemento de uma expressão pertencente a $X^{+v}$:
 
@@ -459,27 +459,27 @@ A função `Valor` atribui uma valoração (`0` ou `1`) a cada elemento de uma e
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2058.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2058.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2059.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2059.webp)
 
 ### Teorema da extensão homomórfica única
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2060.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2060.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2061.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2061.webp)
 
-(Aqui, $A = $ PROP.)
+(Aqui, $A = \text{PROP}$.)
 
 ### Valoração
 
 Uma **valoração** é uma função $v: X \rightarrow Z$ tal que existe uma função $\hat{v}: X^{+v} \rightarrow Z$ satisfazendo:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2062.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2062.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2063.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2063.webp)
 
 !!! note
     Lembrando que $a \rightarrow b \equiv \neg a \lor b$.
@@ -487,13 +487,13 @@ Uma **valoração** é uma função $v: X \rightarrow Z$ tal que existe uma fun�
 **Definição da função**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2064.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2064.webp)
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2065.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2065.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2066.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2066.webp)
 
 ### Satisfabilidade
 
@@ -505,13 +505,13 @@ Seja $\varphi$ uma proposição:
 - $\varphi$ é **insatisfatível** se **nenhuma** valoração a satisfaz.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2067.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2067.webp)
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2068.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2068.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2069.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2069.webp)
 
     Como há pelo menos um caso em que $\hat{w}(\varphi) = 1$, $\varphi$ é satisfatível.
 
@@ -521,9 +521,9 @@ Suponha que $S$ seja um conjunto de proposições. Dizemos que $S$ é **satisfat
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2070.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2070.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2071.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2071.webp)
 
     Como existe um caso em que as três proposições de $S$ valem `1`, $S$ é satisfatível.
 
@@ -533,12 +533,12 @@ Dizemos que uma proposição $\varphi$ é uma **consequência lógica** de um co
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2072.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2072.webp)
 
     Nesse caso, é verdade.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2073.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2073.webp)
 
     Nesse caso, não é verdade.
 
@@ -548,17 +548,17 @@ Formalmente: seja $\Gamma$ um conjunto de sentenças lógicas e $\varphi$ uma se
 
 !!! example "Teorema 1"
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2074.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2074.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2075.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2075.webp)
 
 !!! example "Teorema 2"
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2076.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2076.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2077.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2077.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2078.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2078.webp)
 
 ### Problema da satisfatibilidade (SAT)
 
@@ -567,7 +567,7 @@ Formalmente: seja $\Gamma$ um conjunto de sentenças lógicas e $\varphi$ uma se
 **Custo computacional**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2079.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2079.webp)
 
 ### Métodos para resolver SAT
 
@@ -577,9 +577,9 @@ Consiste em construir uma tabela onde cada **linha** representa uma valoração 
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2080.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2080.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2081.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2081.webp)
 
     Sim, é satisfatível.
 
@@ -594,50 +594,50 @@ As regras se dividem em dois tipos: $\alpha$ (não bifurcam a árvore) e $\beta$
 **Tipo $\alpha$**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2082.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2082.webp)
 
 Se $\hat{v}(\neg\varphi) = 1$, então $\hat{v}(\varphi)$ só pode ser `0`, e vice-versa.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2083.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2083.webp)
 
 Se um "E" ($\land$) vale `1`, então **ambos** os operandos valem `1`.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2084.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2084.webp)
 
 Se um "OU" ($\lor$) vale `0`, então **ambos** os operandos valem `0`.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2085.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2085.webp)
 
 Se um "SE-ENTÃO" ($\rightarrow$) vale `0`, então o antecedente ("SE") vale `1` e o consequente ("ENTÃO") vale `0`.
 
 **Tipo $\beta$**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2086.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2086.webp)
 
 Se um "E" ($\land$) vale `0`, então o primeiro operando, ou o segundo, ou ambos valem `0` (bifurca).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2087.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2087.webp)
 
 Se um "OU" ($\lor$) vale `1`, então o primeiro operando, ou o segundo, ou ambos valem `1` (bifurca).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2088.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2088.webp)
 
 Se um "SE-ENTÃO" ($\rightarrow$) vale `1`, então o antecedente vale `0`, ou ambos valem `1` (bifurca).
 
 !!! example "Tableaux de satisfabilidade"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2089.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2089.webp)
 
     Sim, é satisfatível — existe pelo menos um ramo que satisfaz.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2090.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2090.webp)
 
     Sim, é satisfatível — existe pelo menos um ramo que satisfaz.
 
@@ -646,12 +646,12 @@ Se um "SE-ENTÃO" ($\rightarrow$) vale `1`, então o antecedente vale `0`, ou am
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2091.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2091.webp)
 
     Como todos os ramos estão fechados, não existe possibilidade para a pergunta feita, logo $\hat{v}(\varphi) = 1$ sempre, e $\varphi$ é uma tautologia.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2092.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2092.webp)
 
     Como todos os ramos estão fechados, não existe possibilidade para a pergunta feita, logo $\hat{v}(\varphi) = 1$ sempre, e $\varphi$ é uma tautologia.
 
@@ -664,14 +664,14 @@ Se um "SE-ENTÃO" ($\rightarrow$) vale `1`, então o antecedente vale `0`, ou am
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2093.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2093.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2094.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2094.webp)
 
 **Vantagens e desvantagens**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2095.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2095.webp)
 
 #### Resolução
 
@@ -688,11 +688,11 @@ Se um "SE-ENTÃO" ($\rightarrow$) vale `1`, então o antecedente vale `0`, ou am
     **Teorema**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2096.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2096.webp)
 
     !!! example
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2097.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2097.webp)
 
 === "Forma Normal Disjuntiva (FND)"
     Uma fórmula está na FND se é uma **disjunção de cláusulas** ($\lor$ entre as cláusulas), onde cada cláusula é uma **conjunção de literais** ($\land$ entre os literais). A FND é, em essência, um "ou de es".
@@ -700,11 +700,11 @@ Se um "SE-ENTÃO" ($\rightarrow$) vale `1`, então o antecedente vale `0`, ou am
     **Teorema**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2098.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2098.webp)
 
     !!! example
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2099.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%2099.webp)
 
 **Procedimento para obter uma forma normal**
 
@@ -714,37 +714,37 @@ Se um "SE-ENTÃO" ($\rightarrow$) vale `1`, então o antecedente vale `0`, ou am
 
 !!! example "Exemplos do procedimento"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20100.png)
+        ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20100.webp)
 
-    1. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20101.png)
-
-        ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20102.png)
-
-    2. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20103.png)
+    1. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20101.webp)
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20104.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20102.webp)
 
-    3. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20105.png)
-
-        ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20106.png)
-
-    4. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20107.png)
+    2. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20103.webp)
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20108.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20104.webp)
 
-    5. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20109.png)
-
-        ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20110.png)
-
-    6. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20111.png)
+    3. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20105.webp)
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20112.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20106.webp)
+
+    4. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20107.webp)
+
+        ??? note "Imagem de referência"
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20108.webp)
+
+    5. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20109.webp)
+
+        ??? note "Imagem de referência"
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20110.webp)
+
+    6. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20111.webp)
+
+        ??? note "Imagem de referência"
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20112.webp)
 
 **O método da resolução em si**
 
@@ -757,50 +757,50 @@ Se um "SE-ENTÃO" ($\rightarrow$) vale `1`, então o antecedente vale `0`, ou am
 **Teoremas sobre consequência lógica**
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20113.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20113.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20114.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20114.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20115.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20115.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20116.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20116.webp)
 
 Se a resposta do método for "sim" ($\alpha$ é INSAT), então $\Gamma$ é consequência lógica de $\varphi$; caso contrário, $\Gamma$ não é consequência lógica de $\varphi$.
 
 Para resolver SAT por resolução: primeiro transformamos a fórmula em FNC. Depois, criamos novas cláusulas combinando as existentes:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20117.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20117.webp)
 
 **Teorema**
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20118.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20118.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20119.png)
+    ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20119.webp)
 
 !!! example "Exemplos"
-    1. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20120.png)
+    1. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20120.webp)
 
         ??? note "Imagens de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20121.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20121.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20122.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20122.webp)
 
-    2. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20123.png)
-
-        ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20124.png)
-
-    3. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20125.png)
+    2. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20123.webp)
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20126.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20124.webp)
 
-    4. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20127.png)
+    3. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20125.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2020.png)
+            ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20126.webp)
+
+    4. ![Untitled](../../assets/faculdade/periodo2/logica-p-computacao/Untitled%20127.webp)
+
+        ??? note "Imagem de referência"
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2020.webp)
 
 #### Dedução natural
 
@@ -812,50 +812,50 @@ Uma **dedução** de uma fórmula $A$ é uma árvore de fórmulas em que cada f�
 
 !!! example "Introdução"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2021.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2021.webp)
 
 !!! example "Eliminação"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2022.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2022.webp)
 
 **Implicação ($\rightarrow$)**
 
 !!! example "Introdução"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2023.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2023.webp)
 
     Há o descarte da hipótese (1): a partir daqui não importa mais se $A$ é verdadeira ou não — o que importa é que provamos que $A$ implica $B$.
 
     **Caso especial** — quando os três pontinhos representam o conjunto vazio:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2024.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2024.webp)
 
 !!! example "Eliminação (Modus Ponens)"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2025.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2025.webp)
 
 **Disjunção ($\lor$)**
 
 !!! example "Introdução"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2026.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2026.webp)
 
 !!! example "Eliminação"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2027.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2027.webp)
 
 **Redução ao absurdo intuicionista** (*Ex falso quodlibet*, EFQ, ou RAI)
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2028.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2028.webp)
 
 Do falso, pode-se inferir **qualquer coisa** (se $A$ for atômica).
 
 **Redução ao absurdo clássica** (RAC)
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2029.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2029.webp)
 
 Mesma observação do RAI.
 
@@ -865,11 +865,11 @@ Sabemos que $\neg A \equiv A \rightarrow \bot$ (onde $\bot$ = falso), logo as re
 
 !!! example "Introdução"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2030.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2030.webp)
 
 !!! example "Eliminação"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2031.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2031.webp)
 
 !!! note "Cálculos"
     - **NJ** — inclui todas as regras acima.
@@ -880,55 +880,56 @@ Sabemos que $\neg A \equiv A \rightarrow \bot$ (onde $\bot$ = falso), logo as re
 O símbolo $\vdash$ denota **derivabilidade**. Se queremos derivar $\varphi$ (notação: $\vdash \varphi$), construímos uma árvore usando as regras dedutivas; se essa árvore existe, $\varphi$ é uma tautologia. Também podemos derivar $\varphi$ a partir de uma hipótese $\Psi$ (notação: $\Psi \vdash \varphi$).
 
 **Corretude**: se $\varphi$ é derivável, então $\varphi$ é verdadeira:
+
 $$\vdash\varphi \implies \models\varphi$$
 
 Quando há dependência de hipóteses (como em $\Psi \vdash \varphi$), usamos $\Psi$ como verdadeira desde o início da derivação. Ao longo da derivação, surgem **hipóteses temporárias**, assumidas apenas para derivar uma conclusão intermediária, e que podem ser descartadas (eliminadas) mais tarde.
 
 !!! example "Exemplos de derivação"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2032.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2032.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2033.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2033.webp)
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2034.png)
-
-        ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2035.png)
-
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2036.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2034.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2037.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2035.webp)
 
-    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2038.png)
-
-        ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2039.png)
-
-    5. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2040.png)
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2036.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2041.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2037.webp)
 
-    6. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2042.png)
-
-        ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2043.png)
-
-    7. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2044.png)
+    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2038.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2045.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2039.webp)
 
-    8. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2046.png)
-
-        ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2047.png)
-
-    9. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2048.png)
+    5. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2040.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2049.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2041.webp)
+
+    6. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2042.webp)
+
+        ??? note "Imagem de referência"
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2043.webp)
+
+    7. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2044.webp)
+
+        ??? note "Imagem de referência"
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2045.webp)
+
+    8. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2046.webp)
+
+        ??? note "Imagem de referência"
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2047.webp)
+
+    9. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2048.webp)
+
+        ??? note "Imagem de referência"
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2049.webp)
 
 #### Cálculo de sequentes
 
@@ -938,7 +939,7 @@ Um **sequente** é uma estrutura formada por duas sequências de fórmulas, sepa
 
 !!! example
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2050.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2050.webp)
 
     Onde cada $A_i$ e $B_j$ é uma fórmula.
 
@@ -951,29 +952,29 @@ Usamos letras gregas maiúsculas como metavariáveis para listas (sequências fi
     Qualquer uma dessas sequências pode ser **vazia**.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2051.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2051.webp)
 
 **Significado, de acordo com $n$ (tamanho do antecedente) e $m$ (tamanho do consequente)**
 
 - $n \neq 0$, $m \neq 0$:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2052.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2052.webp)
 
 - $n = 0$, $m \neq 0$:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2053.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2053.webp)
 
 - $n \neq 0$, $m = 0$:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2054.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2054.webp)
 
 - $n = 0$, $m = 0$:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2055.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2055.webp)
 
 O cálculo de sequentes é, em essência, uma **árvore**: as folhas são sequentes chamados de **axiomas**, e cada nó interno é um sequente obtido a partir do(s) sequente(s) anterior(es) pela aplicação de uma regra. A raiz da árvore é o **sequente final**.
 
@@ -982,22 +983,22 @@ O cálculo de sequentes é, em essência, uma **árvore**: as folhas são sequen
 === "Weakening"
     !!! example "Left"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2056.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2056.webp)
 
     !!! example "Right"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2057.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2057.webp)
 
 === "Contraction"
     Duplica o elemento mais longe da "catraca" (a posição em que a regra pode ser aplicada).
 
     !!! example "Left"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2058.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2058.webp)
 
     !!! example "Right"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2059.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2059.webp)
 
 === "Interchange (Permutation)"
     - Com 1 traço: troca exclusiva de um termo por outro.
@@ -1005,15 +1006,15 @@ O cálculo de sequentes é, em essência, uma **árvore**: as folhas são sequen
 
     !!! example "Left"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2060.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2060.webp)
 
     !!! example "Right"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2061.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2061.webp)
 
 === "Cut"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2062.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2062.webp)
 
     !!! note "Teorema da eliminação do corte (Hauptsatz)"
         Toda derivação pode ser transformada numa equivalente sem o uso da regra do corte.
@@ -1023,38 +1024,38 @@ O cálculo de sequentes é, em essência, uma **árvore**: as folhas são sequen
 === "Conjunção"
     !!! example "Left"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2063.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2063.webp)
 
     !!! example "Right"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2064.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2064.webp)
 
 === "Disjunção"
     !!! example "Left"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2065.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2065.webp)
 
     !!! example "Right"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2066.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2066.webp)
 
 === "Implicação"
     !!! example "Left"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2067.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2067.webp)
 
     !!! example "Right"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2068.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2068.webp)
 
 === "Negação"
     !!! example "Left"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2069.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2069.webp)
 
     !!! example "Right"
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2070.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2070.webp)
 
 !!! warning
     As regras só podem ser aplicadas sobre o axioma (à esquerda ou à direita) mais longe da "catraca".
@@ -1066,30 +1067,30 @@ O cálculo de sequentes é, em essência, uma **árvore**: as folhas são sequen
 - **LM** — o cálculo LJ sem a regra WR (Weakening Right).
 
 !!! example "Exemplos"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2071.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2071.webp)
 
         LK, LJ e LM.
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2072.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2072.webp)
 
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2073.png)
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2073.webp)
 
         LJ e LM.
 
-    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2074.png)
+    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2074.webp)
 
-    5. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2075.png)
+    5. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2075.webp)
 
-    6. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2076.png)
+    6. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2076.webp)
 
-    7. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2077.png)
+    7. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2077.webp)
 
-    8. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2078.png)
+    8. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2078.webp)
 
-    9. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2079.png)
+    9. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2079.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2080.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2080.webp)
 
 ## Lógica de primeira ordem
 
@@ -1097,24 +1098,24 @@ A **lógica de primeira ordem** (FOL) é uma linguagem simbólica para represent
 
 !!! example
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2081.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2081.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2082.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2082.webp)
 
     **Símbolos dos objetos:**
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2083.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2083.webp)
 
     **Símbolos dos predicados e relações:**
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2084.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2084.webp)
 
     **Resultado:**
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2085.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2085.webp)
 
 ### Estrutura
 
@@ -1131,18 +1132,18 @@ Uma estrutura $A$ é definida por quatro componentes (qualquer um deles pode ser
 
 !!! example
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2086.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2086.webp)
 
 !!! example "Exemplos"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2087.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2087.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2088.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2088.webp)
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2089.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2089.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2090.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2090.webp)
 
 ### Assinaturas
 
@@ -1150,7 +1151,7 @@ Para definir o vocabulário usado na formalização de sentenças sobre uma dada
 
 !!! example
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2091.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2091.webp)
 
     **Assinatura:**
 
@@ -1163,27 +1164,27 @@ Para definir o vocabulário usado na formalização de sentenças sobre uma dada
     - $A$:
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2092.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2092.webp)
 
     - $B$:
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2093.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2093.webp)
 
     **Sentenças sobre essa assinatura:**
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2094.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2094.webp)
 
     Avaliadas em $A$:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2095.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2095.webp)
 
     Avaliadas em $B$:
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2096.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2096.webp)
 
     As interpretações têm significados diferentes: as sentenças fazem sentido na interpretação $A$ dessa assinatura, mas não fazem sentido na interpretação $B$, por conta do vocabulário envolvido.
 
@@ -1198,20 +1199,20 @@ Seja $L$ uma assinatura e $A, B$ duas $L$-estruturas. Seja $h$ uma função $\te
 - Para todo símbolo de função $n$-ária $g$ de $L$ e toda $n$-upla $(a_1, \ldots, a_n)$ de elementos de $A$: $h(g^A(a_1, \ldots, a_n)) = g^B(h(a_1), \ldots, h(a_n))$.
 
 !!! example "Exemplos"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2097.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2097.webp)
 
         $h$ **não** é um homomorfismo de $A$ para $B$, pois nem toda relação binária de $A$, $(a_1, a_2)$, aplicada a $h$, pertence a $B$ (por exemplo, $(2, 3)$ é uma relação binária em $A$, mas $(h(2), h(3))$ não é uma relação binária em $B$).
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2098.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2098.webp)
 
         $h$ **é** um homomorfismo de $A$ em $B$: para cada constante de $A$, $h(c^A) = c^B$ (aqui, $h(4) = 1$); e para a função $g$ de $L$ e toda tupla unária de $A$, $h(g^A(x)) = g^B(h(x))$, já que $g^A$ aplicada via $h$ corresponde exatamente a $x$ (pois $4x \bmod 3$ coincide com $x$ nesse contexto), que é a mesma coisa que a função $g^B$. Logo, $h$ é um homomorfismo.
 
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2099.png)
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%2099.webp)
 
         $h$ **é** um homomorfismo de $A$ em $B$, pois para todo símbolo de função $n$-ária $f$ de $L$ e toda $n$-upla $(a_1, \ldots, a_n)$ de elementos de $A$: $h(f^A(a_1, \ldots, a_n)) = f^B(h(a_1), \ldots, h(a_n))$.
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20100.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20100.webp)
 
 **Imersão**
 
@@ -1228,21 +1229,21 @@ Uma **imersão** é um homomorfismo em que a função $h$ é **injetora**, e em 
 ### Sub-estrutura
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20101.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20101.webp)
 
 ### Termos
 
 Um **termo** é qualquer expressão que pode denotar um objeto do domínio da estrutura: constantes, variáveis, funções aplicadas a termos, e combinações entre eles.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20102.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20102.webp)
 
 O conjunto de termos de uma assinatura $L$ é o fecho indutivo do conjunto $X = \{\text{constantes}\} \cup \{\text{variáveis}\} \cup \{\text{destaques sob o conjunto dos símbolos de funções de } L\}$. Um **termo fechado** não contém variáveis livres.
 
 ### Fórmulas atômicas
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20103.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20103.webp)
 
 ### Escopo dos quantificadores
 
@@ -1250,7 +1251,7 @@ O **escopo** de um quantificador é a porção da fórmula que está "sob o cont
 
 !!! example
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20104.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20104.webp)
 
 ### Variável livre e ligada
 
@@ -1260,7 +1261,7 @@ O **escopo** de um quantificador é a porção da fórmula que está "sob o cont
 
 !!! example
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20105.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20105.webp)
 
     - $a$ é ligada, pois a ocorrência de $a$ no "para todo" ($\forall$) é ligada.
     - $x$ é ligada, pois a ocorrência de $x$ no "existe" ($\exists$) é ligada.
@@ -1271,7 +1272,7 @@ O **escopo** de um quantificador é a porção da fórmula que está "sob o cont
 Uma **fórmula bem formada** (FBF) da lógica de primeira ordem é definida recursivamente:
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20106.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20106.webp)
 
 Fórmulas são geradas apenas por um número finito de aplicações das regras acima.
 
@@ -1285,7 +1286,7 @@ Seja $L$ uma assinatura e $\varphi$ uma sentença atômica de $L$. O significado
 
 !!! example
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20107.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20107.webp)
 
 ### Modelo e contra-modelo
 
@@ -1309,26 +1310,26 @@ Usado para ir de uma estrutura para um **conjunto de sentenças que a descreve**
 Seja $A$ uma $L$-estrutura. Quando queremos produzir o diagrama positivo de $A$ e $A$ possui elementos "sem nome", definimos uma extensão $A'$ de $A$, que admite esses elementos como novos elementos destacados. Isso significa que a assinatura de $A'$ é $L' = L \cup \{c_1, \ldots, c_n\}$, onde cada $c_i$ é um novo símbolo de constante representando $a_i$. Pode-se abreviar $L \cup \{c_1, \ldots, c_n\}$ como $L(\overline{C})$.
 
 !!! example "Exemplos"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20108.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20108.webp)
 
         ??? note "Imagens de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20109.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20109.webp)
 
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20110.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20110.webp)
 
         Diagrama positivo: $\{Q(c), f(c, c) = 0, g(c) = 3, P(c, f(c, c)), f(f(c, c), c) = 1, Q(g(c)), \ldots\}$
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20108.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20108.webp)
 
         ??? note "Imagens de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20111.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20111.webp)
 
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20112.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20112.webp)
 
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20113.png)
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20113.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20114.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20114.webp)
 
 ### Modelo canônico
 
@@ -1345,27 +1346,27 @@ A $L$-estrutura $B$, construída a partir de $L$ e $T$, é chamada de **modelo c
 
 !!! example "Mostrando que $A$ é modelo canônico"
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20115.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20115.webp)
 
 !!! example "Exemplos"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20116.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20116.webp)
 
         ??? note "Imagens de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20117.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20117.webp)
 
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20118.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20118.webp)
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20116.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20116.webp)
 
         ??? note "Imagens de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20119.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20119.webp)
 
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20120.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20120.webp)
 
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20121.png)
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20121.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20122.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20122.webp)
 
 ### Problema da satisfatibilidade em FOL
 
@@ -1376,7 +1377,7 @@ Dado um conjunto de sentenças $C$: se $C$ é um conjunto de sentenças **atômi
 Técnica em que substituímos variáveis de uma FBF por termos constantes ou por termos mais complexos, simplificando a expressão e movendo-a em direção a um formato mais próximo da lógica proposicional. Queremos definir precisamente o resultado de substituir as ocorrências da variável $x$ numa FBF $\varphi$ por um termo $t$:
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20123.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20123.webp)
 
 Nos quantificadores, a substituição só ocorre se $x$ é uma variável livre.
 
@@ -1385,39 +1386,39 @@ Nos quantificadores, a substituição só ocorre se $x$ é uma variável livre.
     - O termo que substitui a variável **não pode conter a própria variável** sendo substituída.
 
 !!! example "Exemplos"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20124.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20124.webp)
 
         Não muda nada, pois $x$ é uma variável ligada.
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20125.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20125.webp)
 
         Muda para $\forall x \forall y (P(x, y) \rightarrow R(f(a)))$.
 
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20126.png)
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20126.webp)
 
         Não muda nada: se mudássemos, estaríamos trocando uma variável livre $z$ por uma variável ligada $y$, alterando o significado da fórmula. Poderíamos fazer $[w/z]$ em vez disso, o que seria uma substituição válida.
 
-    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20127.png)
+    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20127.webp)
 
         A substituição não pode ser aplicada: estaríamos substituindo uma variável livre por uma variável ligada.
 
-    5. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20128.png)
+    5. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20128.webp)
 
         A substituição não pode ser aplicada, pelo mesmo motivo ($f(x)$ contém $x$, que é uma variável ligada).
 
-    6. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20129.png)
+    6. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20129.webp)
 
         A substituição não pode ser realizada, pois o termo contém a própria variável a ser substituída.
 
-    7. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20130.png)
+    7. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20130.webp)
 
         Resultado: $f(a)$.
 
-    8. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20131.png)
+    8. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20131.webp)
 
         Resultado: $g(g(a, b), g(f(f(c)), a))$.
 
-    9. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20132.png)
+    9. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20132.webp)
 
         A substituição não pode ser aplicada: o termo $f(y)$ contém a variável a ser substituída, $y$.
 
@@ -1426,33 +1427,33 @@ Nos quantificadores, a substituição só ocorre se $x$ é uma variável livre.
 Seja $L$ uma assinatura, $A$ uma $L$-estrutura e $.^A$ uma interpretação dos símbolos de $L$ na estrutura. O valor verdade de uma sentença $\varphi$ de $L$ é definido **indutivamente** da seguinte forma:
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20133.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20133.webp)
 
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20134.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20134.webp)
 
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20135.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20135.webp)
 
 #### Satisfabilidade de uma sentença
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20136.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20136.webp)
 
 **Satisfabilidade de um conjunto de sentenças**
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20137.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20137.webp)
 
 #### Equivalência lógica
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20138.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20138.webp)
 
 #### Satisfabilidade de uma fórmula
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20139.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20139.webp)
 
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20140.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20140.webp)
 
 #### Resolução para lógica de predicados
 
@@ -1464,28 +1465,28 @@ Uma fórmula $\varphi$ da FOL está na **forma normal prenex** (FNP) se, e somen
 
 !!! example "Fórmulas na FNP"
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20141.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20141.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20142.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20142.webp)
 
 **Teorema**
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20143.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20143.webp)
 
 **Algoritmo**
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20144.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20144.webp)
 
 **Leis usadas no algoritmo**
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20145.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20145.webp)
 
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20146.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20146.webp)
 
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20147.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20147.webp)
 
 !!! warning
     Nas leis 7 e 8, é preciso renomear uma das variáveis ligadas (para evitar colisão de nomes).
@@ -1493,28 +1494,28 @@ Uma fórmula $\varphi$ da FOL está na **forma normal prenex** (FNP) se, e somen
 **O algoritmo completo**
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20148.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20148.webp)
 
 !!! example "Exemplos"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20149.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20149.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20150.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20150.webp)
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20151.png)
-
-        ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20152.png)
-
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20153.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20151.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20154.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20152.webp)
 
-    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20155.png)
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20153.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20156.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20154.webp)
+
+    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20155.webp)
+
+        ??? note "Imagem de referência"
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20156.webp)
 
 **Forma padrão de Skolem (Skolemização)**
 
@@ -1523,7 +1524,7 @@ Transformação de uma fórmula da FOL que **elimina os quantificadores existenc
 **Como construir**
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20157.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20157.webp)
 
 !!! note "Teorema de Löwenheim-Skolem"
     Seja $\varphi$ uma fórmula da lógica de predicados numa assinatura $L$, tal que $\varphi$ está na FNP. Seja $\varphi'$ a fórmula resultante da eliminação dos quantificadores existenciais em $\varphi$, cujas variáveis correspondentes são substituídas por termos do tipo $f(x_1, \ldots, x_n)$, onde $f$ é um novo símbolo de função e $x_1, \ldots, x_n$ são as variáveis universalmente quantificadas imediatamente anteriores a esse existencial.
@@ -1534,28 +1535,28 @@ Transformação de uma fórmula da FOL que **elimina os quantificadores existenc
 
 !!! example
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20158.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20158.webp)
 
     A fórmula já está na FNP, e a matriz já está na FNC — agora precisamos eliminar os quantificadores existenciais e substituí-los por funções de Skolem. Ao eliminar o quantificador existencial $\exists y$, o argumento $y$ dentro de $R(x, y)$ é substituído por uma função de Skolem que depende das variáveis ligadas aos quantificadores universais anteriores.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20159.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20159.webp)
 
 !!! example "Exemplos"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20160.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20160.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20161.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20161.webp)
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20162.png)
-
-        ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20163.png)
-
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20164.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20162.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20165.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20163.webp)
+
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20164.webp)
+
+        ??? note "Imagem de referência"
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20165.webp)
 
 **Herbrand**
 
@@ -1571,7 +1572,7 @@ Herbrand desenvolveu um algoritmo para provar teoremas na FOL (decidir se uma f�
 **Instância básica de uma cláusula**
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20166.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20166.webp)
 
 **Teorema de Herbrand**: um conjunto $S$ de cláusulas é insatisfatível se, e somente se, existe um conjunto finito insatisfatível $S'$ de instâncias básicas de cláusulas de $S$.
 
@@ -1586,70 +1587,70 @@ Uma equação $x = t$ está na **forma resolvida** em um sistema $S$ se $x$ é u
 **Método**: um conjunto de três regras.
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20167.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20167.webp)
 
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20168.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20168.webp)
 
-    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20169.png)
+    ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20169.webp)
 
 !!! example "Exemplos de unificação"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20170.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20170.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20171.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20171.webp)
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20172.png)
-
-        ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20173.png)
-
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20174.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20172.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20175.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20173.webp)
 
-    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20176.png)
-
-        ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20177.png)
-
-    5. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20178.png)
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20174.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20179.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20175.webp)
+
+    4. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20176.webp)
+
+        ??? note "Imagem de referência"
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20177.webp)
+
+    5. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20178.webp)
+
+        ??? note "Imagem de referência"
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20179.webp)
 
         Unificador: $[y/b, y/v, h(a, g(v))/x, g(y)/w, a/z]$.
 
 !!! example "Mais exemplos"
-    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20180.png)
+    1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20180.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20181.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20181.webp)
 
-    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20182.png)
+    2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20182.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20183.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20183.webp)
 
         Faltou incluir $[h(g(a))/x]$.
 
-    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20184.png)
+    3. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20184.webp)
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20185.png)
+            ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20185.webp)
 
 **Exemplos finais do método de resolução em FOL**
 
-1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20186.png)
+1. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20186.webp)
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20187.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20187.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20188.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20188.webp)
 
-2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20189.png)
+2. ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20189.webp)
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20190.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20190.webp)
 
-        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20191.png)
+        ![image.png](../../assets/faculdade/periodo2/logica-p-computacao/image%20191.webp)

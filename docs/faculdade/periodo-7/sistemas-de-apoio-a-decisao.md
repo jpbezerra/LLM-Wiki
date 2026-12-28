@@ -314,7 +314,7 @@ da origem, todas as três valem do lado da origem.
 $Z=7$ são paralelas; a de $Z=7$ é a última que ainda encosta em $S$.
 
 ??? note "Gráfico do Exemplo 2.18"
-    ![Exemplo 2.18](sistemas-de-apoio-a-decisao/img/ex218.png)
+    ![Exemplo 2.18](sistemas-de-apoio-a-decisao/img/ex218.webp)
 
 ### Exemplo: fábrica de rádios (handout da disciplina)
 
@@ -340,7 +340,7 @@ $$
 pelo ótimo) são $X_1 \le 24$ e a dos operários. A linha de luxo tem folga de $16-8=8$ rádios.
 
 ??? note "Gráfico dos rádios"
-    ![Rádios](sistemas-de-apoio-a-decisao/img/radios.png)
+    ![Rádios](sistemas-de-apoio-a-decisao/img/radios.webp)
 
 ### Exemplo 2.6 do livro: geladeiras
 
@@ -372,7 +372,7 @@ $x_B \le 6.000$.
 **Ótimo**: 1.500 de luxo e 1.250 básicas, lucro de \$212.500. Ativas: mercado de luxo e mão de obra.
 
 ??? note "Gráfico das geladeiras"
-    ![Geladeiras](sistemas-de-apoio-a-decisao/img/geladeiras.png)
+    ![Geladeiras](sistemas-de-apoio-a-decisao/img/geladeiras.webp)
 
 ### Minimização
 
@@ -405,7 +405,7 @@ origem.
 **Ótimo**: $(2;\,3)$ com $Z^*=14$.
 
 ??? note "Gráfico da minimização"
-    ![Minimização](sistemas-de-apoio-a-decisao/img/dieta_min.png)
+    ![Minimização](sistemas-de-apoio-a-decisao/img/dieta_min.webp)
 
 ### Os quatro resultados possíveis
 
@@ -423,13 +423,13 @@ qual caso aparece.
     Os vértices $(4;\,2)$ e $(1;\,5)$ dão ambos $Z=12$. Isso acontece porque $Z=2(x_1+x_2)$ é paralela à
     restrição $x_1+x_2 \le 6$: qualquer ponto do segmento entre $(4;\,2)$ e $(1;\,5)$ é ótimo.
 
-    ![Ótimos múltiplos](sistemas-de-apoio-a-decisao/img/multiplas.png)
+    ![Ótimos múltiplos](sistemas-de-apoio-a-decisao/img/multiplas.webp)
 
 !!! example "Ilimitado: max $Z=x_1+x_2$ com $-x_1+x_2 \le 2$ e $x_1-2x_2 \le 2$"
     A região factível segue para cima e para a direita sem fim; as curvas de nível $Z=4, 8, 12, \dots$
     sempre encontram pontos de $S$. Não há ótimo finito.
 
-    ![Ilimitado](sistemas-de-apoio-a-decisao/img/ilimitado.png)
+    ![Ilimitado](sistemas-de-apoio-a-decisao/img/ilimitado.webp)
 
 !!! example "Infactível: $x_1+x_2 \le 2$ e $x_1+x_2 \ge 5$"
     Não existe ponto com soma ao mesmo tempo no máximo 2 e no mínimo 5. O Solver responde "não foi possível
@@ -439,7 +439,7 @@ qual caso aparece.
     seixo, e não dá para atender às duas ao mesmo tempo. O próprio livro comenta, logo depois, que nem todo
     problema tem solução possível e que novas fontes de agregados poderiam ser consideradas.
 
-    ![Infactível](sistemas-de-apoio-a-decisao/img/infactivel.png)
+    ![Infactível](sistemas-de-apoio-a-decisao/img/infactivel.webp)
 
 ### Vocabulário que cai junto
 
@@ -472,7 +472,7 @@ especiais acontece). As respostas estão escondidas.
 
     Ótimo $(2;\,6)$, $Z^*=36$. Vértice $(2;\,6)$: com $x_2=6$, $3x_1+12=18$, logo $x_1=2$.
 
-    ![G1](sistemas-de-apoio-a-decisao/img/g1.png)
+    ![G1](sistemas-de-apoio-a-decisao/img/g1.webp)
 
 **G2.** Uma confecção faz camisas ($x_1$) e calças ($x_2$). O corte leva 1 h por camisa e 2 h por calça,
 com 40 h disponíveis. A costura leva 2 h por camisa e 1 h por calça, com 50 h. Vende-se no máximo 15 calças.
@@ -500,7 +500,7 @@ Lucro de R\$ 20 por camisa e R\$ 30 por calça. Modele e resolva graficamente.
     Vértice corte × costura: da costura, $x_2=50-2x_1$; no corte, $x_1+100-4x_1=40$, logo $x_1=20$ e
     $x_2=10$. Ótimo: 20 camisas e 10 calças, lucro R\$ 700. Sobram 5 calças de mercado.
 
-    ![G2](sistemas-de-apoio-a-decisao/img/g2.png)
+    ![G2](sistemas-de-apoio-a-decisao/img/g2.webp)
 
 **G3.** Mistura de rações a custo mínimo: a ração A custa R\$ 3/kg e a B R\$ 4/kg. Exige-se proteína
 $2x_A+x_B \ge 8$, fibra $x_A+2x_B \ge 10$ e volume $x_A+x_B \le 10$.
@@ -516,7 +516,7 @@ $2x_A+x_B \ge 8$, fibra $x_A+2x_B \ge 10$ e volume $x_A+x_B \le 10$.
     Vértice proteína × fibra: $x_B=8-2x_A$ em $x_A+2(8-2x_A)=10$, ou seja, $16-3x_A=10$, logo $x_A=2$ e
     $x_B=4$. Ótimo: 2 kg de A e 4 kg de B, custo R\$ 22.
 
-    ![G3](sistemas-de-apoio-a-decisao/img/g3.png)
+    ![G3](sistemas-de-apoio-a-decisao/img/g3.webp)
 
 **G4.** max $Z=2x_1+x_2$; $x_1+x_2 \le 8$; $x_1-x_2 \le 2$; $x_2 \ge 2$; $x_1 \ge 1$.
 
@@ -532,7 +532,7 @@ $2x_A+x_B \ge 8$, fibra $x_A+2x_B \ge 10$ e volume $x_A+x_B \le 10$.
     $x_1-x_2 \le 2$ passa pela região de um jeito "inclinado"; o teste da origem ($0 \le 2$, verdadeiro)
     mostra o lado certo.
 
-    ![G4](sistemas-de-apoio-a-decisao/img/g4.png)
+    ![G4](sistemas-de-apoio-a-decisao/img/g4.webp)
 
 **G5.** max $Z=4x_1+2x_2$; $2x_1+x_2 \le 10$; $x_1+x_2 \le 7$; $x_2 \le 5$. Qual caso especial aparece?
 
@@ -548,7 +548,7 @@ $2x_A+x_B \ge 8$, fibra $x_A+2x_B \ge 10$ e volume $x_A+x_B \le 10$.
     **Ótimos múltiplos**: $Z=4x_1+2x_2 = 2(2x_1+x_2)$ é paralela à restrição $2x_1+x_2 \le 10$. Todo o
     segmento entre $(5;\,0)$ e $(3;\,4)$ é ótimo, com $Z^*=20$.
 
-    ![G5](sistemas-de-apoio-a-decisao/img/g5.png)
+    ![G5](sistemas-de-apoio-a-decisao/img/g5.webp)
 
 **G6.** min $Z=5x_1+8x_2$; $x_1+x_2 \ge 6$; $x_1 \le 4$; $x_2 \le 3$; $x_1 \ge x_2$.
 
@@ -564,7 +564,7 @@ $2x_A+x_B \ge 8$, fibra $x_A+2x_B \ge 10$ e volume $x_A+x_B \le 10$.
 
     Ótimo $(4;\,2)$ com $Z^*=36$. A região é um triângulo pequeno.
 
-    ![G6](sistemas-de-apoio-a-decisao/img/g6.png)
+    ![G6](sistemas-de-apoio-a-decisao/img/g6.webp)
 
 **G7.** Para o problema max $Z=x_1+x_2$ com $x_1+x_2 \ge 4$, $x_1 \le 3$ e $x_2 \ge 0$, o que acontece?
 E se a função objetivo fosse **min** $Z=x_1+x_2$?

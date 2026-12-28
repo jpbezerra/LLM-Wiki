@@ -128,7 +128,7 @@ Um processo de desenvolvimento de software define quais atividades e etapas deve
 **Levantamento de Requisitos → Análise → Projeto → Codificação → Testes → Implantação**
 
 ??? note "Foto do livro-texto (modelo cascata)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image.webp)
 
 Esse modelo foi elaborado há mais tempo e foi muito criticado devido aos atrasos e problemas recorrentes que gerava na prática.
 
@@ -146,7 +146,7 @@ Frequentemente, modelos de software são baseados em notações gráficas — en
 Um exemplo típico é um **diagrama de classes** como o abaixo, relacionando uma classe `Cliente` (com atributos `id`, `nome`, `especial`) a uma classe `ContaBancaria` (com atributo `saldo` e os métodos `getSaldo()`, `getNomeCliente()` e `getExtrato(inicio: Data)`), ligadas por uma associação `cliente` de multiplicidade 1.
 
 ??? note "Foto do livro-texto (exemplo de diagrama de classes UML)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%201.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%201.webp)
 
 Nesse tipo de diagrama, as caixas retangulares representam classes do sistema, incluindo seus métodos e atributos, e as setas indicam relações entre duas classes. (O capítulo 4 do livro, resumido mais abaixo, aprofunda os principais diagramas UML.)
 
@@ -204,7 +204,7 @@ A principal característica dos processos ágeis é a adoção de **ciclos curto
 Cada iteração produz um pequeno incremento de sistema (`S++`), que vai se somando aos anteriores até formar o sistema completo: `S++ → S++ → S++ → ... → SISTEMA`.
 
 ??? note "Foto do livro-texto (incrementos sucessivos até o sistema completo)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%202.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%202.webp)
 
 !!! warning
     Esse esquema pode sugerir que cada iteração é uma "mini-waterfall" e que, ao final de cada iteração, o sistema precisa ir para produção para uso pelos usuários finais. Nenhuma das duas coisas é necessariamente verdade.
@@ -251,7 +251,7 @@ XP recomenda o **envolvimento dos clientes** com o projeto, de modo que os times
 > Um usuário, quando logado no sistema, deve ser capaz de postar perguntas. Como é um site sobre programação, as perguntas podem incluir blocos de código, os quais devem ser apresentados com um leiaute diferenciado.
 
 ??? note "Foto do cartão de user story"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%203.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%203.webp)
 
 As user stories podem ser vistas como lembretes para que, depois, o requisito seja verbalmente detalhado pelo representante dos clientes — não como uma especificação completa e autossuficiente.
 
@@ -307,7 +307,7 @@ Terminada a reunião de planejamento, tem início o sprint, e o time começa a t
 ??? note "Quadro Scrum (Scrum Board) — exemplo"
     Quadro com tarefas a fazer, em andamento e finalizadas, organizado em cinco colunas: Backlog, To Do, Doing, Testing e Done.
 
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%204.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%204.webp)
 
 Uma decisão importante em projetos Scrum envolve os critérios para considerar uma história ou tarefa concluída — tais critérios devem ser combinados com o time e ser do conhecimento de todos os membros.
 
@@ -319,7 +319,7 @@ Uma decisão importante em projetos Scrum envolve os critérios para considerar 
     | Horas restantes | 400 | 390 | 360 | 360 | 300 | 280 | 280 | 260 | 200 | 170 | 140 | 120 | 70 | 35 | 0 |
 
     ??? note "Foto do livro-texto (gráfico de burndown)"
-        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%205.png)
+        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%205.webp)
 
 #### 2.4.3 - Outros Eventos
 
@@ -338,7 +338,7 @@ Uma característica de todos os eventos Scrum é terem uma duração bem definid
 | Retrospectiva | máximo de 3 horas |
 
 ??? note "Foto do livro-texto (time-boxes dos eventos Scrum)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%206.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%206.webp)
 
 ### 2.5 - Kanban
 
@@ -356,9 +356,9 @@ Cada coluna é subdividida em duas subcolunas: "em execução" e "concluídas". 
     **Depois**, após uma rodada de "puxadas": a história `H2` termina sua especificação e vira as tarefas `T10`, `T11`, `T12`, que se juntam a `T8`, `T9` em "especificadas" (deixando "em espec." vazio); as tarefas `T6`, `T7` são puxadas de "especificadas" para "em implementação" (junto com `T4`, `T5`); a tarefa `T3` é puxada de "implementada" para "em revisão" (deixando "implementadas" vazio); e a tarefa `T2` é puxada de "em revisão" para "revisada" (junto com `T1`).
 
     ??? note "Fotos do livro-texto (quadro antes e depois)"
-        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%207.png)
+        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%207.webp)
 
-        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%208.png)
+        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%208.webp)
 
 #### Limites WIP (Work In Progress)
 
@@ -369,7 +369,7 @@ Um **limite WIP** é o número máximo de tarefas que podem estar em cada um dos
 | | H3 | em espec. *(vazio)* / especificadas: T8, T9, T10, T11, T12 | em implementação: T4, T5, T6, T7 / implementadas *(vazio)* | em revisão: T3 / revisadas: T1, T2 |
 
 ??? note "Foto do livro-texto (quadro com limites WIP)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%209.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%209.webp)
 
 No exemplo, a história H3 não pode ser puxada para a fase de especificação, pois nessa fase o limite WIP é 2 e já há 5 tarefas; porém, pode-se puxar uma tarefa de especificação para a implementação. Esses limites são necessários para evitar que os times Kanban fiquem sobrecarregados.
 
@@ -380,7 +380,7 @@ Existe mais de uma alternativa para calcular os limites WIP, mas o livro aborda 
 1. Estimar quanto tempo, em média, cada tarefa fica em cada passo do Quadro Kanban — esse tempo é chamado de ***lead time* (LT)**. No exemplo do livro: LT(especificação) = 5 dias, LT(implementação) = 12 dias, LT(revisão) = 6 dias.
 
     ??? note "Foto do livro-texto (lead times do exemplo)"
-        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2010.png)
+        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2010.webp)
 
     O lead time inclui o tempo em fila, que é o tempo que a tarefa fica na segunda subcoluna dos passos do Quadro Kanban, aguardando ser puxada para o passo seguinte.
 
@@ -399,7 +399,7 @@ Existe mais de uma alternativa para calcular os limites WIP, mas o livro aborda 
     Arredondando para cima, os resultados finais ficam: WIP(especificação) = 2, WIP(implementação) = 5, WIP(revisão) = 3.
 
     ??? note "Foto do livro-texto (cálculo dos WIPs do exemplo)"
-        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2011.png)
+        ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2011.webp)
 
 !!! tip
     Esse algoritmo sugere adicionar uma margem de erro de 50% nos WIPs calculados.
@@ -415,7 +415,7 @@ O procedimento de cálculo de WIPs descrito acima é uma aplicação direta da *
 Ou seja: **WIP = TP × LT** — um passo do Kanban recebe tarefas a uma taxa `TP` (throughput), e cada uma fica no passo durante um tempo `LT` (lead time), resultando em `WIP` tarefas simultâneas naquele passo.
 
 ??? note "Foto do livro-texto (diagrama da Lei de Little)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2012.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2012.webp)
 
 ### 2.6 - Quando Não Usar Métodos Ágeis?
 
@@ -442,7 +442,7 @@ Nesse modelo, um sistema é desenvolvido na forma de uma espiral de iterações.
 4. Planejamento da próxima iteração, ou então a decisão de parar.
 
 ??? note "Diagrama de referência (as quatro etapas em espiral)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2013.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2013.webp)
 
 Cada iteração, somando-se as quatro fases, pode levar de 6 a 24 meses — ou seja, é um modelo iterativo, mas de ciclos bem mais longos do que os dos métodos ágeis.
 
@@ -454,7 +454,7 @@ O RUP é um método de processo unificado implementado pela Rational, vinculado 
 - a ferramentas de apoio ao projeto e à análise de software, conhecidas como ferramentas **CASE** (*Computer-Aided Software Engineering*), que são usadas para produzir esses diagramas UML.
 
 ??? note "Print de ferramenta CASE (ArgoUML editando um diagrama de classes)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2014.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2014.webp)
 
 O RUP é organizado em quatro fases:
 
@@ -466,7 +466,7 @@ O RUP é organizado em quatro fases:
 Esse processo de quatro fases pode ser repetido várias vezes: cada fase pode, ela mesma, ser repetida internamente (um laço sobre si mesma), e, ao final da Transição, o ciclo completo pode recomeçar da Inception, dando início a uma nova geração do produto.
 
 ??? note "Diagrama de referência (ciclo de fases do RUP)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2015.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2015.webp)
 
 O RUP também define um conjunto de **disciplinas** de engenharia — modelagem de negócios, definição de requisitos, análise e design, implementação, testes e implantação, entre outras. Esses fluxos de trabalho podem ocorrer em qualquer fase, mas espera-se que algumas disciplinas sejam mais intensas em determinadas fases do que em outras.
 
@@ -480,7 +480,7 @@ O gráfico clássico do RUP (as "colinas" de intensidade por disciplina) mostra,
 - **Deployment** — praticamente ausente até o fim da Construção, crescendo fortemente e atingindo o pico durante a Transição (T1-T2).
 
 ??? note "Foto do livro-texto (gráfico de disciplinas x fases do RUP)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2016.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2016.webp)
 
 Quanto maior a área ocupada por uma disciplina no gráfico, maior a intensidade dessa disciplina durante aquela fase.
 
@@ -517,7 +517,7 @@ No que diz respeito à **documentação**, no desenvolvimento ágil ela costuma 
 - **Outros Requisitos**
 
 ??? note "Foto do livro-texto (estrutura do IEEE 830)"
-    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2017.png)
+    ![image.png](../../assets/faculdade/periodo3/desenvolvimento-de-software/image%2017.webp)
 
 Na etapa de **verificação e validação**, é preciso garantir que os requisitos estejam:
 

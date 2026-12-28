@@ -11,12 +11,12 @@ O **conversor analógico-digital (ADC)** é um dispositivo eletrônico capaz de 
 Quando os conversores fazem essas representações, parte das informações é perdida, como mostrado na imagem:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled.webp)
 
 É perceptível que, durante a conversão, muitas informações são perdidas; mas, de acordo com a quantidade de bits (resolução) do conversor, menos informação é perdida (é impossível recuperar 100% da informação original). Com mais bits, menos "quadrado" fica o gráfico à direita:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%201.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%201.webp)
 
 ### Atributos de um ADC
 
@@ -64,9 +64,9 @@ São circuitos cujos valores de entrada e saída são bits, pois são baseados n
 Uma **função lógica booleana** é uma função que possui uma ou mais variáveis de entrada e produz um resultado que depende somente dos valores dessas variáveis.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%202.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%202.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%203.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%203.webp)
 
 **Como otimizar uma função booleana**
 
@@ -89,14 +89,14 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
 **Regras**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%204.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%204.webp)
 
 **Teoremas**
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%205.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%205.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%206.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%206.webp)
 
 ### Portas lógicas
 
@@ -111,9 +111,9 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
     | 1 | 0 |
 
     ??? note "Símbolo da porta e tabela-verdade (imagens de referência)"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%207.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%207.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%208.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%208.webp)
 
 === "AND"
     Saída `1` apenas quando **ambas** as entradas são `1`.
@@ -128,9 +128,9 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
     | 1 | 1 | 1 |
 
     ??? note "Símbolo da porta e tabela-verdade (imagens de referência)"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%209.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%209.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2010.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2010.webp)
 
 === "NAND"
     Negação do AND: saída `0` apenas quando ambas as entradas são `1`.
@@ -145,9 +145,9 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
     | 1 | 1 | 0 |
 
     ??? note "Símbolo da porta e tabela-verdade (imagens de referência)"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2011.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2011.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2012.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2012.webp)
 
 === "OR"
     Saída `1` quando **pelo menos uma** entrada é `1`.
@@ -162,9 +162,9 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
     | 1 | 1 | 1 |
 
     ??? note "Símbolo da porta e tabela-verdade (imagens de referência)"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2013.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2013.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2014.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2014.webp)
 
 === "NOR"
     Negação do OR: saída `1` apenas quando ambas as entradas são `0`.
@@ -179,9 +179,9 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
     | 1 | 1 | 0 |
 
     ??? note "Símbolo da porta e tabela-verdade (imagens de referência)"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2015.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2015.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2016.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2016.webp)
 
 === "XOR"
     Saída `1` quando as entradas são **diferentes**.
@@ -196,9 +196,9 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
     | 1 | 1 | 0 |
 
     ??? note "Símbolo da porta e tabela-verdade (imagens de referência)"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2017.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2017.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2018.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2018.webp)
 
 === "XNOR"
     Negação do XOR: saída `1` quando as entradas são **iguais**.
@@ -213,9 +213,9 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
     | 1 | 1 | 1 |
 
     ??? note "Símbolo da porta e tabela-verdade (imagens de referência)"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2019.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2019.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2020.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2020.webp)
 
 ### Mintermos e maxtermos
 
@@ -223,17 +223,17 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
 
     !!! example
         ??? note "Imagens de referência"
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2021.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2021.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2022.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2022.webp)
 
 - **Maxtermos** — são as linhas da tabela-verdade cujo resultado é 0. Para obter a expressão em produto de somas (POS), faz-se o produto de todos os maxtermos dessas linhas.
 
     !!! example
         ??? note "Imagens de referência"
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2023.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2023.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2024.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2024.webp)
 
 ### Mapa de Karnaugh
 
@@ -243,26 +243,26 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
 
 !!! example "Tabela-verdade de exemplo"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2025.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2025.webp)
 
     **Mintermos**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2026.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2026.webp)
 
 1. **Identificar as combinações** que resultam em 1 na tabela-verdade.
 
 2. **Colocar no mapa de Karnaugh** todas as combinações:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2027.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2027.webp)
 
     A primeira linha simboliza o valor de $P_1$, e a primeira coluna simboliza os valores de $P_2$ e $P_3$, nessa ordem.
 
 3. **Formar grupos** de potências de dois ($1, 2, 4, 8, \ldots$) que contenham as combinações cujo valor é 1. Para formar os grupos, é preciso considerar as células (os quadrados) adjacentes (esquerda, direita, acima ou abaixo), formando os grupos com o maior número de células possível.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2028.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2028.webp)
 
 4. **Identificar, dentro de cada grupo**, células que apresentam uma variável em sua forma normal e em sua forma complementar. Quando isso acontece, devemos excluir essa variável do termo produto final.
 
@@ -271,21 +271,21 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
     - Célula 1:
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2029.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2029.webp)
 
         $f(P_1, P_2, P_3) = P_1$ (o $P_2$ e o $P_3$ se cancelam, pois assumem valores complementares).
 
     - Célula 2:
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2030.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2030.webp)
 
         $f(P_1, P_2, P_3) = \emptyset$ (o $P_1$, o $P_2$ e o $P_3$ se cancelam, pois assumem valores complementares).
 
     - Célula 3:
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2031.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2031.webp)
 
         $f(P_1, P_2, P_3) = P_2$ (o $P_1$ e o $P_3$ se cancelam, pois assumem valores complementares).
 
@@ -295,38 +295,38 @@ Uma **função lógica booleana** é uma função que possui uma ou mais variáv
 
 !!! example "Exemplo 1"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2032.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2032.webp)
 
     Termo produto final: $f(x,y,z) = z'x' + x'y' + z'y'$
 
 !!! example "Exemplo 2"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2033.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2033.webp)
 
     Termo produto final: $f(x,y,z) = z'y' + x'$
 
 !!! example "Exemplo 3"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2034.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2034.webp)
 
     Termo produto final: $f(a,b,c,d) = ac'd + b'c$
 
 !!! example "Exemplo 4"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2035.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2035.webp)
 
     Termo produto final: $f(a,b,c,d) = cd + ad + b$
 
 **Terminologia**
 
 ??? note "Imagens de referência"
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2036.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2036.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2037.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2037.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2038.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2038.webp)
 
 ### Exemplo — projetando circuitos a partir do mapa de Karnaugh
 
@@ -334,19 +334,19 @@ O objetivo é projetar os circuitos digitais para as funções abaixo, utilizand
 
 !!! example "Função 1"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2039.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2039.webp)
 
     **Tabela-verdade**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2040.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2040.webp)
 
     **Mapa de Karnaugh**
 
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2041.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2041.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2042.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2042.webp)
 
     Produto final: $f(a,b,c,d) = a'c + a'b + c'd + ac'$ (os termos $a'b$ e $c'd$ são primos não essenciais, logo podemos escolher apenas um deles para a solução mínima).
 
@@ -355,26 +355,26 @@ O objetivo é projetar os circuitos digitais para as funções abaixo, utilizand
 
 !!! example "Função 2"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2043.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2043.webp)
 
     **Tabela-verdade**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2044.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2044.webp)
 
     **Mapa de Karnaugh**
 
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2045.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2045.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2046.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2046.webp)
 
     Produto final: $f(a,b,c,d) = a'c + ac' + abcd$
 
     **Circuito correspondente**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2047.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2047.webp)
 
 ### Clock
 
@@ -392,31 +392,31 @@ Possuem uma ou duas entradas, e necessariamente duas saídas: $Q$ e $\overline{Q
 
 === "SR (Set-Reset)"
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2048.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2048.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2049.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2049.webp)
 
     Possui duas entradas: *set* ($S$) e *reset* ($R$).
 
     **Tabela-verdade**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2050.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2050.webp)
 
     Quando $S = 0$ e $R = 0$, o flip-flop mantém o estado anterior/inicial (se, antes do sinal entrar no flip-flop, $Q$ era 0, então permanece 0).
 
 === "JK"
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2051.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2051.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2052.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2052.webp)
 
     É, basicamente, um flip-flop SR aprimorado, com $J$ fazendo o papel de *set* e $K$ o de *reset*.
 
     **Tabela-verdade**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2053.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2053.webp)
 
     - Quando $J = 0$ e $K = 0$, $Q$ e $\overline{Q}$ mantêm o estado anterior.
     - `CLK` é o sinal de clock (nesse caso, acionado por borda de descida).
@@ -424,31 +424,31 @@ Possuem uma ou duas entradas, e necessariamente duas saídas: $Q$ e $\overline{Q
 
     !!! example "Exemplo — contador decimal"
         ??? note "Imagens de referência"
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2054.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2054.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2055.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2055.webp)
 
 === "D (Data)"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2056.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2056.webp)
 
     Armazena em $Q$ o dado que foi colocado no pino $D$.
 
     **Tabela-verdade**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2057.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2057.webp)
 
 === "T (Toggle)"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2058.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2058.webp)
 
     É uma forma resumida do flip-flop JK, juntando as duas entradas $J$ e $K$ em uma única entrada $T$.
 
     **Tabela-verdade**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2059.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2059.webp)
 
     - Quando $J = 0$ e $K = 0$, $Q$ e $\overline{Q}$ mantêm o estado anterior.
     - `CLK` é o sinal de clock (nesse caso, acionado por borda de descida).
@@ -460,16 +460,16 @@ Possuem uma ou duas entradas, e necessariamente duas saídas: $Q$ e $\overline{Q
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2060.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2060.webp)
 
     **Tabela-verdade**
 
     ??? note "Imagens de referência"
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2061.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2061.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2062.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2062.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2063.png)
+        ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2063.webp)
 
 **Circuito sequencial** — tipo de circuito digital em que as saídas são determinadas tanto pelos valores das entradas presentes no momento quanto pelos valores de qualquer estado anterior (ou seja, o output depende do input atual e do input do estado anterior). Esses circuitos armazenam as informações dos estados passados em flip-flops, e possuem clocks:
 
@@ -500,13 +500,13 @@ Pode ser definida como uma tupla $(M, S, I, O, \delta, \lambda)$, onde:
 
     !!! example
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2064.png)
+            ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2064.webp)
 
         No exemplo, $X$ é o valor da entrada, e o valor da saída $R$ indica onde a transição ocorre ($R = 0$: não ocorre; $R = 1$: ocorre a transição).
 
         !!! example "Exemplo de contador"
             ??? note "Imagem de referência"
-                ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2065.png)
+                ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2065.webp)
 
 2. **Fazer a tabela-verdade.**
 3. **Fazer o mapa de Karnaugh.**
@@ -517,14 +517,14 @@ Pode ser definida como uma tupla $(M, S, I, O, \delta, \lambda)$, onde:
 **Máquina de estados de Moore** — as saídas dependem apenas do estado atual; as saídas só são atualizadas quando os estados variam (transições de estado não síncronas).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2066.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2066.webp)
 
 É usada como controlador de semáforos, reconhecimento de padrões e detecção/correção de erros.
 
 **Máquina de estados de Mealy** — as saídas dependem tanto das entradas quanto dos estados. Quando a entrada muda, as saídas são atualizadas imediatamente, sem esperar pelo clock. Esse modelo permite representar comportamentos mais complexos, que dependem da interação entre o estado interno e as entradas externas.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2067.png)
+    ![Untitled](../../assets/faculdade/periodo2/sistemas-digitais/Untitled%2067.webp)
 
 ## Processador (visão geral de uma arquitetura MIPS simplificada)
 

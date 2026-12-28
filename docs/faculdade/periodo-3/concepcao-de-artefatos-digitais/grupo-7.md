@@ -45,7 +45,7 @@ A pesquisa documental levantou fontes secundárias sobre o problema da adoção 
     - **Personas dos potenciais adotantes**: o indivíduo impulsivo (não pondera responsavelmente a adoção), o indivíduo desinformado (atribui ao pet custos altos) e o indivíduo hesitante (preocupado com o suporte pós-adoção e com a "inferioridade" atribuída a animais de rua).
 
     ??? note "Mapa mental completo (captura do Miro)"
-        ![image.png](../../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/grupo-7/image.png)
+        ![image.png](../../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/grupo-7/image.webp)
 
     [Mapa mental completo (Google Drive)](https://drive.google.com/file/d/1iLwdLQcAz3C2zg-jaFgPmihjr0XfRaGp/view)
 

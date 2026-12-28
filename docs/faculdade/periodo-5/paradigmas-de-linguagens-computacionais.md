@@ -39,9 +39,9 @@ Nesse paradigma, todos os subprogramas são vistos como funções que recebem ar
 - Mecanismos mais primitivos de entrada/saída (E/S) e formatação, prejudicando a interface com o usuário.
 
 ??? note "Slides originais"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%201.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%201.webp)
 
 !!! tip "Por que usar linguagens declarativas?"
     Linguagens declarativas permitem escrever programas de forma clara, concisa e com alto nível de abstração, permitem prototipagem rápida, fornecem poderosas ferramentas de resolução de problemas e suportam componentes de software reutilizáveis. Isso ajuda a enfrentar dificuldades centrais do desenvolvimento de software — o tamanho e a complexidade de sistemas modernos, o tempo e custo de desenvolvimento, e a confiança de que os programas concluídos funcionam corretamente.
@@ -86,9 +86,9 @@ Uma das propriedades mais importantes de Haskell é a **transparência referenci
     ```
 
     ??? note "Slides originais"
-        ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%202.png)
+        ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%202.webp)
 
-        ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%203.png)
+        ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%203.webp)
 
 ### Definição de funções
 
@@ -151,7 +151,7 @@ maxi 24 645      -- = 645
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%204.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%204.webp)
 
 #### Recursão
 
@@ -209,7 +209,7 @@ Regras do casamento de padrões:
 - Não deve haver ambiguidade: a ordem dos padrões é usada para resolver conflitos.
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%205.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%205.webp)
 
 Os casos de um pattern match devem idealmente ser exaustivos, mas isso não é obrigatório — nesse caso obtemos **funções parciais**, que falham em tempo de execução para entradas não cobertas.
 
@@ -251,11 +251,11 @@ Funny x = x+1
 ```
 
 ??? note "Slides originais"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%206.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%206.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%207.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%207.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%208.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%208.webp)
 
 ### Definições locais: `where` e `let`
 
@@ -291,9 +291,9 @@ maxThreeOccurs m n p = (mx, eqCount)
 ```
 
 ??? note "Slides originais"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%209.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%209.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2010.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2010.webp)
 
 ### Tipos básicos
 
@@ -322,9 +322,9 @@ not :: Bool -> Bool
 ```
 
 ??? note "Slides originais"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2011.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2011.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2012.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2012.webp)
 
 ### Listas
 
@@ -339,7 +339,7 @@ Listas são coleções de objetos de um mesmo tipo.
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2013.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2013.webp)
 
 O **construtor de listas** `(:)` tem a assinatura `a -> [a] -> [a]`, recebendo uma cabeça (`head`, do tipo `a`) e uma cauda (`tail`, do tipo `[a]`), e devolvendo a lista resultante.
 
@@ -356,7 +356,7 @@ O **construtor de listas** `(:)` tem a assinatura `a -> [a] -> [a]`, recebendo u
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2014.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2014.webp)
 
 Listas também podem ser declaradas através de *ranges*:
 
@@ -370,7 +370,7 @@ Listas também podem ser declaradas através de *ranges*:
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2015.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2015.webp)
 
 Algumas funções úteis sobre listas:
 
@@ -398,9 +398,9 @@ sumList as
 ```
 
 ??? note "Slides originais"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2016.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2016.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2017.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2017.webp)
 
 E as **compreensões de lista** (*list comprehensions*), que permitem construir listas de forma declarativa a partir de outras listas e condições — usadas para definir listas em função de outras listas:
 
@@ -416,7 +416,7 @@ digits st = [ch | ch <- st, isDigit ch]
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2018.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2018.webp)
 
 ### `case`
 
@@ -430,7 +430,7 @@ firstDigit st = case (digits st) of
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2019.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2019.webp)
 
 ### Tuplas
 
@@ -449,7 +449,7 @@ shift ((x,y),z) = (x,(y,z))
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2020.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2020.webp)
 
 ### Tipos
 
@@ -466,7 +466,7 @@ name (n,a,p) = n
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2021.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2021.webp)
 
 ### Polimorfismo
 
@@ -481,7 +481,7 @@ show :: t -> String
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2022.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2022.webp)
 
 Esse polimorfismo "paramétrico" é usado quando o tipo exato dos elementos não importa para a lógica da função (ex: `length`, que funciona para listas de qualquer tipo).
 
@@ -506,12 +506,12 @@ exemplo :: Eq t -> t -> Bool
     ```
 
     ??? note "Slide original"
-        ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2023.png)
+        ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2023.webp)
 
 As **instâncias** são os membros concretos de uma classe — por exemplo, `Int`, `Float`, `Char`, `Bool`, `[Int]`, `(Int,Bool)`, `[[Char]]` e `[(Int,[Bool])]` são todos instâncias de `Eq`, mas `(Int -> Int)` não é. **Instâncias são TIPOS, não valores.**
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2024.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2024.webp)
 
 ### Funções de Alta Ordem
 
@@ -530,7 +530,7 @@ Uma função de alta ordem é aquela que recebe uma função como argumento e/ou
     ```
 
     ??? note "Slide original"
-        ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2025.png)
+        ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2025.webp)
 
     O argumento-função é aquele que aparece entre parênteses, e normalmente é uma função de **transformação** — recebe um valor e retorna outro valor transformado.
 
@@ -561,7 +561,7 @@ seconds xs = map snd xs
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2026.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2026.webp)
 
 **`fold`** — reduz uma lista a um único valor, aplicando uma função binária recursivamente. Pode ser `foldr` (acumula da direita para a esquerda) ou `foldl` (acumula da esquerda para a direita).
 
@@ -587,7 +587,7 @@ sumList l = fold (+) l
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2027.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2027.webp)
 
 **`filter`** — mantém apenas os elementos que satisfazem um predicado (função que retorna um `Bool`).
 
@@ -615,7 +615,7 @@ evens xs = filter isEven xs
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2028.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2028.webp)
 
 **`all`** — recebe um predicado e uma lista, retornando `True` se a função vale para todos os elementos.
 
@@ -790,9 +790,9 @@ data Pessoas = Pessoa Nome Idade
 ```
 
 ??? note "Slides originais"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2029.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2029.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2030.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2030.webp)
 
 Os construtores de um tipo algébrico também podem receber argumentos:
 
@@ -819,9 +819,9 @@ isRound (Rectangle _ _) = False
 ```
 
 ??? note "Slides originais"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2031.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2031.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2032.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2032.webp)
 
 **Forma geral** de um tipo algébrico — tipos de dados recursivos, com funções também definidas recursivamente sobre eles:
 
@@ -847,9 +847,9 @@ eval (Sub e1 e2) = (eval e1) - (eval e2)
 ```
 
 ??? note "Slides originais (o slide da forma geral aparece repetido duas vezes no material original)"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2033.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2033.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2034.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2034.webp)
 
 E os **tipos polimórficos**, que combinam tipos algébricos com variáveis de tipo:
 
@@ -877,9 +877,9 @@ data Tree t = NilT
 ```
 
 ??? note "Slides originais"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2035.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2035.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2036.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2036.webp)
 
 ### Laziness (Avaliação Preguiçosa)
 
@@ -988,7 +988,7 @@ instance Monad Maybe where
 ```
 
 ??? note "Slide original"
-    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2037.png)
+    ![image.png](../../assets/faculdade/periodo5/paradigmas-de-linguagens-computacionais/image%2037.webp)
 
 #### Notação `do`
 

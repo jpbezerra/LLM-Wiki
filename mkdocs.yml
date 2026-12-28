@@ -77,18 +77,21 @@ nav:
       - NÚMEROS COMPLEXOS: estudos/numeros-complexos.md
       - AGENTES DE IA:
           - estudos/agentes-de-ia/index.md
-          - HARNESS E PI: estudos/agentes-de-ia/harness-e-pi.md
-          - "ENGENHARIA DE HARNESS: ESTUDO DE ONZE SISTEMAS": estudos/agentes-de-ia/engenharia-de-harness-onze-sistemas.md
-          - OTIMIZAÇÃO DE TOKENS E ROTEAMENTO DE MODELOS: estudos/agentes-de-ia/otimizacao-tokens-roteamento.md
-          - "PORTAL BY SPOTIFY: 90% MENOS TOKENS": estudos/agentes-de-ia/portal-spotify-shunt.md
-          - "FINE-TUNING AGÊNTICO: A ABORDAGEM DA META": estudos/agentes-de-ia/fine-tuning-agentico-meta.md
-          - "JEV: MODELOS DE DECISÃO": estudos/agentes-de-ia/jev-modelos-decisao.md
-          - DREAMING E MEMÓRIA DE AGENTES (LAMIS MUKTA): estudos/agentes-de-ia/dreaming-memoria-agentes.md
-          - "CAMADA DE CRITÉRIO: JULGAMENTO HUMANO PARA AGENTES": estudos/agentes-de-ia/camada-de-criterio.md
-          - ENGENHARIA DE CONTEXTO PARA AGENTES (ANTHROPIC): estudos/agentes-de-ia/engenharia-de-contexto-anthropic.md
-          - "COOKBOOK: FERRAMENTAS DE CONTEXT ENGINEERING": estudos/agentes-de-ia/cookbook-ferramentas-contexto.md
-          - "MEMENTO: LLMS QUE GERENCIAM O PRÓPRIO CONTEXTO": estudos/agentes-de-ia/memento-contexto-aprendido.md
-          - TRAVAS PARA PIPELINES DE ML (HUMANOS E AGENTES): estudos/agentes-de-ia/travas-pipelines-ml.md
+          - HARNESS E CUSTO:
+              - HARNESS E PI: estudos/agentes-de-ia/harness-e-pi.md
+              - "ENGENHARIA DE HARNESS: ESTUDO DE ONZE SISTEMAS": estudos/agentes-de-ia/engenharia-de-harness-onze-sistemas.md
+              - OTIMIZAÇÃO DE TOKENS E ROTEAMENTO DE MODELOS: estudos/agentes-de-ia/otimizacao-tokens-roteamento.md
+              - "PORTAL BY SPOTIFY: 90% MENOS TOKENS": estudos/agentes-de-ia/portal-spotify-shunt.md
+          - CONTEXTO E MEMÓRIA:
+              - ENGENHARIA DE CONTEXTO PARA AGENTES (ANTHROPIC): estudos/agentes-de-ia/engenharia-de-contexto-anthropic.md
+              - "COOKBOOK: FERRAMENTAS DE CONTEXT ENGINEERING": estudos/agentes-de-ia/cookbook-ferramentas-contexto.md
+              - "MEMENTO: LLMS QUE GERENCIAM O PRÓPRIO CONTEXTO": estudos/agentes-de-ia/memento-contexto-aprendido.md
+              - DREAMING E MEMÓRIA DE AGENTES (LAMIS MUKTA): estudos/agentes-de-ia/dreaming-memoria-agentes.md
+          - QUALIDADE E DECISÃO:
+              - "FINE-TUNING AGÊNTICO: A ABORDAGEM DA META": estudos/agentes-de-ia/fine-tuning-agentico-meta.md
+              - "JEV: MODELOS DE DECISÃO": estudos/agentes-de-ia/jev-modelos-decisao.md
+              - "CAMADA DE CRITÉRIO: JULGAMENTO HUMANO PARA AGENTES": estudos/agentes-de-ia/camada-de-criterio.md
+              - TRAVAS PARA PIPELINES DE ML (HUMANOS E AGENTES): estudos/agentes-de-ia/travas-pipelines-ml.md
       - COMPUTAÇÃO QUÂNTICA (IBM):
           - estudos/computacao-quantica-ibm/index.md
           - AULA 1 - SISTEMAS ÚNICOS: estudos/computacao-quantica-ibm/aula-1.md
@@ -139,7 +142,16 @@ nav:
             - Assembly: faculdade/periodo-2/sistemas-digitais/assembly.md
       - PERÍODO 3:
         - faculdade/periodo-3/index.md
-        - ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS: faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais.md
+        - ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS:
+            - faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais.md
+            - Introdução, abstração e desempenho: faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/introducao-e-desempenho.md
+            - Arquitetura de um processador: faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/arquitetura-de-um-processador.md
+            - Hierarquia da memória: faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/hierarquia-da-memoria.md
+            - Processadores paralelos: faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/processadores-paralelos.md
+            - Introdução aos sistemas operacionais: faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/introducao-aos-sistemas-operacionais.md
+            - Processos e threads: faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/processos-e-threads.md
+            - Sincronização e comunicação entre processos: faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/sincronizacao-e-ipc.md
+            - Gerência de processador: faculdade/periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/gerencia-de-processador.md
         - CONCEPÇÃO DE ARTEFATOS DIGITAIS:
             - faculdade/periodo-3/concepcao-de-artefatos-digitais.md
             - Grupo 7: faculdade/periodo-3/concepcao-de-artefatos-digitais/grupo-7.md
@@ -149,24 +161,41 @@ nav:
         - faculdade/periodo-4/index.md
         - BANCO DE DADOS: faculdade/periodo-4/banco-de-dados.md
         - COMPILADORES: faculdade/periodo-4/compiladores.md
-        - INFORMÁTICA TEÓRICA: faculdade/periodo-4/informatica-teorica.md
+        - INFORMÁTICA TEÓRICA:
+            - faculdade/periodo-4/informatica-teorica.md
+            - Linguagens regulares: faculdade/periodo-4/informatica-teorica/linguagens-regulares.md
+            - Linguagens livres do contexto: faculdade/periodo-4/informatica-teorica/linguagens-livres-do-contexto.md
+            - A tese de Church-Turing: faculdade/periodo-4/informatica-teorica/tese-de-church-turing.md
+            - Decidibilidade: faculdade/periodo-4/informatica-teorica/decidibilidade.md
+            - Redutibilidade: faculdade/periodo-4/informatica-teorica/redutibilidade.md
+            - Complexidade de tempo: faculdade/periodo-4/informatica-teorica/complexidade-de-tempo.md
         - INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO: faculdade/periodo-4/integracao-e-evolucao-de-sistemas-de-informacao.md
       - PERÍODO 5:
         - faculdade/periodo-5/index.md
         - APRENDIZAGEM DE MÁQUINA E CIÊNCIA DE DADOS:
             - faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados.md
+            - História da IA: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/historia-da-ia.md
+            - Fundamentos de Machine Learning: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/fundamentos-de-machine-learning.md
+            - Preparação dos dados e tunagem: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/preparacao-dos-dados.md
+            - Modelos supervisionados: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/modelos-supervisionados.md
+            - Modelos não supervisionados: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/modelos-nao-supervisionados.md
+            - Deep Learning: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/deep-learning.md
+            - Modelos de linguagem e NLP: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/modelos-de-linguagem-e-nlp.md
+            - Explicabilidade de modelos (xAI): faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/explicabilidade-de-modelos.md
+            - Busca e busca adversarial: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/busca.md
+            - Decisões sequenciais e aprendizagem por reforço: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/decisoes-sequenciais-e-rl.md
             - Projeto Aprendizagem de Máquina: faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/projeto-aprendizagem-de-maquina.md
         - INTRODUÇÃO À SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES:
             - faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores.md
             - Projeto Packet Tracer:
                 - faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer.md
+                - Enunciado do Projeto: faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/enunciado-do-projeto.md
                 - E1 - Design Físico e Topologia: faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e1-design-fisico-e-topologia.md
                 - E2 - Design de Endereçamento VLSM: faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e2-design-de-enderecamento-vlsm.md
                 - E3 - Design de Segmentação (VLANs e DHCP): faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e3-design-de-segmentacao-vlans-e-dhcp.md
                 - E4 - Roteamento Inter-VLAN e Conectividade: faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e4-roteamento-inter-vlan-e-conectividade.md
                 - E5 - Apresentação Final: faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e5-apresentacao-final.md
                 - Referências Bibliográficas: faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/referencias-bibliograficas.md
-                - Untitled: faculdade/periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/untitled.md
         - METODOLOGIA E EXPRESSÃO TÉCNICO-CIENTÍFICA: faculdade/periodo-5/metodologia-e-expressao-tecnico-cientifica.md
         - PARADIGMAS DE LINGUAGENS COMPUTACIONAIS: faculdade/periodo-5/paradigmas-de-linguagens-computacionais.md
       - PERÍODO 6:

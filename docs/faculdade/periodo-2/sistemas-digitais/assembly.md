@@ -30,25 +30,25 @@ O MIPS possui 32 registradores de 32 bits cada, e cada registrador é referencia
 | `$fp` | *frame pointer* (aponta pro início da pilha e não muda até que a função seja executada) |
 
 ??? note "Imagens de referência (slides)"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%201.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%201.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%202.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%202.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%203.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%203.webp)
 
 ### Instruções de movimentação de dados
 
 **Load (`lw`)** — instrução de movimentação de dados **da memória para o registrador**; é uma operação de leitura da memória, usada para o tipo `.word`. Sintaxe: `lw $s0, myArray($zero)` coloca o conteúdo da primeira posição de `myArray` no registrador `$s0`.
 
 ??? note "Imagem de referência (slide)"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%204.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%204.webp)
 
 **Store (`sw`)** — instrução de movimentação de dados **do registrador para a memória**; é uma operação de escrita na memória. Sintaxe: `sw $s0, myArray($zero)` coloca o conteúdo do registrador `$s0` na primeira posição de `myArray`.
 
 ??? note "Imagem de referência (slide)"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%205.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%205.webp)
 
 **Move (`move`)** — instrução para passar o conteúdo de um registrador para outro registrador; a memória RAM não é envolvida nessa operação.
 
@@ -71,22 +71,22 @@ O MIPS possui 32 registradores de 32 bits cada, e cada registrador é referencia
 **Leitura de strings**: declara-se a string e seu tamanho em `.data` (usando `.space` para o número de bytes); em `.text`, executa-se `li $v0, 8`, `la $a0, <variavelRam>` e `la $a1, <numeroBytesLidos>`; ao dar `syscall`, o valor lido fica armazenado em `$a0`.
 
 ??? note "Imagens de referência (slides)"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%206.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%206.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%207.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%207.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%208.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%208.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%209.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%209.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2010.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2010.webp)
 
 Para armazenar valores do tipo `float` e `double`, usamos os registradores `$fX`. Números de ponto flutuante: `float` usa 32 bits (um único registrador do coprocessador 1); `double` usa 64 bits (dois registradores do coprocessador 1). É importante observar que os valores do tipo `double` devem ser armazenados nos registradores de índice **par** (já que um `double` ocupa 64 bits, o equivalente a dois registradores de ponto flutuante consecutivos: `$f0`–`$f31`).
 
 ??? note "Imagens de referência (slides)"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2011.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2011.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2012.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2012.webp)
 
 **`la`** — copia o **endereço** de um *label* (rótulo) na memória para o registrador dado; é usado para os tipos `.byte` ou `.asciiz`.
 
@@ -109,26 +109,26 @@ Para armazenar valores do tipo `float` e `double`, usamos os registradores `$fX`
     ```
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2013.png)
+        ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2013.webp)
 
 Após uma operação de `div`, o quociente é armazenado no registrador especial `lo`, e o resto no registrador especial `hi`:
 
 - **`mflo`** — move o conteúdo do registrador `lo` (o quociente da divisão) para um registrador comum. Ex.: `mflo $s0` move o conteúdo de `lo` para `$s0`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2014.png)
+        ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2014.webp)
 
 - **`mfhi`** — move o conteúdo do registrador `hi` (o resto da divisão) para um registrador comum. Ex.: `mfhi $s1` move o conteúdo de `hi` para `$s1`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2015.png)
+        ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2015.webp)
 
 ### Deslocamento de bits (shifts)
 
 **`sll`** (*shift left logical*) — desloca os bits para a esquerda, o que equivale a multiplicar por potências de dois. Multiplicar números por **potências de 2** é trivial para o computador, bastando realizar a operação de *shift left* (mover os bits para a esquerda): mover os bits de um número binário uma casa para a esquerda multiplica por $2$; duas casas, por $4$; e, de forma geral, mover $n$ casas para a esquerda multiplica por $2^n$.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2016.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2016.webp)
 
 Por exemplo, se fizermos `sll $s3, $s2 (= 10), 10`, estaremos multiplicando $10$ por $2^{10} = 1024$, resultando em $10240$.
 
@@ -154,7 +154,7 @@ As condicionais em Assembly MIPS são montadas combinando as instruções de des
 | `bge $t1, $t2, label` | Se `$t1` for maior ou igual a `$t2`, execute a partir do rótulo `label` | branch if greater or equal |
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2017.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2017.webp)
 
 !!! warning
     Em MIPS não existe uma instrução de `else`: a linguagem oferece apenas instruções de desvio condicional (`beq`, `bne`, `blt`, `bgt`, etc.), e toda estrutura condicional — incluindo um `if/else` — precisa ser construída manualmente a partir de desvios (*branches*) e rótulos (*labels*).
@@ -171,7 +171,7 @@ saida:
 ```
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2018.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2018.webp)
 
 Da mesma forma que os condicionais, os laços de repetição (`for`, `while`) são implementados combinando rótulos com instruções de desvio condicional e incondicional (`j`), que saltam de volta para o início do laço ou para fora dele, conforme a condição de parada é avaliada.
 
@@ -189,14 +189,14 @@ Da mesma forma que os condicionais, os laços de repetição (`for`, `while`) s�
 ```
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2019.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2019.webp)
 
 - **`jal`** (*jump and link*) — usada para **chamar** a função: salta para o endereço da função e salva o endereço de retorno em `$ra`.
 - **`jr`** (*jump register*) — usada para **retornar** a quem chamou a função. `jr $ra` volta para quem chamou a função.
 - **`$ra`** — registrador específico que armazena o endereço de retorno de funções (é automaticamente preenchido por `jal`, e usado por `jr $ra` para voltar).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2020.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2020.webp)
 
 **Funções — parâmetros e retorno.** Devemos usar os registradores adequados:
 
@@ -204,7 +204,7 @@ Da mesma forma que os condicionais, os laços de repetição (`for`, `while`) s�
 - `$v0` e `$v1` — *return* de funções, ou seja, valores que retornamos.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2021.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2021.webp)
 
 **Exemplo** — a função C abaixo:
 
@@ -228,14 +228,14 @@ example:                   # Label
 ```
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2022.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2022.webp)
 
 ### Arrays (vetores)
 
 Vetores em MIPS são tratados como blocos contíguos de memória, acessados por meio de um registrador que guarda o endereço base do vetor, somado a um deslocamento (*offset*) calculado a partir do índice e do tamanho de cada elemento (por exemplo, 4 bytes por elemento, no caso de inteiros do tipo `.word`). Um array é, portanto, um conjunto de elementos de mesmo tipo, armazenados em espaços contíguos da memória RAM (endereços consecutivos).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2023.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2023.webp)
 
 Deve-se alocar o espaço do array previamente, já que esse espaço nunca será alterado ao longo do programa. Tamanhos de cada tipo em Assembly MIPS:
 
@@ -249,7 +249,7 @@ Deve-se alocar o espaço do array previamente, já que esse espaço nunca será 
 Ex.: para criar um array de 100 inteiros, é preciso alocar 400B de memória RAM, pois cada inteiro ocupa 4B.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2024.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2024.webp)
 
 A alocação ocorre na seção `.data`:
 
@@ -263,12 +263,12 @@ A alocação ocorre na seção `.data`:
 Com isso, se `myArray` aponta para o endereço `1024`, os elementos ficam em `myArray(0)` (endereço 1024), `myArray(4)` (endereço 1025), `myArray(8)` (endereço 1026) e `myArray(12)` (endereço 1027) — ou seja, o *offset* entre colchetes é sempre em bytes, não em índice do elemento.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2025.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2025.webp)
 
 Para acessar os elementos, usam-se as instruções `lw` (*load word*) — que lê um conteúdo da RAM e o coloca em um registrador da CPU — e `sw` (*store word*) — que escreve o conteúdo de um registrador da CPU na RAM.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2026.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2026.webp)
 
 ### Manipulação de arquivos de texto
 
@@ -280,7 +280,7 @@ Para manipular arquivos, é necessário abri-los no modo em que serão usados (l
 **Abrir um arquivo**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2027.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2027.webp)
 
 !!! warning
     Em MIPS, não existe um modo de abertura que permita leitura e escrita simultâneas no mesmo arquivo — é necessário escolher um ou outro modo ao abrir.
@@ -290,9 +290,9 @@ Para manipular arquivos, é necessário abri-los no modo em que serão usados (l
 Passos necessários: (1) abrir no modo leitura, (2) informar o nome do arquivo (e diretório em que se encontra), (3) salvar o descritor do arquivo; (4) ler usando o descritor, (5) informar o nome do buffer que vai salvar o conteúdo, (6) informar o tamanho do buffer; e, por fim, (7) fechar o arquivo.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2028.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2028.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2029.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2029.webp)
 
 Nessa sequência: `li $v0, 13` indica o modo de abertura de arquivo; `la $a0, file` precisa passar, em `$a0`, o endereço do nome do arquivo; e `li $a1, 0` é a *flag* do modo de abertura (0 para leitura, 1 para escrita):
 
@@ -305,7 +305,7 @@ syscall
 ```
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2030.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2030.webp)
 
 Em seguida, `li $v0, 14` indica que a operação será de leitura do arquivo; e, diferentemente do que se poderia esperar, o tamanho do buffer é passado com `li $a2, tamanhoBuffer` (carregando o valor imediato), e não com `la $a2, tamanhoBuffer` (que carregaria um endereço):
 
@@ -318,7 +318,7 @@ syscall
 ```
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2031.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2031.webp)
 
 Por fim, para fechar o arquivo lido, usa-se o código `16` em `$v0`, com o descritor obrigatoriamente em `$a0`:
 
@@ -333,7 +333,7 @@ syscall
 Passos necessários: (1) abrir no modo escrita, (2) informar o nome do arquivo (e diretório em que se encontra), (3) salvar o descritor do arquivo; (4) escrever usando o descritor, (5) informar a string com o conteúdo, (6) informar o tamanho da string; e, por fim, (7) fechar o arquivo.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2032.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2032.webp)
 
 Para abrir o arquivo no modo escrita, o procedimento é o mesmo do modo leitura, exceto pela *flag* passada em `$a1`, que passa a ser `1` (escrita) em vez de `0` (leitura):
 
@@ -346,7 +346,7 @@ syscall
 ```
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2033.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2033.webp)
 
 Para escrever no arquivo, usa-se o código `15` em `$v0`, informando a string com o conteúdo e o número de caracteres a serem escritos:
 
@@ -359,7 +359,7 @@ syscall
 ```
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2034.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2034.webp)
 
 Por fim, fecha-se o arquivo escrito da mesma forma que no modo leitura, com o código `16` em `$v0` e o descritor em `$a0`:
 
@@ -370,7 +370,7 @@ syscall
 ```
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2035.png)
+    ![Untitled](../../../assets/faculdade/periodo2/sistemas-digitais/assembly/Untitled%2035.webp)
 
 ## NASM e GAS
 

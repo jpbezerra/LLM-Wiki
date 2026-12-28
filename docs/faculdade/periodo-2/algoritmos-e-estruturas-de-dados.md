@@ -10,17 +10,17 @@ Um **algoritmo** é uma sequência finita e bem definida de instruções que res
     O algoritmo abaixo calcula o Máximo Divisor Comum (MDC) entre dois números `m` e `n`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled.webp)
 
     Com a entrada `m = 60`, `n = 24`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%201.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%201.webp)
 
     Passo a passo da execução:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%202.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%202.webp)
 
     1. Linha 3: `m = 24`; linha 4: `n = 12` — como `n ≠ 0`, o `while` é executado de novo.
     2. Linha 1: entra no `while` pois `n ≠ 0`; linha 2: `r` agora vale `0`; linha 3: `m = 12`; linha 4: `n = 0`. Como `n == 0`, o `while` para.
@@ -34,7 +34,7 @@ A **busca sequencial** compara, um a um, os elementos de uma array com uma chave
 
 !!! example "Exemplo (array ordenada de forma crescente)"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%203.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%203.webp)
 
     Os parâmetros são a array `A` e a chave de busca `K`.
 
@@ -50,7 +50,7 @@ A **busca binária** compara a chave `K` com o elemento do meio da array, `A[m]`
 
 !!! example "Versão recursiva"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%204.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%204.webp)
 
     Os parâmetros são a array `A`, o limite esquerdo `l`, o limite direito `r` e a chave `K`.
 
@@ -66,7 +66,7 @@ A **busca binária** compara a chave `K` com o elemento do meio da array, `A[m]`
 
 !!! example "Versão iterativa"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%205.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%205.webp)
 
     Os parâmetros são apenas a array `A` e a chave `K`.
 
@@ -92,7 +92,7 @@ No **Selection sort**, escaneamos toda a array em busca do menor elemento e o tr
 
 !!! example "Algoritmo"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%206.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%206.webp)
 
     O único parâmetro é a array `A`.
 
@@ -108,7 +108,7 @@ No **Bubble sort**, comparamos elementos adjacentes da array e os trocamos quand
 
 !!! example "Algoritmo"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%207.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%207.webp)
 
     O único parâmetro é a array `A`.
 
@@ -128,12 +128,12 @@ Existem três variações quanto a **quanto** o problema diminui a cada passo:
 - **Decrease by a constant** — o tamanho da instância diminui por um valor fixo a cada iteração (normalmente igual a 1).
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%208.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%208.webp)
 
 - **Decrease by a constant factor** — o tamanho diminui por um fator constante a cada iteração (na maioria das aplicações, um fator igual a 2) — é o caso da busca binária.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%209.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%209.webp)
 
 - **Variable decrease** — o padrão de redução varia de uma iteração para outra.
 
@@ -143,7 +143,7 @@ A ideia do **Insertion sort** é que a subarray `A[0 .. n-2]` já está ordenada
 
 !!! example "Algoritmo"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2010.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2010.webp)
 
     O único parâmetro é a array `A`.
 
@@ -154,7 +154,7 @@ A ideia do **Insertion sort** é que a subarray `A[0 .. n-2]` já está ordenada
     - **Linha 5** — `A[j + 1]` recebe `v`, inserindo o elemento na posição correta.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2011.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2011.webp)
 
     Por exemplo, com `v = A[i] = 29` e `j = i - 1 = 3`: ao entrar no `while`, `j ≥ 0` e `A[j] = 90 > 29`, então `A[j+1]` recebe `90` e `j` decresce. No loop seguinte, `A[j] = 89 > 29`, então `A[j+1]` recebe `89`, e assim por diante até a array ficar ordenada de `0` a `i`.
 
@@ -163,18 +163,18 @@ A ideia do **Insertion sort** é que a subarray `A[0 .. n-2]` já está ordenada
 Algoritmos de **divisão e conquista** particionam um problema em vários subproblemas **do mesmo tipo**: o problema de tamanho `n` é dividido em `b` subproblemas de tamanho `n/b`, cada um resolvido recursivamente, e as soluções são combinadas ao final se necessário.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2012.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2012.webp)
 
 #### Merge sort
 
 No **Merge sort**, a array de `n` elementos é dividida em `A[0, …, n/2 - 1]` e `A[n/2, …, n-1]`, e cada metade é dividida recursivamente até restarem subarrays de tamanho unitário. Em seguida, as subarrays são combinadas (*merge*) de volta, já ordenadas. É um método eficiente, mas que gasta memória extra com as subarrays auxiliares. A divisão é trivial (imediata); todo o custo está na etapa de conquista (unir as subarrays).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2013.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2013.webp)
 
 !!! example "Função MergeSort"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2014.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2014.webp)
 
     A função recebe a array `A[0, …, n-1]`, o primeiro índice `l` (inicialmente `0`) e o último índice `r` (inicialmente `n-1`).
 
@@ -184,7 +184,7 @@ No **Merge sort**, a array de `n` elementos é dividida em `A[0, …, n/2 - 1]` 
 
 !!! example "Função Merge"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2015.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2015.webp)
 
     - **Linha 1** — `for i ← l to r do temp[i] ← A[i]`: copia a subarray `A[l..r]` para uma array temporária `temp`.
     - **Linha 2** — `m` recebe `⌊(l + r)/2⌋`.
@@ -201,7 +201,7 @@ Diferente do Merge sort, que divide pela posição, o **Quick sort** divide pelo
 
 !!! example "QuickSort"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2016.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2016.webp)
 
     - **Linha 1** — se o limite esquerdo é menor que o direito, há mais de um elemento; caso contrário a array já está ordenada (tamanho 1).
     - **Linha 2** — a variável de pivô `s` recebe o resultado do particionamento de `A` entre os limites esquerdo e direito. `s` é a posição final e correta do pivô.
@@ -210,7 +210,7 @@ Diferente do Merge sort, que divide pela posição, o **Quick sort** divide pelo
 **Hoare partition**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2017.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2017.webp)
 
 - **Linhas 1–3** — o pivô `p` recebe `A[l]` (elemento mais à esquerda do intervalo); criam-se os índices `i = l` (caminha da esquerda para a direita) e `j = r + 1` (começa "fora" do range, pois assim o código consegue incluir o último índice `r` ao caminhar da direita para a esquerda).
 - **Linhas 4 e 12** — um laço `repeat-until`: primeiro executa o corpo, depois checa a condição (`i ≥ j`).
@@ -223,32 +223,32 @@ Diferente do Merge sort, que divide pela posição, o **Quick sort** divide pelo
 
 !!! example "Exemplo de execução"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2018.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2018.webp)
 
     Linhas 1 a 3:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2019.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2019.webp)
 
     Primeiro loop do `repeat-until` principal, até a linha 10 (condição de parada ainda falsa):
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2020.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2020.webp)
 
     Linha 11 — swap entre `0` e `7` (ficam ordenados):
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2021.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2021.webp)
 
     Segundo loop — acontece de novo um swap entre `0` e `7` (que não deveria ter ocorrido), e a condição de parada vira verdadeira:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2022.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2022.webp)
 
     Linha 13 — desfaz o último swap:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2023.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2023.webp)
 
     Linha 14 — swap entre `p` e `A[j]` (0 e 5); ambos ficam em posições corretas, já que à esquerda do pivô só há elementos menores ou iguais a ele, e à direita, maiores ou iguais. A função retorna a posição `3` (`j`), e o processo continua recursivamente.
 
@@ -267,7 +267,7 @@ LomutoPartition(A[left, right])
 ```
 
 ??? note "Imagem de referência (slide)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2024.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2024.webp)
 
 ### Transform and conquer
 
@@ -283,9 +283,9 @@ A eficiência de um algoritmo depende do seu **running time** (tempo de execuç�
 ### Unidades e notações assintóticas
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2025.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2025.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2026.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2026.webp)
 
 As notações assintóticas descrevem o comportamento de uma função de eficiência conforme o tamanho da entrada cresce, abstraindo constantes e termos de menor ordem:
 
@@ -296,9 +296,9 @@ As notações assintóticas descrevem o comportamento de uma função de eficiê
 | $\Theta(g(n))$ | Limite justo (*tight bound*) | $t(n)$ cresce exatamente na mesma ordem de $g(n)$ |
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2027.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2027.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2028.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2028.webp)
 
 ### Tipos de eficiência
 
@@ -309,9 +309,9 @@ Para um algoritmo cujo comportamento varia conforme a entrada (não apenas o tam
 - **Best-case** — o menor tempo possível entre todas as entradas de tamanho `n`.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2029.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2029.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2030.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2030.webp)
 
 !!! note "Sequential search vs. Binary search"
     - Eficiência da busca sequencial: $O(n)$.
@@ -321,7 +321,7 @@ Para um algoritmo cujo comportamento varia conforme a entrada (não apenas o tam
 ### Comparando algoritmos de ordenação
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2031.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2031.webp)
 
 | Algoritmo | Melhor caso | Caso médio | Pior caso | Espaço extra |
 |---|---|---|---|---|
@@ -343,7 +343,7 @@ Antes de falar de estruturas de dados específicas, vale fixar o vocabulário us
 - **Data structure** — a **implementação** concreta do ADT. Em linguagens orientadas a objetos, o ADT junto com sua implementação corresponde a uma `class`, e cada operação do ADT é implementada por um `method`. Um `object` é uma instância da classe — algo criado e que ocupa memória durante a execução do programa — e as variáveis que definem o espaço necessário para um data item são chamadas de `data members`.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2032.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2032.webp)
 
 ### Listas
 
@@ -505,17 +505,17 @@ Diferente das listas baseadas em array, as listas encadeadas usam **ponteiros** 
 A classe da lista mantém três ponteiros: para o início (`head`), para o fim (`tail`) e para a posição atual (`curr`). Como os nós são alocados conforme necessário, **não** é preciso declarar um tamanho fixo ao criar a lista.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2033.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2033.webp)
 
 **Doubly Linked Lists** (listas duplamente encadeadas) — cada nó possui um ponteiro para o próximo **e** para o anterior, permitindo percorrer a lista em ambos os sentidos.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2034.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2034.webp)
 
 **Circular Linked Lists** (listas circulares) — o último nó aponta de volta para o primeiro, formando um ciclo em vez de terminar em `NULL`.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2035.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2035.webp)
 
 #### Array-based list vs. Linked list
 
@@ -537,7 +537,7 @@ Uma **pilha** (stack) é uma estrutura parecida com uma lista, mas com acesso **
 A analogia clássica é uma pilha de pratos: o último prato colocado é o primeiro a ser retirado. Essa restrição torna a pilha menos flexível que uma lista genérica, mas não compromete sua eficiência — pelo contrário, operações em pilha são tipicamente $O(1)$.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2036.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2036.webp)
 
 **Operações básicas**
 
@@ -642,7 +642,7 @@ Ambas as abordagens (array e encadeada) são eficientes — $O(1)$ para `push`, 
 Assim como as pilhas, as **filas** (queues) são estruturas parecidas com listas, mas com acesso restrito. A diferença em relação à pilha é a convenção de acesso: elementos são inseridos no final da fila (operação `enqueue`) e removidos do início (operação `dequeue`) — ou seja, **FIFO** (*First In, First Out*).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2037.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2037.webp)
 
 **Operações**
 
@@ -777,14 +777,14 @@ Diversas aplicações exigem **partição dinâmica** de um conjunto de `n` elem
 ### ADT de um dicionário
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2038.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2038.webp)
 
 ## Trees
 
 Uma **árvore** (mais precisamente, uma *árvore livre*) é um grafo conexo e acíclico. Um grafo acíclico mas não necessariamente conexo é chamado de **floresta**.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2039.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2039.webp)
 
 ### Árvores enraizadas
 
@@ -815,9 +815,9 @@ Uma **árvore binária** é uma árvore em que cada vértice tem, no máximo, do
 Uma **árvore de busca binária** é uma árvore binária ordenada em que cada vértice guarda um valor (chave), com a propriedade: todo filho à esquerda tem valor **menor** que o do pai, e todo filho à direita tem valor **maior ou igual**. A raiz é o único vértice que não é filho de ninguém, então toda a árvore é organizada em torno do valor da raiz. Para implementar uma BST, cada vértice precisa de ponteiros para seus filhos (e, opcionalmente, para o pai).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2040.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2040.webp)
 
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2041.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2041.webp)
 
 ### Traversals (travessias)
 
@@ -829,12 +829,12 @@ Visitamos primeiro a **raiz**, depois percorremos recursivamente toda a subárvo
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2042.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2042.webp)
 
     Pre-order: 37 (raiz), 24 (filho esquerdo da raiz), 7 (neto, esquerda-esquerda), 2 (bisneto, esquerda-esquerda-esquerda), 32 (neto, esquerda-direita), 42 (filho direito da raiz), 40 (neto, direita-esquerda), 42 (neto, direita-direita), 120 (bisneto, direita-direita-direita).
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2043.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2043.webp)
 
     Pre-order: 5, 3, 2, 1, 4, 7, 6, 8, 7, 12, 9, 14, 23, 21, 18, 56.
 
@@ -844,12 +844,12 @@ Percorremos primeiro toda a subárvore **esquerda**, depois a **raiz**, e por fi
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2044.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2044.webp)
 
     In-order: 2, 7, 24, 32, 37, 40, 42, 42, 120.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2045.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2045.webp)
 
     In-order: 1, 2, 3, 4, 5, 6, 7, 7, 8, 9, 12, 14, 18, 21, 23, 56.
 
@@ -859,12 +859,12 @@ Percorremos primeiro toda a subárvore **esquerda**, depois toda a subárvore **
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2046.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2046.webp)
 
     Post-order: 2, 7, 32, 24, 40, 120, 42, 42, 37.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2047.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2047.webp)
 
     Post-order: 1, 2, 4, 3, 6, 7, 9, 18, 21, 56, 23, 14, 12, 8, 7, 5.
 
@@ -883,30 +883,30 @@ A rotação é o mecanismo central da AVL para re-balancear a árvore. Existem q
 - **L-rotation** — rotação simples para a esquerda.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2048.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2048.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2049.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2049.webp)
 
 - **R-rotation** — rotação simples para a direita.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2050.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2050.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2051.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2051.webp)
 
 - **LR-rotation** — rotação dupla: primeiro para a esquerda, depois para a direita.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2052.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2052.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2053.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2053.webp)
 
 - **RL-rotation** — rotação dupla: primeiro para a direita, depois para a esquerda.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2054.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2054.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2055.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2055.webp)
 
 !!! warning "Toda rotação exige recalcular alturas"
     Após qualquer uma dessas rotações, é preciso atualizar as alturas dos nós envolvidos — esse detalhe é fácil de esquecer na hora de implementar.
@@ -915,32 +915,32 @@ A rotação é o mecanismo central da AVL para re-balancear a árvore. Existem q
     Inserindo 4 e 6:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2056.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2056.webp)
 
     Inserindo 8:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2057.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2057.webp)
 
     O nó `4` fica desbalanceado: altura da subárvore esquerda menos a direita dá `-2` (`-1` da esquerda menos `1` da direita). Como o desbalanço está na parte direita da subárvore direita, fazemos uma **L-rotation**, trocando `6` de lugar com `4`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2058.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2058.webp)
 
     Inserindo 3:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2059.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2059.webp)
 
     Inserindo 2:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2060.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2060.webp)
 
     O nó `4` fica desbalanceado de novo: `1` da esquerda menos `-1` da direita dá `2`. Como o desbalanço está na parte esquerda da subárvore esquerda, fazemos uma **R-rotation**, trocando `3` de lugar com `4`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2061.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2061.webp)
 
 ## Space and time trade-offs
 
@@ -958,12 +958,12 @@ Para cada elemento, contamos quantos outros elementos são menores que ele — e
 
 !!! example "Algoritmo"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2062.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2062.webp)
 
     A array `count`, de tamanho `A.length()`, guarda a posição correta de cada elemento de `A` em uma versão ordenada. O `i`-ésimo elemento de `count` indica a posição correta do `i`-ésimo elemento de `A`. `S` é a array resultante, já ordenada.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2063.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2063.webp)
 
     - Inicialmente, `count[i] = 0` para todo `i`.
     - Para cada par `(i, j)` com `j > i`: se `A[i] > A[j]`, incrementamos `count[i]`; caso contrário, incrementamos `count[j]`.
@@ -975,13 +975,13 @@ Aqui consideramos o menor e o maior elemento, além de duas informações por el
 
 !!! example "Algoritmo"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2064.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2064.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2065.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2065.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2066.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2066.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2067.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2067.webp)
 
 #### Boyer-Moore algorithm for string matching
 
@@ -1002,12 +1002,12 @@ O **hashing** é uma forma muito eficiente de implementar dicionários. A ideia 
     - *Trivial method*: tentativa trivial, $h(K) = K \bmod m$. Por exemplo, com $m = 100$ (endereços de hash em `0..99`) e $K = 4567$: $h(K) = 4567 \bmod 100 = 67$.
 
         ??? note "Imagem de referência (slide)"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2068.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2068.webp)
 
     - *Mid-Square method*: uma abordagem melhor — computa-se $K^2$ e seleciona-se os $r$ dígitos do meio, tais que $10^r - 1 < m$. Por exemplo, com $m = 100$ (logo $r = 2$) e $K = 4567$: $K^2 = 20857489$, e os dois dígitos do meio dão $h(K) = 57$.
 
         ??? note "Imagem de referência (slide)"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2069.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2069.webp)
 
 - **char** — se as chaves são letras do alfabeto, podemos usar sua posição (por exemplo, o código ASCII) e aplicar a mesma lógica das chaves inteiras.
 - **string** — podemos somar os valores ASCII de cada caractere e aplicar `mod m`.
@@ -1026,9 +1026,9 @@ O **hashing** é uma forma muito eficiente de implementar dicionários. A ideia 
         A distribuição é justa ou ruim dependendo de `m` e `K`: supondo `length(K) = 10` (em média) e que `K` tenha apenas letras maiúsculas — como `A = 65` e `Z = 90`, `sum ∈ [650..900]`. Se `m ≤ 100`, a distribuição é justa; se `m ≥ 1000`, é ruim.
 
         ??? note "Imagem de referência (slide)"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2070.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2070.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2071.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2071.webp)
 
     - *Shift-fold (sfold)*: uma abordagem melhor — divide a string em blocos de 4 caracteres, trata cada bloco como um inteiro (combinando os bytes via multiplicação por potências de 256) e soma os blocos, antes de aplicar `mod m`.
 
@@ -1052,7 +1052,7 @@ O **hashing** é uma forma muito eficiente de implementar dicionários. A ideia 
         ```
 
         ??? note "Imagem de referência (slide)"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2072.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2072.webp)
 
 **Hash tables — propriedades desejáveis**
 
@@ -1065,7 +1065,7 @@ O **hashing** é uma forma muito eficiente de implementar dicionários. A ideia 
 Uma **colisão** ocorre quando duas ou mais chaves distintas produzem o mesmo endereço de hash — ou seja, "competem" pela mesma posição da tabela: $h(K_i) = h(K_j)$ para $K_i \neq K_j$.
 
 ??? note "Imagem de referência (diagrama)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2073.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2073.webp)
 
 Se o tamanho `m` da tabela for menor que o número de chaves `n`, colisões são inevitáveis — mas elas podem ocorrer mesmo com `m` bem maior que `n`. No pior caso teórico, todas as chaves mapeiam para o mesmo endereço; na prática, com um tamanho de tabela apropriado e uma boa função de hash, isso é raro. Ainda assim, **todo** esquema de hashing precisa de um mecanismo de resolução de colisões.
 
@@ -1076,7 +1076,7 @@ Se o tamanho `m` da tabela for menor que o número de chaves `n`, colisões são
 
     !!! example
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2074.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2074.webp)
 
         Convenção: $A = 1$, $Z = 26$. A chave de cada palavra é a soma dos valores de suas letras, módulo 13. Note que *are* e *soon* têm a mesma chave, mas *are* chegou primeiro, então ocupa a primeira posição da célula 11, seguida por *soon*.
 
@@ -1105,9 +1105,9 @@ Se o tamanho `m` da tabela for menor que o número de chaves `n`, colisões são
     ```
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2075.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2075.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2076.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2076.webp)
 
     **Insert** — insere o elemento no índice `j`. A lista dentro da célula `j` pode ou não estar ordenada: lista ordenada tem busca melhor e inserção pior; lista não ordenada, o contrário. Assumindo listas não ordenadas (sempre inserindo no final) e que nada é feito se já existe uma entrada com a chave `k`:
 
@@ -1124,23 +1124,23 @@ Se o tamanho `m` da tabela for menor que o número de chaves `n`, colisões são
     - Eficiência temporal (lista ordenada): $\Theta(1) + \Theta(\text{método de ordenação})$.
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2077.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2077.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2078.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2078.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2079.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2079.webp)
 
     **Search** — busca o elemento no índice `j`: computa `h(K) = j`; se a `j`-ésima lista estiver vazia, o elemento não foi encontrado; caso contrário, busca na lista. O custo depende do **fator de carga** $\alpha = \frac{n}{m}$ (com $n$ = número de elementos na tabela): $S \approx 1 + \frac{\alpha}{2}$ para busca bem-sucedida e $U = \alpha$ para mal-sucedida — quando $\alpha \approx 1$, ambas ficam em $\Theta(1)$ em média.
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2080.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2080.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2081.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2081.webp)
 
     **Delete** — computa `h(K) = j` e remove da `j`-ésima lista encadeada; eficiência temporal similar à da busca.
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2082.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2082.webp)
 
 === "Closed hashing (Open addressing)"
     As chaves são armazenadas na própria tabela, sem usar listas encadeadas; quando ocorre colisão, procura-se outra posição livre segundo alguma estratégia de *probing*.
@@ -1156,15 +1156,15 @@ Se o tamanho `m` da tabela for menor que o número de chaves `n`, colisões são
         4. Inserir `85` → deveria ir para a posição `0`, ocupada por `50`; verifica a posição `1`, também ocupada; ocupa a próxima posição livre, `3`.
 
         ??? note "Fotos do quadro (passo a passo)"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2083.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2083.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2084.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2084.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2085.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2085.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2086.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2086.webp)
 
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2087.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2087.webp)
 
     **Search** — computa `h(K) = j`; se `H[j]` está vazio, o elemento não foi encontrado; se `H[j] = K`, foi encontrado; caso contrário, verifica a posição seguinte (volta ao passo 2). Atenção a uma hash table onde `m = n` (tabela cheia), nesse caso a busca pode nunca terminar sem um limite de tentativas.
 
@@ -1181,11 +1181,11 @@ Se o tamanho `m` da tabela for menor que o número de chaves `n`, colisões são
     Quando $\alpha \approx 1$, o linear probing se deteriora (**primary clustering**): maior probabilidade de adicionar um elemento a um cluster já existente, e maior probabilidade de dois clusters se fundirem.
 
     ??? note "Imagem de referência (slides)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2088.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2088.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2089.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2089.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2090.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2090.webp)
 
     !!! warning "Primary clustering"
         O linear probing é intuitivo e fácil de implementar, mas sofre de **primary clustering**: elementos consecutivos acabam formando grupos (*clusters*), aumentando o tempo necessário para encontrar uma célula vazia ou uma chave específica. No pior caso, busca, inserção e remoção degradam para $O(n)$, onde $n$ é o tamanho da tabela — basicamente, quanto mais elementos próximos entre si, mais lenta fica a inserção de um elemento com chave parecida.
@@ -1228,9 +1228,9 @@ Se o tamanho `m` da tabela for menor que o número de chaves `n`, colisões são
     ```
 
     ??? note "Imagem de referência (slides)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2091.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2091.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2092.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2092.webp)
 
     !!! example
         Hash key: `key - (8 * (key // 8))`. `Perm = {2, 6, 7, 3, 1, 4, 5}` (permutação aleatória de `1` a `M-1`, com `M` = tamanho da tabela). Função de probing: $p(key, i) = Perm[i-1]$. Valores a inserir: `2, 4, 8, 16, 32, -12`.
@@ -1253,7 +1253,7 @@ Se o tamanho `m` da tabela for menor que o número de chaves `n`, colisões são
         Hash table final:
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2093.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2093.webp)
 
     **Quadratic probing** — ao colidir pela `i`-ésima vez, verifica a célula $p(key, i) = \frac{i^2+i}{2}$ posições adiante.
 
@@ -1274,13 +1274,13 @@ Se o tamanho `m` da tabela for menor que o número de chaves `n`, colisões são
         Hash table final:
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2094.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2094.webp)
 
     !!! warning "Limitações do quadratic probing"
         Não há garantia de que a sequência de probing cubra **todas** as posições da tabela. Além disso, o quadratic probing sofre de **secondary clustering**: a tendência de formar longas sequências de células ocupadas, afastadas da posição de hash original das chaves.
 
         ??? note "Imagem de referência (diagrama)"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2095.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2095.webp)
 
     **Double hashing** — usa **duas** funções de hash para determinar a sequência de probing, evitando tanto o primary quanto o secondary clustering (as duas funções podem ser combinadas de diferentes formas para gerar a sequência de posições a testar).
 
@@ -1310,7 +1310,7 @@ Heaps são a estrutura clássica para implementar **filas de prioridade**, que p
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2096.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2096.webp)
 
     A árvore à esquerda é uma heap válida. A árvore do meio não é uma heap, pois não respeita a propriedade de forma. A árvore à direita não é uma heap, pois não respeita a dominância parental (nem mínima, nem máxima).
 
@@ -1319,9 +1319,9 @@ Heaps são a estrutura clássica para implementar **filas de prioridade**, que p
 Uma heap pode ser representada eficientemente como uma array, sem necessidade de ponteiros.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2097.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2097.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2098.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2098.webp)
 
 Por convenção, o índice `0` da array fica vazio e a heap começa no índice `1`. Graças à propriedade de forma, em uma heap de tamanho `n`:
 
@@ -1345,60 +1345,60 @@ Usada quando **não sabemos de antemão** todos os elementos que serão inserido
     Inserindo `2`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2099.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%2099.webp)
 
     O `heapify` não foi necessário.
 
     Inserindo `9`: como queremos uma max-heap, `9` troca de lugar com `2`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20100.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20100.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20101.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20101.webp)
 
     Inserindo `7`: a heap já está correta, o `heapify` não altera nada.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20102.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20102.webp)
 
     Inserindo `6`: `6` troca de lugar com `2`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20103.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20103.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20104.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20104.webp)
 
     Inserindo `5`: como `5 < 6`, nada muda.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20105.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20105.webp)
 
     Inserindo `8`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20106.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20106.webp)
 
     Após o `heapify`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20107.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20107.webp)
 
     Inserindo `10`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20108.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20108.webp)
 
     Como `10 > 8`, troca `10` no lugar de `8`; e como `10 > 9`, também troca com `9`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20109.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20109.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20110.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20110.webp)
 
     Heap final:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20110.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20110.webp)
 
 #### Bottom-up
 
@@ -1410,43 +1410,43 @@ Usada quando **já sabemos** todos os elementos que vão compor a heap. Todos os
     Heap inicial:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20111.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20111.webp)
 
     Como no bottom-up fazemos `heapify` do nó parental mais interno para o mais externo, começamos pelo `7`.
 
     **Heapify com o 7**: comparando `7` com seus filhos:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20112.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20112.webp)
 
     `7` é menor que ambos; como `10` é o maior, troca com ele.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20113.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20113.webp)
 
     **Heapify com o 9**: os filhos de `9` são menores, então nada muda.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20114.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20114.webp)
 
     **Heapify com o 2**: `2` é menor que ambos os filhos; troca com o maior, `10`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20115.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20115.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20116.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20116.webp)
 
     Após a troca, repetimos o `heapify` para verificar os novos filhos de `2`: eles também são maiores, então troca com o maior deles, `8`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20117.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20117.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20118.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20118.webp)
 
     Resultado final:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20119.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20119.webp)
 
 ### Heapsort
 
@@ -1454,7 +1454,7 @@ O **Heapsort** é um algoritmo de ordenação baseado em heaps. Primeiro constru
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20120.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20120.webp)
 
 ## Grafos
 
@@ -1476,7 +1476,7 @@ Um **grafo** é um conjunto de vértices, alguns dos quais conectados entre si p
 - **Lista de adjacência** — usa listas encadeadas para representar, para cada vértice, os vértices a que ele se conecta.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20121.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20121.webp)
 
 Em geral: se o grafo é **denso**, a matriz de adjacência é mais interessante (o desperdício de espaço é pequeno, e o acesso é $O(1)$); se o grafo é **escasso**, a lista de adjacência economiza memória significativamente.
 
@@ -1485,7 +1485,7 @@ Em geral: se o grafo é **denso**, a matriz de adjacência é mais interessante 
 Um **grafo ponderado** associa um número a cada aresta, representando seu **peso** (ou custo). Essa representação é essencial para problemas de caminho mínimo, entre outros. Grafos ponderados podem ser representados tanto por matrizes quanto por listas de adjacência, bastando guardar o peso junto da ligação.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20122.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20122.webp)
 
 ### Caminhos e ciclos
 
@@ -1533,73 +1533,73 @@ O DFS começa em um vértice arbitrário e, a cada passo, avança para um vérti
     ```
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20123.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20123.webp)
 
     Grafo de exemplo, com todos os vértices inicialmente não marcados (`×`):
 
     ??? note "Imagem de referência (diagrama)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20124.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20124.webp)
 
     1. Todos os vértices começam marcados como não visitados.
     2. Escolhemos o primeiro vértice (`0`, por ser o menor) e chamamos DFS; `0` é marcado como visitado.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20125.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20125.webp)
 
     3. A partir de `0`, só há conexão com `2`; marcamos `2` como visitado e avançamos.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20126.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20126.webp)
 
     4. De `2`, escolhemos o menor vizinho não visitado, `1`, e o marcamos.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20127.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20127.webp)
 
     5. De `1`, o próximo seria `2` (menor), mas já visitado; vamos então para `5`.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20128.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20128.webp)
 
     6. De `5` (conecta com `1, 2, 3, 4`), `1` e `2` já visitados; o próximo é `3`.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20129.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20129.webp)
 
     7. De `3` (conecta com `2` e `5`), ambos já visitados; retrocedemos para `5`.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20130.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20130.webp)
 
     8. De `5`, o próximo vértice ainda não visitado é `4`; visitamos.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20131.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20131.webp)
 
     9. Como todos os vértices já foram visitados, o que resta são os retrocessos recursivos: `4` conecta a `0` e `5` (ambos visitados), volta para `5`;
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20132.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20132.webp)
 
         `5` não tem mais vértices a visitar, volta mais uma vez;
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20133.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20133.webp)
 
         `1` já checou todas as conexões, volta;
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20134.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20134.webp)
 
         `2` termina de checar `3` e `5` (já visitados), volta;
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20135.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20135.webp)
 
         por fim, de volta em `0`, o único outro vizinho (`4`) já foi visitado — o algoritmo termina.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20136.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20136.webp)
 
 #### BFS (Breadth-First Search / Busca em largura)
 
@@ -1637,49 +1637,49 @@ O BFS começa em um vértice arbitrário e, a cada iteração, percorre **todos*
     ```
 
     ??? note "Imagem de referência (slides)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20137.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20137.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20138.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20138.webp)
 
     Grafo de exemplo, com todos os vértices inicialmente não marcados:
 
     ??? note "Imagem de referência (diagrama)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20139.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20139.webp)
 
     1. Escolhemos `0` (o menor), marcamos como visitado, colocamos na fila e já o removemos para checar seus vizinhos.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20140.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20140.webp)
 
     2. Os vizinhos de `0` são `2` e `4`; ambos entram na fila e são marcados como visitados.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20141.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20141.webp)
 
     3. `2` é o primeiro da fila; seus vizinhos não visitados (`1, 3, 5`) são adicionados e marcados; `2` sai da fila.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20142.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20142.webp)
 
     4. O próximo é `4`, que só tem vizinhos já visitados (`0` e `5`); apenas sai da fila.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20143.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20143.webp)
 
         O próximo é `1`, também só com vizinhos visitados; sai da fila.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20144.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20144.webp)
 
         O próximo é `3`, idem; sai da fila.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20145.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20145.webp)
 
         O próximo é `5`, idem; sai da fila, que fica vazia, terminando o algoritmo.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20146.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20146.webp)
 
 ### Aplicações de DFS e BFS
 
@@ -1689,17 +1689,17 @@ Utiliza o conceito de DFS. Dado um grafo $G$ direcionado e acíclico, a ordenaç
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20147.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20147.webp)
 
     Neste exemplo, antes de processar `J5` é preciso ter passado por `J2` e `J4`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20148.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20148.webp)
 
     (`push` é o comando que empilha novos valores.)
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20149.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20149.webp)
 
     Resultado da ordenação topológica (`toposort`) do grafo do exemplo.
 
@@ -1711,12 +1711,12 @@ Utiliza o conceito de BFS: basta iniciar o BFS a partir do vértice de origem e 
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20150.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20150.webp)
 
     Qual o menor caminho entre `0` e `5`?
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20151.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20151.webp)
 
     `0` é predecessor de `2` e `4`; `2` é predecessor de `1`, `3` e `5`. Logo, um caminho mínimo é `0 → 2 → 5`, e outro seria `0 → 4 → 5`. Como `2` é descoberto antes de `4` pelo BFS, `0 → 2 → 5` é o caminho mínimo encontrado.
 
@@ -1760,24 +1760,24 @@ O algoritmo de **Dijkstra** encontra o menor caminho entre um vértice de origem
     **Linhas 5 a 16** — o restante do algoritmo processa a heap até encontrar o menor caminho entre `s` e todos os demais vértices.
 
     ??? note "Imagem de referência (slides)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20152.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20152.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20153.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20153.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20154.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20154.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20155.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20155.webp)
 
     **Exemplo de execução, começando em A:**
 
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20156.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20156.webp)
 
     - **Passo 1** — inicializamos todos os elementos; colocamos `(A, A, 0)` na heap e `D[s] = 0`.
     - **Passo 2** — no primeiro laço, entramos apenas uma vez (pois `s` ainda não está marcado); `(p, v) = (A, A)` (ignorando o custo acumulado); marcamos `v` como visitado e `P[v] = A`.
 
         ??? note "Imagem de referência"
-            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20157.png)
+            ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20157.webp)
 
     - **Passo 3** — `w` recebe o valor `B`.
     - **Passos 4 a 9** — o algoritmo continua expandindo os vizinhos não visitados, sempre escolhendo o de menor distância acumulada na heap, até visitar todos os vértices alcançáveis a partir de `A`.
@@ -1804,7 +1804,7 @@ Encontra os menores caminhos entre **todos os pares** de vértices de um grafo. 
     **Linhas 1 a 5** — inicialização das distâncias: a diagonal recebe `0`; se não há aresta entre dois nós, a distância é infinito; caso contrário, é o peso da aresta. **Linhas 6 a 10** — para cada vértice intermediário `k`, atualiza a distância entre cada par `(i, j)` caso passar por `k` seja mais curto.
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20158.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20158.webp)
 
 ### Algoritmo de Bellman-Ford
 
@@ -1833,7 +1833,7 @@ Encontra o menor caminho entre um vértice de origem e **todos** os outros vért
     Primeiro preenchemos a matriz/lista de distâncias entre a origem e todos os outros nós (`n(G) - 1` rodadas de relaxamento de todas as arestas). No segundo laço, verificamos a existência de ciclos negativos: relaxamos as arestas uma vez mais do que o necessário e checamos se alguma distância ainda diminui — se sim, há um ciclo de peso negativo.
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20159.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20159.webp)
 
 ### Árvore Geradora de Custo Mínimo (Minimum Spanning Tree — MST)
 
@@ -1882,7 +1882,7 @@ Semelhante ao de Dijkstra, é um algoritmo **guloso**. Começa escolhendo um vé
     (Em destaque no slide original: as alterações em relação ao pseudocódigo de Dijkstra — a linha 13/14 compara apenas com `weight(G, v, w)`, não com `D[v] + weight(G, v, w)`, já que o custo de Prim é sempre o da aresta, não um caminho acumulado.) O primeiro laço inicializa as variáveis: a array de distâncias, a array `V` que guarda as arestas que fazem parte da MST (para cada vértice, indicando a quem ele está conectado) e marca todos os vértices como não visitados. Em seguida, inicializamos a heap e executamos o algoritmo propriamente dito.
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20160.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20160.webp)
 
 #### Algoritmo de Kruskal
 
@@ -1901,14 +1901,14 @@ Oferece duas operações:
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20161.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20161.webp)
 
 **Quick-find**
 
 Usa duas estruturas internas: uma array de inteiros para armazenar o representante de cada elemento, e uma array de listas encadeadas para armazenar os conjuntos propriamente ditos (o representante de cada conjunto é o primeiro elemento de sua lista).
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20162.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20162.webp)
 
 !!! example "Algoritmo"
     `find` apenas consulta a array de representantes `R`; `union` troca o representante de todos os elementos da lista menor para o da lista maior, concatenando as duas listas:
@@ -1934,37 +1934,37 @@ Usa duas estruturas internas: uma array de inteiros para armazenar o representan
     Uma otimização válida é unir sempre a lista **menor** dentro da **maior** (no pseudocódigo, `l1` é a maior lista e `l2` a menor).
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20163.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20163.webp)
 
     Exemplo após `union(ds,1,4)`, `union(ds,4,5)`, `union(1,2)`, `union(ds,3,6)`: a lista 1 passa a conter `{1,4,5,2}` (representante `1`) e a lista 3 passa a conter `{3,6}` (representante `3`); as demais listas ficam vazias.
 
     ??? note "Imagem de referência (diagrama)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20164.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20164.webp)
 
 **Quick-union**
 
 Usa uma *parent pointer tree* (uma árvore onde cada filho aponta para seu pai), cuja raiz é o elemento representativo. Em código, isso equivale a uma array em que cada índice representa um nó, e `array[nó]` guarda o pai desse nó.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20165.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20165.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20166.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20166.webp)
 
 Neste exemplo, o pai de `B` é o índice `0`, que corresponde a `A`.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20167.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20167.webp)
 
 **Otimizações**: na união, priorizar unir pelo tamanho (número de nós) e depois pelo rank (tamanho da subárvore), desempatando pela ordem lexicográfica dos parâmetros.
 
 Uma segunda otimização (opcional) é a **compressão de caminhos** (*path compression*) no `find`: toda vez que percorremos o caminho de um nó até a raiz, tornamos esses nós **filhos diretos da raiz**, tornando `find`s futuros mais rápidos.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20168.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20168.webp)
 
 !!! example "Compressão de caminhos"
     ??? note "Imagem de referência"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20169.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20169.webp)
 
     Ao unir `H` e `E`: o caminho de `H` até a raiz é `H → C → A`; o caminho de `E` é `E → D → F`. Sem compressão de caminhos, comparamos apenas o tamanho das subárvores: a subárvore de raiz `A` tem 4 nós, a de raiz `F` tem 5 — como `A` tem menos nós, `A` passa a apontar para `F`. Com compressão de caminhos, depois de descobrir as raízes via `find`, atualizamos diretamente o array de pais: `H` e `C` passam a apontar para `A`; `E` e `D` passam a apontar para `F`. Só então a união é realizada.
 
@@ -1984,7 +1984,7 @@ Uma segunda otimização (opcional) é a **compressão de caminhos** (*path comp
     Este pseudocódigo já inclui compressão de caminho no `find` (linha 2, que reatribui `ds.A[curr]` diretamente à raiz encontrada), mas não tem otimização de rank/tamanho no `union`.
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20170.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20170.webp)
 
 !!! example "Algoritmo de Kruskal completo"
     ```
@@ -2007,7 +2007,7 @@ Uma segunda otimização (opcional) é a **compressão de caminhos** (*path comp
     ```
 
     ??? note "Imagem de referência (slide)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20171.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20171.webp)
 
     Teoricamente, usar uma heap construída via bottom-up é melhor (a `priority_queue` do C++ é top-down; para obter o melhor desempenho teórico, é necessário implementar a heap manualmente). Os parâmetros são o grafo original e um grafo `G'` onde é armazenada a MST final (pode ser substituído por uma array `V`, de forma similar ao algoritmo de Prim).
 
@@ -2025,7 +2025,7 @@ Uma segunda otimização (opcional) é a **compressão de caminhos** (*path comp
 Todos esses problemas são, pelo menos, **decidíveis** — mas existem problemas que nem isso: não são decidíveis por **nenhum** algoritmo (por exemplo, o *Halting Problem* e o *Entscheidungsproblem*).
 
 ??? note "Imagem de referência (diagrama)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20172.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20172.webp)
 
 ### Algoritmos determinísticos vs. não-determinísticos
 
@@ -2035,45 +2035,45 @@ Todos esses problemas são, pelo menos, **decidíveis** — mas existem problema
 Algoritmos não-determinísticos operam em dois estágios: **adivinhação** (propor uma possível solução) e **verificação** (checar se a solução proposta é válida). Um algoritmo não-determinístico resolve um problema de decisão se, ao menos uma vez, consegue "adivinhar" uma solução e verificar sua validade. Formalmente, um algoritmo não-determinístico hipotético possui todos os comandos típicos de uma linguagem, mais um comando especial de salto não-determinístico (*nd-jump*).
 
 ??? note "Imagem de referência (diagrama)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20173.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20173.webp)
 
 !!! example "k-clique"
     Dado um grafo $G = (V, E)$ não-direcionado e sem pesos, e $k \in \mathbb{N}$ com $k \leq |V|$: existe algum subgrafo completo de $G$ com $k$ vértices?
 
     ??? note "Imagem de referência (diagrama)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20174.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20174.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20175.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20175.webp)
 
 ### Classes de complexidade
 
 **P** — classe dos problemas de decisão (resposta sim/não) resolvíveis em tempo polinomial por algoritmos **determinísticos**. Muitos problemas que não são, a princípio, problemas de decisão podem ser reduzidos a uma série de problemas de decisão.
 
 ??? note "Imagem de referência (diagrama)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20176.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20176.webp)
 
 **NP** — classe dos problemas de decisão resolvíveis em tempo polinomial por algoritmos **não-determinísticos** (ou seja, cuja fase de verificação é polinomial). O problema do k-clique é um exemplo clássico de problema em NP.
 
 ??? note "Imagem de referência (diagrama)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20177.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20177.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20178.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20178.webp)
 
 **NP-complete** — os problemas mais difíceis **dentro** da classe NP: todo problema em NP pode ser reduzido a eles em tempo polinomial.
 
 ??? note "Imagem de referência (diagrama)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20179.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20179.webp)
 
 Exemplos: SAT, 3-SAT e o problema do ciclo hamiltoniano.
 
 !!! example "3-SAT"
     ??? note "Imagem de referência (diagrama)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20180.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20180.webp)
 
 **NP-hard** — todos os problemas que são **pelo menos** tão difíceis quanto o problema mais difícil de NP (não precisam, necessariamente, estar em NP — podem ser ainda mais difíceis, até indecidíveis).
 
 ??? note "Imagem de referência (diagrama)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20181.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20181.webp)
 
 ## Backtracking
 
@@ -2100,17 +2100,17 @@ A estratégia constrói (implícita ou explicitamente) uma **árvore do espaço 
     `valid()` é a função que checa se a posição de uma rainha está na mesma coluna ou diagonal que outra rainha já posicionada.
 
     ??? note "Imagem de referência (slides e árvore do espaço de estados para n=4)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20182.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20182.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20183.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20183.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20184.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20184.webp)
 
 !!! example "Problema do circuito hamiltoniano"
     Começa-se em um vértice arbitrário, avançando para os próximos até voltar ao primeiro. Se não for possível continuar, retrocede e tenta o próximo vértice — mesma lógica geral do backtracking aplicada à busca de um ciclo que visite todos os vértices exatamente uma vez.
 
     ??? note "Imagem de referência (grafo de exemplo e árvore de busca)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20185.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20185.webp)
 
 !!! example "Problema da soma de subconjuntos"
     Dado $A = \{a_1, \ldots, a_n\}$ um conjunto de inteiros positivos, encontrar $A' \subseteq A$ tal que a soma dos elementos de $A'$ seja igual a $d \in \mathbb{N}$. É conveniente ordenar os elementos em ordem crescente. Retrocede (poda o ramo) se:
@@ -2121,9 +2121,9 @@ A estratégia constrói (implícita ou explicitamente) uma **árvore do espaço 
     Exemplo: $A = \{3, 5, 6, 7\}$ e $d = 15$. A árvore de busca explora, para cada elemento, os ramos "com" e "sem" esse elemento: começando com `3`, depois `5`, chega-se a `8`; incluindo `6` chega-se a `14` (`14 + 7 > 15`, poda); sem `6` mas com `7` chega-se a `15` — **solução**. Os demais ramos (`9`, `3`, `11`, `5`, `0`) são todos podados por excederem ou não conseguirem alcançar `15`.
 
     ??? note "Imagem de referência (slide e árvore de busca)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20186.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20186.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20187.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20187.webp)
 
 ## Branch and Bound
 
@@ -2132,9 +2132,9 @@ Estratégia parecida com o backtracking, mas em vez de se assemelhar a uma busca
 É um **problema de otimização**: minimizar ou maximizar alguma **função objetivo**. Uma solução é *factível* se satisfaz todas as restrições; é *ótima* se, além de factível, tem o melhor valor possível da função objetivo. Comparado ao backtracking, o branch-and-bound acrescenta dois elementos: para cada nó da árvore do espaço de estados, um **bound** (limite) sobre o melhor valor possível da função objetivo a partir dali; e o valor da **melhor solução encontrada até o momento**. Tipicamente, a expansão segue a estratégia *best-first*: nós cujo bound é pior que a melhor solução já encontrada são podados.
 
 ??? note "Imagem de referência (slides)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20188.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20188.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20189.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20189.webp)
 
 !!! tip "Como escolher um bom bound"
     Um bom limite (*bound*) precisa ser:
@@ -2154,9 +2154,9 @@ Estratégia parecida com o backtracking, mas em vez de se assemelhar a uma busca
     Árvore de busca: o nó raiz tem `lb = 10`; expandindo a partir de `a`, os ramos `a→1` (`lb=17`), `a→3` (`lb=20`) e `a→4` (`lb=18`) são podados por terem bound pior que soluções já encontradas, restando `a→2` (`lb=10`); daí expande-se `b`, podando `b→3` (`lb=14`) e `b→4` (`lb=17`), restando `b→1` (`lb=13`); por fim, as duas atribuições possíveis para `c` e `d` dão `custo=13` (**solução ótima**) e `custo=25` (solução inferior). Existe também um algoritmo polinomial e determinístico para esse problema: o **método húngaro**.
 
     ??? note "Imagem de referência (slides)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20190.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20190.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20191.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20191.webp)
 
 !!! example "Problema do caixeiro viajante (TSP)"
     Encontrar o circuito hamiltoniano mais curto em um grafo `G`. **Lower bound**: para cada cidade $1 \le i \le n$, encontra-se a soma $s_i$ das distâncias às duas cidades mais próximas; computa-se $s = s_1 + \cdots + s_n$; o lower bound é $\lceil s/2 \rceil$ (ajustado conforme as arestas já selecionadas no ramo). Simplificações (sem perda de generalidade): considerar apenas tours que começam em um nó arbitrário; depois de visitar `n - 1` cidades, a última e a volta à origem já estão determinadas; se o grafo é não-direcionado, ignorar tours simétricos.
@@ -2164,9 +2164,9 @@ Estratégia parecida com o backtracking, mas em vez de se assemelhar a uma busca
     No exemplo, a árvore de busca parte de `lb = 14` no nó raiz; o ramo `(a,c)` é descartado porque `b` deveria vir antes de `c`; os ramos `(a,d)` e `(a,e)` são podados por terem bound pior que o de outro nó já expandido; seguindo por `(a,b)`, chega-se a três tours completos com comprimento `l = 24`, `19` e `16` — o de `l = 16` (`a,b,d,e,(c,a)`) é o **tour ótimo**.
 
     ??? note "Imagem de referência (slides)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20192.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20192.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20193.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20193.webp)
 
 ## Programação dinâmica
 
@@ -2178,7 +2178,7 @@ A **programação dinâmica** (DP) resolve um problema dividindo-o em subproblem
 - **Top-down (Memoization)** — projetamos a solução final recursivamente e, à medida que a recursão desce aos subproblemas, guardamos (*memoizamos*) suas soluções em uma tabela, evitando recalcular um subproblema já resolvido.
 
 ??? note "Imagem de referência (diagrama bottom-up vs. top-down)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20194.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20194.webp)
 
 ### Exemplos
 
@@ -2219,11 +2219,11 @@ A árvore de recursão de `Fibonacci(5)` sem DP evidencia a sobreposição de su
 ```
 
 ??? note "Imagem de referência (slides e árvore de recursão)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20195.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20195.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20196.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20196.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20197.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20197.webp)
 
 #### Problema da linha de moedas (Coin-Row)
 
@@ -2242,13 +2242,13 @@ Algorithm: int CoinRow(C[1..n])
 Exemplo com as moedas `5, 1, 2, 10, 6, 2`: `F[0] = 0`, `F[1] = c₁ = 5`; `F[2] = max{1+0, 5} = 5`; `F[3] = max{2+5, 5} = 7`; `F[4] = max{10+5, 7} = 15`; `F[5] = max{6+7, 15} = 15`; `F[6] = max{2+15, 15} = 17` (resposta final).
 
 ??? note "Imagem de referência (slides e tabela de execução)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20198.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20198.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20199.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20199.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20200.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20200.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20201.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20201.webp)
 
 #### Problema de troco (Change-making problem)
 
@@ -2271,18 +2271,18 @@ Algorithm: int ChangeMaking(D[1..m], n)
 Exemplo com `n = 6` e denominações `1, 3, 4`: `F[0]=0`; `F[1]=min{F[0]}+1=1`; `F[2]=min{F[1]}+1=2`; `F[3]=min{F[2],F[0]}+1=1`; `F[4]=min{F[3],F[1],F[0]}+1=1`; `F[5]=min{F[4],F[2],F[1]}+1=2`; `F[6]=min{F[5],F[3],F[2]}+1=2` (resposta final: 2 moedas).
 
 ??? note "Imagem de referência (slides e tabela de execução)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20202.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20202.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20203.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20203.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20204.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20204.webp)
 
 #### Problema da mochila (Knapsack problem)
 
 Dados `n` itens de peso $w_i$ e valor $v_i$ (com $i = 1 \ldots n$) e uma capacidade `W`, encontrar o subconjunto mais valioso de itens que cabe na capacidade da mochila.
 
 ??? note "Imagem de referência (slide)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20205.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20205.webp)
 
 **Bottom-up:**
 
@@ -2309,9 +2309,9 @@ i=4 (w=2,v=15):   0  10  15  25  30  37
 ```
 
 ??? note "Imagem de referência (slide e tabela)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20206.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20206.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20207.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20207.webp)
 
 **Top-down:**
 
@@ -2340,9 +2340,9 @@ i=4 (w=2,v=15):   0   —   —   —   —  37
 ```
 
 ??? note "Imagem de referência (slide e tabela)"
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20208.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20208.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20209.png)
+    ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20209.webp)
 
 ## Algoritmos de aproximação
 
@@ -2358,9 +2358,9 @@ Para alguns problemas (especialmente os NP-difíceis), encontrar a solução **�
     Exemplo: partindo de `a` no grafo `a-b-c-d` (arestas `ab=1`, `bc=2`, `cd=1`, `da=6`, `ac=3`, `bd=3`), o Nearest Neighbor dá `s_a = a-b-c-d-a`, com custo `10`. A solução ótima é `s* = a-b-d-c-a`, com custo `8` — uma razão de precisão $r(s_a) = \frac{10}{8} = 1{,}25$. Trocando o peso de `(a,d)` para `w`, a razão passa a ser $r(s_a) = \frac{4+w}{8}$, que pode crescer arbitrariamente — ou seja, o algoritmo não tem uma garantia de aproximação constante.
 
     ??? note "Imagem de referência (slides)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20210.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20210.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20211.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20211.webp)
 
     **Algoritmo baseado em MST** — constrói uma árvore geradora mínima sobre as cidades e deriva um tour aproximado a partir dela:
 
@@ -2369,6 +2369,6 @@ Para alguns problemas (especialmente os NP-difíceis), encontrar a solução **�
     3. Elimina as ocorrências repetidas de cada vértice na lista obtida (exceto a primeira), exceto o vértice inicial ao final — isso equivale a criar atalhos no percurso. Os vértices restantes formam um circuito hamiltoniano, que é a saída do algoritmo.
 
     ??? note "Imagem de referência (slides)"
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20212.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20212.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20213.png)
+        ![Untitled](../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/Untitled%20213.webp)

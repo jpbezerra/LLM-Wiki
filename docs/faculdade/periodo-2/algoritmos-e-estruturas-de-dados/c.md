@@ -30,23 +30,23 @@ Em `scanf`, é preciso passar o **endereço** da variável (por isso o `&var`), 
 
 !!! example "scanf vs. fgets"
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled.webp)
 
     Com a entrada `Bro Code` para o nome, o `scanf` da idade não é lido corretamente se não tratarmos a quebra de linha.
 
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%201.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%201.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%202.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%202.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%203.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%203.webp)
 
     Sem o `fgets()`, o programa não funcionaria corretamente: o `scanf` da idade acabaria lendo o espaço em branco deixado e retornaria `0` para a idade.
 
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%204.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%204.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%205.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%205.webp)
 
 ### Tabela de tipos e specifiers
 
@@ -66,32 +66,32 @@ Em `scanf`, é preciso passar o **endereço** da variável (por isso o `&var`), 
 | `double` | `double d = 3.141592653589793;` | 8 bytes (64 bits de precisão) | 15-16 dígitos | `%lf` |
 
 ??? note "Imagem de referência (screenshots de código)"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%206.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%206.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%207.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%207.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%208.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%208.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%209.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%209.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2010.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2010.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2011.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2011.webp)
 
 !!! note
     - `long double` usa `%llf`.
     - Existe também `%zu`, usado para o tipo `size_t` (ainda a pesquisar em mais detalhes).
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2012.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2012.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2013.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2013.webp)
 
 Usar `%.1f` (ou qualquer número de casas decimais) arredonda a parte decimal exibida — não muda o valor armazenado, só a formatação da saída.
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2014.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2014.webp)
 
 ### `const`
 
@@ -107,14 +107,14 @@ const float PI = 3.1415;  // não pode ser alterado
 **Operadores aritméticos**: `+` (adição), `-` (subtração), `*` (multiplicação), `/` (divisão), `%` (módulo), `++` (incremento), `--` (decremento).
 
 ??? note "Imagem de referência (screenshot de código)"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2015.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2015.webp)
 
 **Operadores de atribuição composta** (augmented assignment): `x = x + 2` equivale a `x += 2`; `x = x - 3` equivale a `x -= 3`; `x = x * 4` equivale a `x *= 4`; `x = x / 5` equivale a `x /= 5`; `x = x % 2` equivale a `x %= 2`.
 
 ??? note "Imagem de referência (screenshots de código)"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2016.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2016.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2017.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2017.webp)
 
 !!! warning "Divisão entre inteiros"
     A divisão entre dois `int` sempre retorna um `int` — se a divisão não for exata, a parte decimal é **descartada** (não arredondada). Para obter o resultado com parte decimal, pelo menos um dos operandos precisa ser `float` ou `double`.
@@ -126,7 +126,7 @@ const float PI = 3.1415;  // não pode ser alterado
     ```
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2018.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2018.webp)
 
     Saída: `2`
 
@@ -136,7 +136,7 @@ const float PI = 3.1415;  // não pode ser alterado
     ```
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2019.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2019.webp)
 
     Saída: `2.000000`
 
@@ -147,7 +147,7 @@ const float PI = 3.1415;  // não pode ser alterado
     ```
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2020.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2020.webp)
 
     Saída: `2.500000`
 
@@ -169,7 +169,7 @@ double J = tan(45);
 ```
 
 ??? note "Imagem de referência (screenshot de código)"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2021.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2021.webp)
 
 ## Condicionais
 
@@ -180,9 +180,9 @@ double J = tan(45);
 Alternativa mais eficiente a uma longa cadeia de `else if`, quando queremos testar um único valor contra vários casos possíveis (igualdade exata).
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2022.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2022.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2023.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2023.webp)
 
 ## Operadores lógicos
 
@@ -191,7 +191,7 @@ Alternativa mais eficiente a uma longa cadeia de `else if`, quando queremos test
 - `!` (NOT) — inverte o valor de uma condição booleana.
 
 ??? note "Imagem de referência (screenshot de código)"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2024.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2024.webp)
 
 ## Funções
 
@@ -203,54 +203,54 @@ Uma função é um bloco de código nomeado, executado quando é chamado em algu
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2025.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2025.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2026.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2026.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2027.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2027.webp)
 
 Uma função pode ter múltiplos `return`s: a execução **para** no primeiro `return` alcançado (exceto em chamadas recursivas, onde a mesma função é lida novamente a cada chamada).
 
 **Parâmetros e argumentos:**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2028.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2028.webp)
 
 Variáveis declaradas dentro de uma função só existem (têm *escopo*) dentro dela, a menos que sejam retornadas. Para tornar um valor acessível dentro de uma função sem declará-lo nela, basta passá-lo como **parâmetro**.
 
 ## Operador ternário
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2029.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2029.webp)
 
 !!! example "Sem usar o operador ternário"
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2030.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2030.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2031.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2031.webp)
 
 !!! example "Usando o operador ternário"
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2032.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2032.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2031.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2031.webp)
 
 ## Function prototype
 
 Usado quando uma função é **definida** depois de `main` no código — o compilador precisa conhecer a assinatura da função antes de encontrar sua chamada, então declaramos o *prototype* (assinatura, sem corpo) antes de `main`.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2033.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2033.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2034.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2034.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2035.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2035.webp)
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2036.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2036.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2037.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2037.webp)
 
 ## Funções de string
 
@@ -275,13 +275,13 @@ int result = strnicmp(string1, string1, 1); // compara n caracteres, ignorando m
 ```
 
 ??? note "Imagem de referência (screenshots de código)"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2038.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2038.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2039.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2039.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2040.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2040.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2041.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2041.webp)
 
 !!! note
     As funções de comparação de string (como `strcmp`, abaixo de `strlen` na tabela) retornam `0` quando as strings são iguais, e um inteiro diferente de zero caso contrário.
@@ -295,84 +295,84 @@ if (result == 0) {
 ```
 
 ??? note "Imagem de referência (screenshot de código)"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2042.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2042.webp)
 
 ## Loops
 
 ### For
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2043.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2043.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2044.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2044.webp)
 
 ### While
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2045.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2045.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2046.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2046.webp)
 
 ### Do-while
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2047.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2047.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2048.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2048.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2049.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2049.webp)
 
 ### Loops aninhados (nested loops)
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2050.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2050.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2051.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2051.webp)
 
 ### Break e continue
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2052.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2052.webp)
 
 ## Arrays
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2053.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2053.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2054.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2054.webp)
 
 ### Iterando sobre uma array
 
 Para iterar sobre uma array, usamos um `for`:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2055.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2055.webp)
 
 `sizeof()` retorna o tamanho de um operando **em bytes**. Por isso, para obter o número de elementos de uma array estática, dividimos `sizeof(array)` por `sizeof(array[0])` (por exemplo, se `sizeof(prices) = 48` e `sizeof(prices[i]) = 8`, a array tem `48 / 8 = 6` elementos) — o equivalente ao `len()` do Python, só que calculado manualmente.
 
 ### Arrays 2D
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2056.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2056.webp)
 
 **Declarando a array:**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2057.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2057.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2058.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2058.webp)
 
     Usando `sizeof` para calcular a quantidade de iterações dos `for`s — mas se lermos o número de linhas e colunas via `scanf` antes, podemos declarar a array já com o tamanho correto, sem precisar desse cálculo.
 
@@ -400,26 +400,26 @@ Os algoritmos de ordenação (Selection sort, Bubble sort, Insertion sort, Merge
 Uma `struct` agrupa variáveis de tipos diferentes sob um único nome.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2059.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2059.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2060.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2060.webp)
 
 ### Typedef
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2061.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2061.webp)
 
 **Usando `typedef` sem struct:**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2062.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2062.webp)
 
 **Usando `typedef` com struct:**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2063.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2063.webp)
 
 Usando `typedef` junto com `struct`, não precisamos mais escrever a palavra `struct` toda vez que declararmos uma variável desse tipo.
 
@@ -429,44 +429,44 @@ Para agrupar várias instâncias de uma struct, podemos criar uma **array de str
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2064.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2064.webp)
 
     Poderíamos usar `typedef` para eliminar a necessidade de escrever `struct` repetidamente dentro de `main`.
 
 ## Enum
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2065.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2065.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2066.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2066.webp)
 
 Valores de `enum` são tratados como constantes inteiras.
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2067.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2067.webp)
 
     Não é necessário atribuir números explicitamente: `Sun` recebe implicitamente o valor `0`, `Mon` recebe `1`, e assim por diante. Porém, se atribuirmos valores explicitamente a todas as constantes, elas serão tratadas simplesmente como `int`.
 
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2068.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2068.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2069.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2069.webp)
 
     Esta última versão é mais legível.
 
 ## Números (pseudo-)aleatórios
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2070.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2070.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2071.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2071.webp)
 
 Precisamos dessas duas bibliotecas (`<stdlib.h>` para `rand()`/`srand()` e `<time.h>` para `time()`).
 
 !!! example "Rolando um dado"
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2072.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2072.webp)
 
     O `srand(time(0))` é necessário para definir a **seed** (semente) do gerador de números pseudo-aleatórios. Sem essa chamada, toda vez que executássemos o programa obteríamos a mesma sequência de números (não necessariamente todos iguais entre si na mesma execução, mas a mesma sequência se repetindo entre execuções diferentes).
 
@@ -481,55 +481,55 @@ Operadores especiais usados em programação a nível de bits (é importante sab
 - `>>` = right shift (deslocamento à direita)
 
 ??? note "Imagem de referência (screenshots de código)"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2073.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2073.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2074.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2074.webp)
 
 Existe também o operador de complemento (`~`), um pouco mais complexo de interpretar na prática.
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2075.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2075.webp)
 
 ## Endereços de memória
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2076.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2076.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2077.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2077.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2078.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2078.webp)
 
 Ao declarar uma variável, o programa reserva um bloco de memória para guardar aquele valor, e essa variável passa a ter um **endereço de memória** específico (se mudarmos o tipo da mesma variável, o endereço pode mudar). `sizeof` mostra a quantidade de memória ocupada por uma variável de determinado tipo.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2079.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2079.webp)
 
 Usando o format specifier `%p`, imprimimos o endereço de uma variável (`p` de *pointer*, o próximo tópico).
 
 !!! example "O que é impresso"
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2080.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2080.webp)
 
     Cada caractere do endereço impresso (notação hexadecimal) pode ser um número de `0` a `9` ou uma letra de `A` a `F`.
 
 ## Pointers (ponteiros)
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2081.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2081.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2082.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2082.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2083.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2083.webp)
 
 ### Ponteiros como argumento de função
 
 Basta colocar um `*` antes do parâmetro para indicar que a função recebe um ponteiro.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2084.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2084.webp)
 
 ### Boas práticas com ponteiros
 
@@ -537,7 +537,7 @@ Basta colocar um `*` antes do parâmetro para indicar que a função recebe um p
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2085.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2085.webp)
 
 Também é boa prática checar primeiro se o ponteiro é `NULL`, e usar um `else` para conter o restante do código que depende dele estar válido.
 
@@ -548,17 +548,17 @@ Também é boa prática checar primeiro se o ponteiro é `NULL`, e usar um `else
 **`fopen()`**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2086.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2086.webp)
 
 **`fclose()`**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2087.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2087.webp)
 
 **`fprintf()`**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2088.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2088.webp)
 
 **`fscanf()`** — lê um conjunto de dados de um arquivo.
 
@@ -571,11 +571,11 @@ Parâmetros:
 - `FILE *fp` — ponteiro que guarda as informações do arquivo aberto em modo de leitura.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2089.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2089.webp)
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2090.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2090.webp)
 
     Dentro de um `while`, `fgets` lê todas as linhas de `file.txt`; usado fora do `while`, lê apenas a primeira linha.
 
@@ -587,13 +587,13 @@ Parâmetros:
 ### Criando/escrevendo um arquivo
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2091.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2091.webp)
 
 Se não especificarmos a localização do arquivo, ele é criado no diretório/pasta atual. Podemos especificar o local desejado:
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2092.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2092.webp)
 
 !!! tip
     Checar se `pF` (o ponteiro de arquivo) é `NULL` antes de usá-lo é boa prática: se houver erro na criação do arquivo, o programa pode imprimir uma mensagem e retornar, em vez de travar.
@@ -601,7 +601,7 @@ Se não especificarmos a localização do arquivo, ele é criado no diretório/p
 ### Deletando um arquivo
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2093.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2093.webp)
 
 Executando esse código a primeira vez, o arquivo criado na seção anterior é deletado; executando de novo, o programa imprime `"That file was NOT deleted!"` (já que o arquivo não existe mais).
 
@@ -609,12 +609,12 @@ Executando esse código a primeira vez, o arquivo criado na seção anterior é 
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2094.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2094.webp)
 
     Essa versão lê e imprime apenas a primeira linha de `file.txt`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2095.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2095.webp)
 
     Essa versão lê e imprime todas as linhas de `file.txt`.
 
@@ -667,7 +667,7 @@ p = (int*) malloc(sizeof(int));
 ```
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2096.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2096.webp)
 
 Basicamente, em vez de um ponteiro receber o endereço de uma variável já existente, usamos `malloc` para reservar e atribuir o endereço diretamente a ele — sem a necessidade de criar antes uma variável como `int a; int *p = NULL; p = &a;`.
 
@@ -693,9 +693,9 @@ ponteiro, que costuma ser 8 bytes */
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2097.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2097.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2098.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2098.webp)
 
 #### `free`
 
@@ -1449,12 +1449,12 @@ void freeArray(dynamic_array* container) {
 Memória dinâmica se comporta como uma array, com o tipo de dado determinado pelo tipo do ponteiro. Assim como em arrays comuns, acessamos um elemento pelo seu índice:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2099.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%2099.webp)
 
 Também podemos desreferenciar o ponteiro para acessar diretamente o **primeiro** elemento:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%20100.png)
+    ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%20100.webp)
 
 Ao desreferenciar o ponteiro, obtemos o valor no endereço para o qual ele aponta; nesse caso, como o ponteiro ainda aponta para o início da alocação, desreferenciá-lo retorna o primeiro elemento.
 
@@ -1462,9 +1462,9 @@ Ao desreferenciar o ponteiro, obtemos o valor no endereço para o qual ele apont
     Usando `calloc` + `free`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%20101.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%20101.webp)
 
     Usando `malloc` + `free`:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%20102.png)
+        ![Untitled](../../../assets/faculdade/periodo2/algoritmos-e-estruturas-de-dados/c/Untitled%20102.webp)

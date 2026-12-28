@@ -34,7 +34,7 @@ if comuns:
     raise ValueError(f"{len(comuns)} grupos aparecem no treino e no teste")
 ```
 
-As outras estratégias de divisão (estratificada, temporal, K-Fold) estão em [Aprendizagem de Máquina](../../faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados.md#divisao-dos-dados).
+As outras estratégias de divisão (estratificada, temporal, K-Fold) estão em [Aprendizagem de Máquina](../../faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/preparacao-dos-dados.md#divisao-dos-dados).
 
 ### 2. Escolher a métrica depois de olhar as classes
 

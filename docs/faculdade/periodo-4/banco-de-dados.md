@@ -24,7 +24,7 @@ A história dos SGBDs é, em boa parte, a história de como foram sendo resolvid
 - **Redundância de dados e de código**: como cada aplicação tinha seu próprio arquivo, o mesmo dado podia estar repetido em vários lugares — gerando inconsistência quando atualizado em apenas um deles, sem saber qual versão é a correta (ex.: os sistemas de Produção, Vendas e Compras, cada um com seu próprio arquivo, mas todos repetindo o mesmo campo `Produto`).
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image.webp)
 
 - **Dificuldade de acesso**: todo acesso dependia do programador estar disponível para escrever o código necessário.
 - **Formatos heterogêneos**: dados dispersos em arquivos isolados podiam ter formatos e valores diferentes, dificultando a escrita de programas que precisassem acessar vários deles.
@@ -52,12 +52,12 @@ Foi exatamente para resolver esses problemas que o SGBD foi criado.
 - **SGBD Orientado a Objetos**: o modelo mais natural para expressar a realidade ("tudo é objeto"), surgido sob a influência da POO da época. Não tem linguagem padronizada nem base teórica sólida, e o paradigma não foi bem aceito pelo mercado. Nesse modelo, cada objeto (ex.: `Cliente`, `Conta`) carrega tanto seus atributos (`A1, A2, ... An`) quanto seus métodos (`M1, M2, ... Mn`), e objetos se comunicam entre si por troca de mensagens (chamadas de método) — por exemplo, um objeto `Cliente` (`Mário, Av. S.Carlos, SP, [1234]`) referenciando diretamente um objeto `Conta` pelo seu identificador.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%201.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%201.webp)
 
 - **SGBD Relacional-Objeto**: combina o melhor dos dois mundos, aplicando conceitos de OO sobre estruturas relacionais — suporte a tipos de dados abstratos (objetos complexos), baseado em SQL padrão mas com extensões proprietárias de POO (Oracle, PostgreSQL, etc.): os mesmos objetos com atributos e métodos, mas agora persistidos sobre uma estrutura de tabelas subjacente.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%202.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%202.webp)
 
 **4ª geração (década de 2000) — SGBD Não-Relacional (NoSQL).** Voltado para grandes volumes de dados, priorizando alto desempenho, disponibilidade e consistência eventual, em vez de organizar dados estritamente em linhas/colunas com PK/FK. O esquema é semi-estruturado (admite replicação e ausência de campos, como em JSON), e a escalabilidade é predominantemente **horizontal** (múltiplos servidores) — ao contrário dos SGBDs relacionais, tipicamente escaláveis verticalmente (MongoDB, Redis, Cassandra).
 
@@ -68,7 +68,7 @@ Foi exatamente para resolver esses problemas que o SGBD foi criado.
 O **MER** é uma linguagem diagramática usada para modelar bancos de dados e especificar esquemas conceituais, com quatro elementos gráficos básicos: retângulos (entidades), losangos (relacionamentos), elipses (atributos) e linhas (ligações entre eles).
 
 ??? note "Legenda da notação"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%203.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%203.webp)
 
 ### Entidades, relacionamentos e atributos
 
@@ -84,7 +84,7 @@ Os componentes básicos do diagrama são:
 O **grau** de um relacionamento é a quantidade de entidades envolvidas: **unário** (auto-relacionamento), **binário** (duas entidades) ou **N-ário** (N entidades). O **papel** é a função que uma dada entidade desempenha no relacionamento — por exemplo, no relacionamento unário "indica" (Cliente → Cliente), uma instância de `Cliente` pode ter o papel de "padrinho" ou de "afilhado"; já "movimenta" (Cliente—Conta) é um relacionamento binário, e "tem" (Cliente—Conta—Produto) é um relacionamento ternário (N-ário).
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%204.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%204.webp)
 
 A **cardinalidade** (ou multiplicidade, ou cardinalidade máxima) expressa o número máximo de vezes que uma instância de uma entidade pode, no pior caso, participar do relacionamento. Pode ser representada por qualquer inteiro positivo, mas por convenção usa-se $1$ (um) e $N$ (muitos) — resultando em relacionamentos $1{:}1$, $1{:}N$ ou $M{:}N$.
 
@@ -94,7 +94,7 @@ A **participação** (ou obrigatoriedade, ou cardinalidade mínima) especifica s
     A cardinalidade e a participação podem ser especificadas do lado da entidade de origem (**look-here**) ou de destino (**look-across**) — por exemplo, no relacionamento binário "Movimenta" (Cliente—Conta): o **look-here** olha de `Conta` de volta para `Cliente`; o **look-across** olha de `Cliente` para `Conta`.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%205.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%205.webp)
 
     - **Look-here**: a FK está na entidade de *origem* — ela armazena a referência para a de destino, e os dados relacionados ficam do lado de origem. Está relacionada à **participação**: "esta entidade *precisa* participar do relacionamento?"
     - **Look-across**: é preciso olhar para a entidade de *destino* para encontrar os dados relacionados — a FK está do lado de destino. Está relacionada à **cardinalidade**: "quantos da entidade destino se relacionam com a de origem?"
@@ -108,15 +108,15 @@ A **participação** (ou obrigatoriedade, ou cardinalidade mínima) especifica s
     - **M:N, ambos obrigatórios**: um cliente pode movimentar várias contas e uma conta pode ser movimentada por vários clientes; ambas as entidades são obrigadas a participar do relacionamento para serem cadastradas.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%206.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%207.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%208.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%209.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%206.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%207.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%208.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%209.webp)
 
 Duas entidades podem ter **mais de um relacionamento** entre elas — por exemplo, `Endereço`—`Cliente` pode ter os relacionamentos "Trabalho" e "Residencial" simultaneamente, assim como `Cliente`—`Conta` pode ter "movimenta" e "é_titular".
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2010.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2010.webp)
 
 #### Tipos de atributos
 
@@ -131,7 +131,7 @@ Duas entidades podem ter **mais de um relacionamento** entre elas — por exempl
 | Discriminador | Identificador *parcial* — sozinho não identifica, mas combinado com um identificador de outra entidade sim (geralmente vindo de uma entidade forte relacionada) | Data de pagamento |
 
 ??? note "Diagrama de classificação dos atributos"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2011.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2011.webp)
 
 Toda entidade deve ter atributos, mas nem todo relacionamento precisa ter. A própria **cardinalidade** do relacionamento influencia onde inserir atributos: é comum colocar atributos em relacionamentos $M{:}N$, mas pouco comum em relacionamentos $1{:}1$, $1{:}N$ ou $N{:}1$ — nestes últimos, é melhor colocar o atributo na entidade do lado $N$ em vez do relacionamento.
 
@@ -145,10 +145,10 @@ Toda entidade deve ter atributos, mas nem todo relacionamento precisa ter. A pr�
     - **Cenário N:N**: o atributo só pode ser inserido em `movimenta` — inseri-lo em `Cliente` ou `Conta` não permitiria saber em qual conta um cliente fez o último acesso, nem qual cliente fez o último acesso em uma conta.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2012.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2013.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2014.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2015.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2012.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2013.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2014.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2015.webp)
 
 !!! example "Onde inserir \"tx_juros\" e \"qtd_parcelas\" entre Financeira (1) —Financia— Venda (N)?"
     - **Cenário 1 (na entidade `Financeira`)**: todas as vendas financiadas pela financeira X sempre teriam a mesma quantidade de parcelas e taxa de juros, o que não é razoável — ruim, porque os atributos ficam presos à financeira, não à negociação específica.
@@ -156,17 +156,17 @@ Toda entidade deve ter atributos, mas nem todo relacionamento precisa ter. A pr�
     - **Cenário 3 (no relacionamento `Financia`)**: a taxa de juros e a quantidade de parcelas só são cadastradas quando a venda é de fato financiada (vendas à vista simplesmente não têm esses atributos, pois a instância do relacionamento não existe) — podendo inclusive ser negociadas caso a caso. **Este é o melhor projeto conceitual.**
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2016.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2017.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2018.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2019.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2016.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2017.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2018.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2019.webp)
 
 ### Relacionamento unário
 
 Envolve apenas uma entidade, que assume dois papéis diferentes na mesma associação (por exemplo, "funcionário supervisiona funcionário"). No exemplo "indica" (Cliente → Cliente), a cardinalidade é $1{:}N$: um cliente "padrinho" pode indicar vários "afilhados", mas cada "afilhado" tem no máximo um "padrinho".
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2020.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2020.webp)
 
 ### Relacionamento identificador
 
@@ -185,25 +185,25 @@ Uma entidade que tem um atributo **discriminador** é, por definição, uma **en
 Na notação, o relacionamento identificador fica com losango duplo, a entidade fraca com retângulo duplo, e o atributo identificador composto (herdado) fica sublinhado: no exemplo `Banco`(`numB`) —`tem`(1:N)— `Agência`(`numA`) —`possui`(1:N)— `Conta`(`numC`), tanto `Agência` quanto `Conta` são entidades fracas, com `tem` e `possui` como relacionamentos identificadores (losango duplo).
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2021.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2021.webp)
 
 !!! example
     Para o mesmo esquema `Banco`(`numB`) —`tem`— `Agência`(`numA`) —`possui`— `Conta`(`numC`): o atributo identificador das entidades fracas é a concatenação encadeada de atributos da entidade forte: identificador de Agência $= (numB, numA)$ e de Conta $= (numB, numA, numC)$.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2022.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2022.webp)
 
 ### Relacionamento N-ário
 
 Um relacionamento é genuinamente **N-ário** quando toda vez que ele ocorre envolve, de fato, as mesmas $N$ entidades simultaneamente — e não pode ser decomposto em relacionamentos binários independentes. Por exemplo, `Cliente`—`Contrata`—`Conta`, com `Produto` também ligado a `Contrata` por cima, forma um relacionamento ternário genuíno: cada instância de "contrata" é uma combinação específica de um cliente, um produto e uma conta.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2023.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2023.webp)
 
 **Como descobrir a cardinalidade de uma entidade em um relacionamento N-ário.** É preciso considerar sempre o pior caso, no formato: "1 instância de X e 1 instância de Y podem se relacionar com, no máximo, quantas instâncias de Z (1 ou N)?"
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2024.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2024.webp)
 
 !!! example "Descobrindo a cardinalidade de Cliente—Produto—Conta—Contrata"
     - **Lado Conta** (fixando Cliente+Produto): "um cliente e um produto podem se relacionar com, no máximo, quantas contas?" — como o cliente C1 contratou o produto P1 para as contas CC1 e CC2, a cardinalidade do lado Conta é **N**.
@@ -212,15 +212,15 @@ Um relacionamento é genuinamente **N-ário** quando toda vez que ele ocorre env
     - O relacionamento resultante é $N{:}N{:}N$ em todos os lados. É importante notar que clientes diferentes (C1, C2) podem ter produtos diferentes (P2, P3) na mesma conta (CC1) — pois o produto é "do cliente *em* uma conta", não da conta nem do cliente isoladamente. Isso corresponde à tabela `Contrata(Cliente, Produto, Conta)` com linhas como `(C1,P1,CC1)`, `(C1,P2,CC1)`, `(C2,P1,CC1)`, `(C2,P3,CC1)`, ...
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2025.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2026.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2027.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2028.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2025.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2026.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2027.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2028.webp)
 
 **Participação em relacionamentos N-ários:** no esquema (1), `Cliente`, `Produto` e `Conta` têm participação parcial (linha simples) em `Contrata`; no esquema (2), `Produto` tem participação total (linha dupla), enquanto `Cliente` e `Conta` continuam parciais.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2029.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2029.webp)
 
 No primeiro esquema, nenhuma das três entidades é obrigada a participar do relacionamento "contrata" — o cadastro de qualquer uma delas independe das outras. No segundo, o cadastro de produto só acontece se ele já estiver relacionado a um cliente e uma conta (produto não existe sem a relação "contrata", pois depende de cliente e conta). Em ambos os esquemas, sempre que a relação ocorre, ela envolve exatamente um cliente, um produto e uma conta.
 
@@ -230,59 +230,59 @@ No primeiro esquema, nenhuma das três entidades é obrigada a participar do rel
     Se todos os clientes de uma conta sempre têm os mesmos produtos, então na verdade existe apenas um relacionamento **binário** entre conta e produto — ou seja, no esquema `Cliente`—`movimenta`(N)—`Conta`(N)—`contrata`(N)—`Produto`(N), o par `Conta`—`contrata`—`Produto` pode, de fato, ser um relacionamento binário independente de `Cliente`.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2030.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2030.webp)
 
     Apesar de cliente não estar diretamente relacionado a produto, a partir de conta é possível descobrir todos os produtos de um cliente por transitividade.
 
     Um sinal de alerta é: se, em um relacionamento aparentemente ternário, **uma entidade tem cardinalidade $1$**, provavelmente existe uma relação binária escondida por trás, e não uma relação ternária genuína. No caso a seguir (`Agência`—`Conta Corrente`—`Cliente`), ao analisar o pior caso lado a lado — "uma agência e um cliente se relacionam com, no máximo, quantas contas?" (N) e "uma conta corrente e um cliente se relacionam com, no máximo, quantas agências?" (1, pois toda conta corrente pertence a exatamente uma agência) — a cardinalidade do lado `Agência` fecha em **1**, o que denuncia que não é uma relação ternária genuína: uma tabela `movimenta(Cliente, Conta, Agência)` montada como se fosse ternária geraria linhas contraditórias, como um mesmo cliente aparecendo associado à mesma conta mas com agências diferentes, quando na realidade a agência de uma conta é fixa e não deveria variar por cliente.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2031.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2032.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2033.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2031.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2032.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2033.webp)
 
     Nesse exemplo, apesar de 1 cliente com 1 conta corrente só poder fazer parte de 1 agência, 1 cliente pode fazer parte de N agências — gerando uma contradição. Já "1 conta corrente pode fazer parte de apenas 1 agência" está logicamente correto. O problema é que a relação, como modelada, permite que uma mesma conta esteja atrelada a mais de uma agência — por exemplo, a tabela `movimenta(Cliente, Conta, Agência)` ficaria com linhas como `(C1, CC1, A1)` e `(C2, CC1, A2)`, implicando (erradamente) que a conta `CC1` pertence tanto à agência `A1` quanto à `A2`.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2034.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2034.webp)
 
     A solução correta separa as relações: `Agência`(1) —(N)— `Conta Corrente`(N) —(N)— `Cliente`, dois relacionamentos binários distintos.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2035.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2035.webp)
 
     Em geral: se, a partir de uma instância de entidade A, é possível **determinar** uma instância de entidade B, então A e B formam um relacionamento binário, não N-ário.
 
 Por outro lado, o inverso também é verdade: **3 relacionamentos binários não substituem 1 relacionamento ternário genuíno** — quando as três entidades realmente só fazem sentido combinadas simultaneamente, decompor em pares perde informação. Decompor `Contrata(Cliente, Produto, Conta)` em três relacionamentos binários `CP(Cliente, Produto)`, `CCC(Cliente, Conta)` e `PCC(Produto, Conta)` permite saber quais são os produtos de um cliente, quais são as contas de um cliente e quais são os produtos de uma conta, isoladamente — mas **não** permite saber quais são os produtos de um cliente *especificamente em* uma conta (quando um cliente pode ter produtos diferentes em contas diferentes); além disso, consultas sobre o esquema decomposto podem retornar combinações contraditórias que nunca existiram de fato na relação ternária original (ex.: via `CP` um cliente parece ter um produto que, combinando `CCC`+`PCC`, não existe naquela conta).
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2036.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2036.webp)
 
 ### Entidade associativa
 
 Quando um relacionamento pode ocorrer **sem** a presença de uma terceira entidade (isto é, quando as entidades podem se relacionar entre si de forma independente, mas também é útil capturar uma relação conjunta), usa-se uma **entidade associativa** em vez de um relacionamento N-ário: um relacionamento binário vira uma entidade (com linha superior no retângulo, mantendo o losango internamente), e um segundo relacionamento liga essa entidade associativa a uma terceira entidade — sem nenhuma ligação direta entre os dois relacionamentos; o segundo relacionamento pode ocorrer sem envolver, necessariamente, essa terceira entidade.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2037.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2037.webp)
 
 !!! example
     Para `Cliente`—`contrata`(entidade associativa)—`Conta`, ligada por `participa`(N:N) a `Promoção`: um cliente, ao contratar uma conta, **não** é obrigado a participar de uma promoção — mas toda vez que o relacionamento "participa" ocorrer, ele necessariamente envolve a entidade associativa "contrata" e a entidade "Promoção". Note que um cliente aprovado mas sem conta, ou uma conta criada mas ainda sem cliente, não pode participar de uma promoção do banco, pois só um cliente com conta já contratada (uma instância de "contrata") pode participar de promoções.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2038.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2039.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2038.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2039.webp)
 
 **Entidade associativa vs. relacionamento N-ário** — a diferença central: a **participação total** da entidade associativa torna o esquema com entidade associativa equivalente ao relacionamento ternário direto. No esquema (1), `Cliente`—`contrata`(entidade associativa)—`Conta`, com `participa` ligando `contrata` a `Promoção`, **não** é equivalente a um ternário genuíno se a participação de `contrata` em `participa` for parcial; mas se essa participação fosse **total** (toda conta contratada participa obrigatoriamente de alguma promoção), o esquema se tornaria equivalente ao esquema (2), um relacionamento ternário direto `Cliente`—`participa`(N:N)—`Conta`, com `Promoção` ligada a `participa`. Nesses casos de participação total, é preferível usar diretamente um relacionamento N-ário em vez de uma entidade associativa.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2040.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2040.webp)
 
 ### Herança
 
 A **herança** cria uma hierarquia de entidades, em que sub-entidades herdam todos os atributos e relacionamentos das super-entidades. É recomendável usá-la apenas quando as sub-entidades têm atributos ou relacionamentos **específicos** — caso contrário, um atributo simples resolve melhor. Na notação: a **super-entidade** fica no topo, ligada por uma linha a um pequeno círculo (marcado `d` ou `o`) que representa a **generalização**/**especialização**, do qual partem as ligações para as **sub-entidades** — cada sub-entidade pode ter atributos e relacionamentos próprios, além dos herdados da super-entidade.
 
 ??? note "Imagem de referência (legenda da notação)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2041.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2041.webp)
 
 A herança é classificada em dois eixos independentes:
 
@@ -300,27 +300,27 @@ A herança é classificada em dois eixos independentes:
     - Herança **TO** (Total/Sobreposta): `Cliente` se especializa em `Privado`, `Público`, `Aposentado` — todo cliente $c_{10}$ a $c_{70}$ está em pelo menos uma sub-entidade (**total**), e alguns (como $c_{20}$ ou $c_{70}$) estão em mais de uma simultaneamente (**sobreposta**).
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2042.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2043.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2044.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2045.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2042.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2043.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2044.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2045.webp)
 
 Se existe apenas **uma** sub-entidade, a herança é dita **direta**, e não pode ser classificada como disjunta/sobreposta nem total/parcial (essas classificações só fazem sentido com múltiplas sub-entidades concorrendo entre si) — na notação, o círculo de generalização desaparece, e a ligação vira uma simples linha com o símbolo de especialização entre `X` e `Y`.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2046.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2046.webp)
 
 Se as sub-entidades não têm atributos ou relacionamentos específicos, é preferível usar um atributo simples do tipo "tipo"/"categoria" no lugar de modelar herança — por exemplo, em vez de especializar `Conta` em `Poupança`, `Salário`, `Básica`, `Especial` (sem atributos próprios adicionais), basta um atributo `tipo` na própria entidade `Conta`.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2047.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2047.webp)
 
 ### Particularidades e limitações do MER
 
 O MER tem **poder de expressão limitado** — valores válidos e pré/pós-condições de negócio precisam ser documentados separadamente, fora do diagrama. Além disso, esquemas ER *diferentes* podem acabar sendo **equivalentes** na prática — por exemplo, `Conta`—`movimenta`(N:N)—`Cliente` é equivalente a transformar "movimenta" em uma entidade associativa `Movimentação`, ligada por `sofre`(1:N) a `Conta` e por `faz`(N:1) a `Cliente`: as mesmas combinações `Cliente`×`Conta` continuam representadas, apenas via um nível extra de indireção.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2048.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2048.webp)
 
 ### Dúvidas frequentes de modelagem
 
@@ -333,11 +333,11 @@ O MER tem **poder de expressão limitado** — valores válidos e pré/pós-cond
 | Relacionamento N-ário ou entidade associativa? | Sempre envolve todas as entidades simultaneamente → relacionamento N-ário. Caso contrário → entidade associativa. | `Conta`—`contrata`(entidade associativa)—`Cliente`—`Produto`, ligada por `tem`(1:N) a `Promoção` — como nem toda contratação precisa estar associada a uma promoção, `contrata` fica como entidade associativa em vez de virar parte de um relacionamento N-ário só. |
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2049.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2050.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2051.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2052.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2053.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2049.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2050.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2051.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2052.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2053.webp)
 
 ### Requisitos para um bom MER
 
@@ -346,7 +346,7 @@ Um bom esquema MER precisa satisfazer vários requisitos simultaneamente:
 **1. Ser sintaticamente correto** — respeitar as regras de construção do diagrama. Erros comuns: (1) ligar duas entidades sem um relacionamento entre elas; (2) ligar dois relacionamentos diretamente sem usar uma entidade associativa; (3) ligar um atributo a mais de uma entidade ou relacionamento.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2054.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2054.webp)
 
 **2. Ser semanticamente correto** — o esquema não pode ter atributos, cardinalidades, participações ou graus mal especificados, nem capturar mais de uma realidade ao mesmo tempo. Alguns exemplos (`Conta`—`movimenta`—`Cliente`):
 
@@ -358,12 +358,12 @@ Um bom esquema MER precisa satisfazer vários requisitos simultaneamente:
 - **Redundância entre `CEP` e `rua`**: concentrar tudo (`COD`, `rua`) na entidade `CEP`, ligada a `Cliente` via `mora`, evita inconsistência entre código postal e nome da rua; já deixar `CEP` como atributo composto direto de `Cliente` (com sub-atributos `COD` e `rua`) permite, inconsistentemente, que a mesma rua tenha mais de um CEP e vice-versa.
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2055.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2056.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2057.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2058.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2059.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2060.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2055.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2056.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2057.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2058.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2059.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2060.webp)
 
 **3. Evitar (ou controlar) construções redundantes** — redundância pode melhorar desempenho em certos cenários, mas também pode gerar dados inconsistentes se não for cuidadosamente controlada. Exemplo: no esquema `Cliente`—`movimenta`—`Conta`—`pertence`(N:1)—`Agência`, com `Agência` também ligada a `Cliente` via `faz parte`(1:N), e um atributo `qtd contas` na própria `Agência` — tanto `qtd contas` quanto `faz parte` são construções **redundantes**, pois ambas já são deriváveis de `pertence`/`movimenta`, e podem gerar dados contraditórios se não forem controladas por programação:
 
@@ -371,9 +371,9 @@ Um bom esquema MER precisa satisfazer vários requisitos simultaneamente:
 - **`faz parte`**: é mais rápido saber a agência de um cliente via `faz parte` do que navegando por `movimenta` → `pertence`, mas `faz parte` pode acabar registrando uma agência cujo cliente não tem, de fato, nenhuma conta ali — também exigindo uma rotina para impedir essa contradição.
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2061.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2062.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2063.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2061.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2062.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2063.webp)
 
 **4. Capturar o aspecto temporal**, quando relevante — ou seja, guardar o histórico de um atributo em vez de apenas seu valor atual. Alguns exemplos progressivos:
 
@@ -383,10 +383,10 @@ Um bom esquema MER precisa satisfazer vários requisitos simultaneamente:
 - **Compra de ações**: indo um passo além, `Conta`—`compra`(N:N)—`Ações`, com `valor negociado` e `instante` no relacionamento `compra` (e `valor atual` em `Ações`), já captura quase todo o histórico de ações compradas — mas, para registrar múltiplas recompras da mesma ação, é preciso que `instante` seja parte do identificador do relacionamento (senão uma segunda compra da mesma ação na mesma conta sobrescreveria a primeira).
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2064.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2065.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2066.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2067.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2064.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2065.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2066.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2067.webp)
 
 **5. Ser completo** — é muito mais fácil corrigir um erro no projeto conceitual do que em qualquer fase posterior do projeto do banco de dados. O projeto conceitual pode ser construído a partir de:
 
@@ -412,13 +412,13 @@ O **modelo relacional** é um modelo **lógico** — menos abstrato que o concei
         Para $\text{Nomes} = \{\text{Ana}, \text{Rita}, \text{Rui}\}$ e $\text{Sexos} = \{M, F\}$: uma tupla é, por exemplo, $(\text{Ana}, F)$; o produto cartesiano $\text{Nomes} \times \text{Sexos} = \{(\text{Ana},M),(\text{Ana},F),(\text{Rita},M),(\text{Rita},F),(\text{Rui},M),(\text{Rui},F)\}$ (todas as 6 combinações possíveis); e a relação $\text{Clientes} = \{(\text{Ana},F),(\text{Rita},F),(\text{Rui},M)\}$ é um subconjunto desse produto cartesiano (apenas as combinações que de fato existem).
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2068.png)
+            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2068.webp)
 
 !!! note "Relação vs. tabela: terminologia"
     Para a relação `Cliente(CPF, Nome, Sexo, Escolaridade)` com tuplas `(111,Ana,F,Médio)`, `(222,Rita,F,Superior)`, `(333,Rui,M,Mestrado)`: os **domínios dos atributos** são os conjuntos de valores possíveis para cada coluna (ex.: `{111,222,333}` para CPF, `{Ana,Rita,Rui}` para Nome); o **esquema da relação** (intenção) é a estrutura `Cliente(CPF, Nome, Sexo, Escolaridade)`, com seus **atributos**; e a **instância da relação** (extensão) são as **tuplas** de fato armazenadas. O **grau** é o número de atributos (aqui, 4) e a **cardinalidade** é o número de tuplas (aqui, 3).
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2069.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2069.webp)
 
 **Propriedades de uma relação:**
 
@@ -440,28 +440,28 @@ O conceito de **chave** serve para identificar e referenciar tuplas de forma ine
 Uma chave candidata deve ser **mínima**: se é simples, já é mínima por definição; se é composta, é preciso verificar que nenhum subconjunto próprio dos atributos já seria suficiente para identificar a tupla (senão haveria redundância na chave). Por exemplo, para `Cliente(Matrícula, CPF, Nome)`: tanto `Matrícula` quanto `CPF`, isoladamente, já identificam uma tupla — são **chaves candidatas simples**. Já em `Dependente(Matrícula, Num, Nome)`, nem `Matrícula` nem `Num` sozinhos identificam a tupla (várias matrículas repetem o mesmo `Num`, e vice-versa) — apenas a combinação `(Matrícula, Num)` é mínima e identifica univocamente, formando uma **chave candidata composta**. Usar uma chave composta não-mínima (ex.: `Matrícula+CPF` em vez de só `Matrícula` ou só `CPF`) pode gerar inconsistência, permitindo várias matrículas para o mesmo CPF e vice-versa.
 
 ??? note "Imagem de referência (chaves candidatas)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2070.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2070.webp)
 
 Continuando o exemplo: elegendo `Matrícula` como **chave primária** de `Cliente` e `(Matrícula, Num)` como chave primária (composta) de `Dependente`.
 
 ??? note "Imagem de referência (chaves primárias)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2071.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2071.webp)
 
 O atributo `Matrícula` em `Dependente` também é uma **chave estrangeira** simples, referenciando a PK de `Cliente`.
 
 ??? note "Imagem de referência (chave estrangeira)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2072.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2072.webp)
 
 !!! example "Auto-relacionamento"
     Um auto-relacionamento é uma relação entre a *mesma* entidade/tabela, diferenciando-se apenas pelos papéis desempenhados (ex.: um funcionário que supervisiona outro funcionário) — na tabela `Empregado(CodEmpregado, Nome, CodChefe)`, `CodEmpregado` é PK (simples), e `CodChefe` é FK (simples) referenciando o próprio `CodEmpregado` de outra linha da mesma tabela.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2073.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2073.webp)
 
 Por fim, no exemplo `Cliente(Matrícula, CPF, Nome)`, como `Matrícula` já foi escolhida como PK, `CPF` passa a ser a **chave alternativa** (AK): continua sendo uma chave candidata válida, mas não participa de relacionamentos via FK.
 
 ??? note "Imagem de referência (chave alternativa)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2074.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2074.webp)
 
 ### Restrições de integridade
 
@@ -479,8 +479,8 @@ As **restrições de integridade** são regras sobre os valores armazenados nas 
     - **Exclusões** só podem violar a restrição de **integridade referencial** (o valor da chave primária existe em uma chave estrangeira que a referencia). Soluções possíveis: **rejeitar** e lançar erro; **excluir em cascata** (apagando também as tuplas que referenciam); ou **definir o valor como `NULL`** (ou um valor padrão) na FK das tuplas dependentes.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2075.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2076.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2075.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2076.webp)
 
 Além das restrições de integridade (estruturais, aplicadas automaticamente pelo SGBD), existem as **restrições semânticas**, que impõem regras de negócio e precisam ser implementadas explicitamente pelos programadores, já que não são garantidas automaticamente pelo modelo relacional — por exemplo, "um empregado não pode ter salário maior que seu superior imediato".
 
@@ -489,7 +489,7 @@ Além das restrições de integridade (estruturais, aplicadas automaticamente pe
 Uma notação textual compacta para esquemas de tabelas: o nome da chave primária vem **sublinhado**; uma seta (→) indica uma **chave estrangeira**, apontando para a tabela/coluna referenciada; colchetes `[ ]` indicam valor **único** (`unique`); e `!` indica valor **obrigatório** (`not null`). Por exemplo: `FUNCIONARIO(FUNC_PK, nome, ..., DEPTO_FK!)`, onde `DEPTO_FK → DEPARTAMENTO(COD)`; e `DEPARTAMENTO(COD, nome, ..., [CHEFE_FK]!)`, onde `CHEFE_FK → (FUNC_PK)`.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2077.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2077.webp)
 
 ### Álgebra relacional
 
@@ -501,7 +501,7 @@ A **álgebra relacional** foi desenvolvida para descrever operações sobre um b
     `Aluno(nome, idade, curso)`, `Professor(nm, idd, crs)` e `Funcionario(nome, curso, idade)`: `Aluno` é compatível em domínio com `Professor` (mesmos domínios, na mesma ordem: nome/char(30), idade/int, curso/char(10), apesar dos nomes de atributo diferentes), mas **não** é compatível com `Funcionario` (a ordem dos atributos — idade/curso trocados — não bate). Ou seja: para compatibilidade de domínio, a **estrutura** de uma relação importa mais que sua semântica, e a **ordem** dos atributos prevalece.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2078.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2078.webp)
 
 #### Operações sobre conjuntos
 
@@ -523,11 +523,11 @@ A **álgebra relacional** foi desenvolvida para descrever operações sobre um b
     - **União exclusiva** — `Aluno ⊎ Professor` (retornar todos que **não** são, ao mesmo tempo, aluno e professor) = `{Pedro,21,Química; Paulo,19,Física; Ana,19,Computação; Ruth,35,Computação; Rosa,32,Química}` — José fica de fora, já que está nos dois grupos.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2079.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2080.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2081.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2082.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2083.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2079.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2080.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2081.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2082.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2083.webp)
 
 #### Operações relacionais unárias
 
@@ -539,8 +539,8 @@ Produzem, a partir de uma única relação de origem, uma nova relação que é 
         Para `Aluno(nome,idade,curso) = {José,25,Computação; Pedro,21,Química; Paulo,19,Física; Ana,19,Computação}`: retornar os alunos maiores de 20 anos do curso de Computação — $\sigma_{\text{idade>20 and curso="Computação"}}(\text{Aluno}) = \{\text{José},25,\text{Computação}\}$. Também pode ser feito encadeando duas seleções: $\sigma_{\text{idade>20}}(\sigma_{\text{curso="Computação"}}(\text{Aluno}))$ — a seleção interna produz `{José,25,Computação; Ana,19,Computação}`, e a externa filtra para `{José,25,Computação}`.
 
         ??? note "Imagens de referência"
-            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2084.png)
-            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2085.png)
+            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2084.webp)
+            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2085.webp)
 
 - **Projeção** ($\pi$): $\pi_{\text{<atributos>}}(\text{Relação})$ — seleciona apenas as colunas de interesse, produzindo um subconjunto **vertical**.
 
@@ -548,13 +548,13 @@ Produzem, a partir de uma única relação de origem, uma nova relação que é 
         $\pi_{\text{nome,curso}}(\text{Aluno}) = \{\text{José,Computação; Pedro,Química; Paulo,Física; Ana,Computação}\}$ (todos os alunos e seus cursos). Pode haver eliminação de linhas duplicadas: $\pi_{\text{curso}}(\text{Aluno}) = \{\text{Computação; Química; Física}\}$ (apenas 3 cursos distintos, mesmo havendo 4 alunos).
 
         ??? note "Imagens de referência"
-            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2086.png)
-            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2087.png)
+            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2086.webp)
+            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2087.webp)
 
 - **Seleção + Projeção combinadas**: $\pi_{\text{nome,curso}}(\sigma_{\text{idade>20 and curso="Computação"}}(\text{Aluno}))$ — retorna os nomes e cursos dos alunos maiores de 20 anos do curso de Computação.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2088.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2088.webp)
 
 #### Operações relacionais binárias
 
@@ -566,13 +566,13 @@ Produzem uma nova relação que é, essencialmente, um subconjunto (via seleçã
         Com `Aluno` como antes mais `João,34,Computação`, e `Professor(nm,idd,crs) = {Ruth,35,Computação; Rosa,32,Química; José,25,Computação}`: retornar todos os alunos mais velhos que qualquer professor — $\text{Aluno} \bowtie_{\text{Aluno.idade > Professor.idade}} \text{Professor} = \{\text{João,34,Computação,Rosa,32,Química}; \text{João,34,Computação,José,25,Computação}\}$.
 
         ??? note "Imagens de referência"
-            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2089.png)
-            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2090.png)
+            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2089.webp)
+            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2090.webp)
 
 - **Divisão** ($\div$): $R(X) = R_1(A) \div R_2(B)$, onde $B \subseteq A$ e $X = A-B$ — produz uma relação $R(X)$ com as tuplas de $R_1(A)$ que se combinam com **todas** as tuplas de $R_2(B)$.
 
     ??? note "Imagem de referência (sintaxe)"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2091.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2091.webp)
 
     !!! example
         Para `Matricula(nome-a,discipl,nota) = {José,IF111,9.0; Pedro,IF333,3.5; Paulo,IF111,7.5; Paulo,IF333,6.5; José,IF333,10.0; José,IF222,6.5; Ana,IF222,7.0}` e `Aulas(nome-p,discipl) = {Lopes,IF111; Joana,IF222; Lopes,IF333}`: retornar os alunos que cursam todas as disciplinas ministradas pelo Prof. Lopes — $\pi_{\text{nome-a,discipl}}(\text{Matricula}) \div \pi_{\text{discipl}}(\sigma_{\text{nome-p="Lopes"}}(\text{Aulas})) = \{\text{José, Paulo}\}$ (ambos cursam tanto IF111 quanto IF333, as duas disciplinas de Lopes).
@@ -582,8 +582,8 @@ Produzem uma nova relação que é, essencialmente, um subconjunto (via seleçã
         Todas as operações de álgebra relacional podem ser livremente combinadas entre si.
 
         ??? note "Imagens de referência"
-            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2092.png)
-            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2093.png)
+            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2092.webp)
+            ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2093.webp)
 
 ### Mapeamento EER → Relacional
 
@@ -606,7 +606,7 @@ Cada entidade regular é mapeada para uma relação, cuja PK é o atributo ident
     Para `Projeto(serial, descrição, endereço(CEP, detalhamento), mídia(tipo, URL) [multivalorado], e-mail [multivalorado])`: a opção com **nova relação** para o multivalorado `mídia` produz `Projeto(serial, descricao, end_CEP, end_detalhamento)`, `E-mail(serial, e-mail)` com `serial → Projeto(serial)`, e `Midia(serial, tipo, URL)` com `serial → Projeto(serial)`. Alternativamente, se o número de e-mails por projeto for pequeno e previsível, pode-se usar **N atributos separados**: `Projeto(serial, descricao, end_CEP, end_detalhamento, e-mail1, e-mail2, e-mail3)`, mantendo `Midia` como relação separada.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2094.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2094.webp)
 
 #### Passo 2 — Mapear entidades fracas e seus atributos
 
@@ -616,7 +616,7 @@ Cada entidade fraca é mapeada para uma relação onde a PK da entidade forte mi
     Para `Evento(código, sigla)` —`tem`(1:N)— `Comitê`(entidade fraca, com `ano` como discriminador, `tipo`, `descrição`): `Evento(codigo, sigla)`, `Comite(codigo, ano, tipo, descricao)` com `codigo → Evento(codigo)` — a PK de `Comite` é a combinação `(codigo, ano)` (a FK herdada mais o discriminador).
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2095.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2095.webp)
 
 #### Passo 3 — Mapear super/subentidades (herança)
 
@@ -640,10 +640,10 @@ Nas duas últimas alternativas, superentidade e subentidades colapsam em uma ún
     - **Uma única relação, herança sobreposta**: `Pesquisador(CPF, nascimento, instituicao, nome, eh_prof, eh_alu, cotista)`, com um atributo booleano por subentidade (`eh_prof`, `eh_alu`) indicando a quais subentidades a instância pertence.
 
     ??? note "Imagens de referência (as quatro alternativas)"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2096.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2097.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2098.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2099.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2096.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2097.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2098.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%2099.webp)
 
 #### Passo 4 — Mapear entidades associativas
 
@@ -653,7 +653,7 @@ Cada entidade associativa é mapeada para uma relação; as PKs das relações e
     Para o relacionamento $N{:}N$ `Pesquisador` —`Escreve`— `Artigo` (com `Artigo(matrícula, título, nota, idioma)`): `Escreve(CPF, mat)`, com `CPF → Pesquisador(CPF)` e `mat → Artigo(matricula)` — a PK da nova relação é a composição das duas FKs, como em um relacionamento $M{:}N$ comum.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20100.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20100.webp)
 
 #### Passo 5 — Mapear relacionamentos e seus atributos
 
@@ -665,8 +665,8 @@ Existem três estratégias gerais:
 - Caso alternativo ($1{:}1$ Total/Parcial): a PK fundida deve ser a da relação com participação **parcial**; a outra se torna AK (avaliar custo x benefício caso a caso). Exemplo: fundindo `Professor` —`Gerencia`— `Cartão Pesquisa` —`Movimenta`— `Projeto` em `ProfessorProjetoCartao(serial, descricao, end_CEP, end_detalhamento, numero, saldo, [CPF]!)` — nesse caso as semânticas da herança e do relacionamento ternário ficam prejudicadas, por isso é um caso a evitar quando possível.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20101.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20102.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20101.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20102.webp)
 
 **B. Adição de chave estrangeira** — reduz atributos opcionais e testes, mas exige junção.
 
@@ -674,8 +674,8 @@ Existem três estratégias gerais:
 - Caso alternativo ($1{:}1$): dependendo das participações — Parcial/Parcial: FK única e opcional (`[]`) em qualquer um dos lados; Total/Parcial: FK única e obrigatória (`[]` + `!`) do lado parcial; Total/Total: FK única e obrigatória em qualquer um dos lados. Exemplo (Total/Parcial): `Professor(CPF)` com `CPF → Pesquisador(CPF)`, e `ProjetoCartao(serial, descricao, end_CEP, end_detalhamento, numero, saldo, [CPF]!)` com `CPF → Professor(CPF)`.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20103.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20104.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20103.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20104.webp)
 
 **C. Criação de relação** — reduz atributos opcionais e testes, mas também exige junção.
 
@@ -685,8 +685,8 @@ Existem três estratégias gerais:
 - Relacionamentos N-ários: migram todas as PKs como FK obrigatórias; a PK da nova relação depende da cardinalidade — $N{:}N{:}N$ → PK formada por todas as FK; $1{:}N{:}N$ → PK dupla com as FK do lado $N$; $1{:}1{:}N$ e $1{:}1{:}1$ → casos raros e complexos, tratados individualmente. Exemplo ($1{:}N{:}N$): `Professor`(1) —`Orienta`— `Aluno`(N) —`Orienta`— `Projeto`(N) vira `Orienta(CPF_prof!, CPF_alu, serial)`, com `CPF_prof → Professor(CPF)` e `CPF_alu → Aluno(CPF)`.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20105.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20106.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20105.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20106.webp)
 
 #### Exemplo completo de mapeamento
 
@@ -702,15 +702,15 @@ O exemplo a seguir reúne, num único MER, entidades regulares e fracas, heranç
 - **Mapeando relacionamento N-ário (`Orienta`)**: gera `Orienta(CPF_prof!, CPF_alu, serial)`, com `CPF_prof → Professor(CPF)` e `CPF_alu → Aluno(CPF)`.
 
 ??? note "Imagens de referência (MER completo e passos do mapeamento)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20107.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20108.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20109.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20110.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20111.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20112.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20113.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20114.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20115.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20107.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20108.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20109.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20110.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20111.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20112.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20113.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20114.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20115.webp)
 
 ### Normalização
 
@@ -725,7 +725,7 @@ A **normalização** é um processo matemático fundamentado na teoria dos conju
     Do ponto de vista de desempenho, a normalização completa nem sempre é desejável — em cenários de leitura intensiva, por exemplo, alguma desnormalização controlada pode ser mais eficiente. Na prática, costuma-se normalizar até a **3FN** ou a **FNBC**. Visualizando o espectro `1FN — 2FN — 3FN — FNBC — 4FN — 5FN`: quanto mais à esquerda, menos relações e mais redundância; quanto mais à direita, mais relações (mais junções) e menos redundância — a 3FN/FNBC é geralmente o ponto de equilíbrio prático.
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20116.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20116.webp)
 
 #### Dependências funcionais
 
@@ -742,9 +742,9 @@ A **normalização** é um processo matemático fundamentado na teoria dos conju
     - **DF Transitiva**: `(CPF, CodP) → (Cargo, Gratificacao)`, mas essa dependência passa por um atributo intermediário não-chave (ex.: `Cargo → Gratificacao`), configurando uma DF transitiva.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20117.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20118.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20119.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20117.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20118.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20119.webp)
 
 #### Formas normais
 
@@ -758,59 +758,59 @@ A **normalização** é um processo matemático fundamentado na teoria dos conju
 - Atributo **multivalorado** com quantidade desconhecida ou grande → colocar em nova relação: `Paciente(CPF, Nome, {ImagemRX})` ✗ 1FN → `Paciente(CPF, Nome)` + `PacienteRX(CPF, ImagemRX)` com `CPF → Paciente(CPF)` (nesse caso, uma imagem é de um único paciente).
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20120.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20121.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20122.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20123.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20120.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20121.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20122.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20123.webp)
 
 !!! example "Projeto com atributo multivalorado e atributo composto+multivalorado"
     `Projeto(CodP, Descricao, {Localizacao}, {Empregado(CPF, Nome, Cargo, Gratificacao)})` não está na 1FN: `Localizacao` é multivalorado, e `Empregado` é composto e multivalorado. A decomposição gera três relações: `Projeto(CodP, Descricao)`, `ProjetoLocalizacao(CodP, Localizacao)` e `ProjetoEmpregado(CodP, CPF, Nome, Cargo, Gratificacao)` — cada uma já na 1FN.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20124.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20125.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20124.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20125.webp)
 
 **2ª Forma Normal (2FN).** Uma relação está na 2FN quando está na 1FN, a PK é composta, e **todas** as colunas fora da PK dependem de **toda** a PK (isto é, não existe DFP).
 
 *Transformação*: retirar os atributos com DFP da relação original, criando uma (ou mais) nova relação, composta pela parte da PK responsável pela dependência mais seus atributos dependentes — essa parte da PK se torna a nova PK da tabela criada. Exemplo: `Consulta(CPF, CRM, NomeP, NomeM, Especialidade, Tipo, Valor)` ✗ 2FN decompõe em `Paciente(CPF, NomeP)` ✓ 2FN, `Medico(CRM, NomeM, Especialidade)` ✓ 2FN e `Consulta(CPF, CRM, Tipo, Valor)` ✓ 2FN, com `CPF → Paciente(CPF)` e `CRM → Medico(CRM)`.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20126.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20126.webp)
 
 !!! example "DFP"
     `EnpregadoProjeto(CodP, CPF, Nome, Cargo, Gratificacao)` tem DFP: `Nome` depende só de `CPF` (parte da PK composta `CodP, CPF`), enquanto `Cargo` e `Gratificacao` dependem de toda a PK (DFT). Retirando o atributo com DFP: `Empregado(CPF, Nome)` ✓ 2FN e `ProjetoEmpregado(CodP, CPF, Cargo, Gratificacao)` ✓ 2FN.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20127.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20128.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20127.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20128.webp)
 
 **3ª Forma Normal (3FN).** Uma relação está na 3FN quando está na 2FN e todos os atributos fora da PK dependem **exclusivamente** dela — ou seja, não há DF transitiva. Na prática, normalizar até a 3FN costuma ser suficiente (embora a literatura defina formas normais ainda mais rigorosas).
 
 *Transformação*: retirar os atributos com DF transitiva, criando uma (ou mais) nova relação formada pelo atributo determinante (como nova PK) mais suas colunas dependentes — verificando a 2FN em cada tabela nova. Além de eliminar DF transitiva, relações em 3FN não devem conter atributos com valores calculados/derivados. Exemplo: `Consulta(CPF, CRM, Tipo, Valor)` ✗ 3FN, pois `Valor` depende de `Tipo` (não-chave), que por sua vez depende da PK — decompõe em `ConsultaTipo(Tipo, Valor)` ✓ 3FN e `Consulta(CPF, CRM, Tipo)` ✓ 3FN, com `Tipo → ConsultaTipo(Tipo)`.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20129.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20129.webp)
 
 !!! example "DF Transitiva"
     `ProjetoEmpregado(CodP, CPF, Cargo, Gratificacao)` ✗ 3FN, pois `Gratificacao` depende de `Cargo` (não-chave), que depende transitivamente da PK `(CodP, CPF)`. Retirando a DF transitiva: `ProjetoEmpregado(CodP, CPF, Cargo)` ✓ 3FN e `CargoGratificacao(Cargo, Gratificacao)` ✓ 3FN.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20130.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20131.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20130.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20131.webp)
 
 **Forma Normal de Boyce-Codd (FNBC).** Um refinamento da 3FN, usado em casos particulares: uma relação está na FNBC quando **todo** determinante da relação é uma chave candidata (ou alternativa).
 
 *Transformação*: decompor a relação original em duas ou mais, separando os atributos que dependem de um determinante que **não** é chave candidata — esse determinante passa a fazer parte da PK das novas relações, verificando a 3FN em cada uma delas. Exemplo: `Avaliacao(Aluno, Disciplina, Professor, Media)` já está na 3FN, mas supondo que cada professor só ensina uma única disciplina, então `Professor → Disciplina` — e `Professor` é determinante, mas não é chave candidata/alternativa, violando a FNBC. Decompõe em `ProfDisciplina(Professor, Disciplina)` ✓ FNBC e `ProfAluno(Professor, Aluno, Media)` ✓ FNBC.
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20132.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20132.webp)
 
 !!! example "Localizacao(Cidade, Endereco, CEP)"
     `Localizacao(Cidade, Endereco, CEP)` está na 3FN, mas não na FNBC: `CEP` é determinante de `Cidade` (`CEP → Cidade`), mas `CEP` não é chave candidata/alternativa da relação (a PK é `Cidade, Endereco`). Decompõe em `CEPCidade(CEP, Cidade)` e `EnderecoCEP(Endereco, CEP)`, ambas já na FNBC.
 
     ??? note "Imagens de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20133.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20134.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20133.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20134.webp)
 
 ---
 
@@ -838,7 +838,7 @@ A DDL permite criar, manter e eliminar objetos do banco: tabelas, índices, sequ
 | `TIMESTAMP` | `DATETIME` |
 
 ??? note "Imagem de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20135.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20135.webp)
 
 **Restrições (constraints), em nível de tabela:**
 
@@ -878,9 +878,9 @@ CONSTRAINT NOME_DA_RESTRICAO CHECK (EXPRESSAO)
 | `SET DEFAULT` | Semelhante ao `SET NULL`, mas usa o valor default da coluna filha (não tem no Oracle). |
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20136.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20137.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20138.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20136.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20137.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20138.webp)
 
 #### Estudo de caso
 
@@ -931,11 +931,11 @@ CREATE TABLE ESCREVE(
 ```
 
 ??? note "Imagens de referência"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20139.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20140.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20141.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20142.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20143.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20139.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20140.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20141.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20142.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20143.webp)
 
 #### Comandos DDL
 
@@ -1030,13 +1030,13 @@ DROP LOGIN/USER/ROLE;
 ```
 
 ??? note "Fotos dos slides com os comandos DDL"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20144.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20145.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20146.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20147.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20148.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20149.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20150.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20144.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20145.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20146.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20147.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20148.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20149.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20150.webp)
 
 !!! tip "Quando (não) criar índices"
     **Criar** índices quando: a tabela tem muitas linhas; a coluna tem muitos valores distintos; a coluna é muito usada em filtros; e a coluna sofre pouca atualização.
@@ -1143,7 +1143,7 @@ OFFSET -- A partir de qual linha você quer começar?
     | `ORDER BY` | `ORDER BY` |
 
     ??? note "Imagem de referência"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20151.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20151.webp)
 
 ### DML — Data Manipulation Language
 
@@ -1218,11 +1218,11 @@ DELETE FROM Artigo;
 | `ROUND(45.923, -1)` (obter a dezena) | `50` |
 
 ??? note "Fotos dos slides com os comandos DML e funções"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20152.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20153.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20154.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20155.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20156.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20152.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20153.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20154.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20155.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20156.webp)
 
 !!! example "Exemplos de consultas com funções de string"
     **Consulta 12** — projetar todos os pesquisadores cujo nome tenha 10 caracteres e inicie com R:
@@ -1260,19 +1260,19 @@ DELETE FROM Artigo;
     ```
 
     ??? note "Fotos dos slides com as consultas de exemplo"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20157.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20158.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20159.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20160.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20157.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20158.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20159.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20160.webp)
 
 #### Joins
 
 **Joins** servem para combinar dados de duas (ou mais) tabelas em uma única consulta, com base em colunas comuns entre elas.
 
 ??? note "Diagramas de Venn dos tipos de join (INNER, LEFT/RIGHT/FULL OUTER)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20161.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20162.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20163.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20161.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20162.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20163.webp)
 
 Se o tipo de `JOIN` não for especificado, o padrão é o `INNER`. A palavra-chave `OUTER` descreve explicitamente joins externos — que incluem registros de uma tabela mesmo sem correspondência na outra, preenchendo com `NULL` os valores ausentes. `ON` define a condição de junção.
 
@@ -1336,11 +1336,11 @@ Se o tipo de `JOIN` não for especificado, o padrão é o `INNER`. A palavra-cha
     ```
 
     ??? note "Fotos dos slides com as consultas (imagem 169 não pôde ser lida/transcrita — ver nota ao final)"
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20164.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20165.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20166.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20167.png)
-        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20168.png)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20164.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20165.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20166.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20167.webp)
+        ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20168.webp)
         ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20169.png)
 
 #### Subconsultas
@@ -1418,17 +1418,17 @@ Uma **subconsulta** é um comando `SELECT` que fica dentro de outro comando prin
         ```
 
 ??? note "Fotos dos slides (tipos de subconsulta, SEMI/ANTI JOIN e padrões de uso)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20170.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20171.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20172.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20173.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20174.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20175.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20176.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20177.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20178.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20179.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20180.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20170.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20171.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20172.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20173.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20174.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20175.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20176.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20177.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20178.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20179.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20180.webp)
 
 #### Set operators
 
@@ -1443,12 +1443,12 @@ Para os exemplos abaixo, considere `MEDICO(CODMEDICO, NOME, CRM)`, `PACIENTE(COD
 | Divisão relacional | Dadas duas tabelas, retorna as tuplas da primeira associadas a *todas* as tuplas da segunda — responde perguntas do tipo "quais X estão associados a TODOS os Y de um conjunto?". | ```sql\n-- Professores que publicaram em TODOS os eventos\nSELECT E.CPF\nFROM ESCREVE E INNER JOIN ARTIGO A ON E.MAT = A.MAT\nWHERE A.COD IN (SELECT COD FROM EVENTO)\nGROUP BY E.CPF\nHAVING COUNT(*) = (SELECT COUNT(*) FROM EVENTO);\n``` — agrupa por professor e exige que a contagem de eventos distintos em que ele publicou seja igual ao total de eventos existentes. |
 
 ??? note "Fotos dos slides com os exemplos de UNION, INTERSECT, EXCEPT, união exclusiva e divisão relacional"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20181.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20182.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20183.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20184.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20185.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20186.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20181.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20182.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20183.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20184.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20185.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20186.webp)
 
 ### DCL — Data Control Language
 
@@ -1475,8 +1475,8 @@ Gerencia as permissões e o acesso dos usuários ao banco de dados.
 - **`DENY`** (ausente no Oracle) — cria uma proibição explícita, que se sobrepõe a um `GRANT`.
 
 ??? note "Fotos dos slides com os comandos GRANT e REVOKE"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20187.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20188.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20187.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20188.webp)
 
 ### TCL — Transaction Control Language
 
@@ -1489,7 +1489,7 @@ Gerencia transações no banco de dados. O diagrama de estados de uma transaçã
 - O estado **falha** sempre termina em **abortada**.
 
 ??? note "Diagrama de estados da transação (foto do slide)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20189.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20189.webp)
 
 !!! note "Propriedades ACID"
     | Propriedade | Garantia |
@@ -1523,7 +1523,7 @@ Gerencia transações no banco de dados. O diagrama de estados de uma transaçã
     ```
 
 ??? note "Foto do slide com o exemplo de SAVEPOINT"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20190.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20190.webp)
 
 ---
 
@@ -1656,21 +1656,21 @@ Identificadores são variáveis de tipo primitivo, registro ou tabela. Regras pa
     | `DELETE(m, n)` | Apaga os elementos cujo índice vai de m até n na tabela PL/SQL especificada. |
 
 ??? note "Fotos dos slides (estrutura, tipos de bloco, identificadores e exemplos de cada tipo)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20191.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20192.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20193.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20194.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20195.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20196.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20197.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20198.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20199.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20200.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20191.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20192.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20193.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20194.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20195.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20196.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20197.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20198.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20199.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20200.webp)
 
 **Operadores:** aritméticos (`+ - * / **`), relacionais (`= <> != < > <= >=`), lógicos (`AND OR NOT`) e de concatenação (`||`), com a mesma sintaxe já vista em SQL.
 
 ??? note "Foto do slide com os operadores"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20201.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20201.webp)
 
 ### Estrutura de aninhamento
 
@@ -1695,7 +1695,7 @@ END;
 ```
 
 ??? note "Foto do slide com o exemplo de aninhamento"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20202.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20202.webp)
 
 ### Consultas dentro de PL/SQL
 
@@ -1707,10 +1707,10 @@ END;
 | `DELETE` | ```sql\nDECLARE\n    codP pesquisador.CPF%TYPE := 'p003';\nBEGIN\n    DELETE FROM pesquisador\n    WHERE CPF = codP;\nEND;\n/\n``` |
 
 ??? note "Fotos dos slides com os exemplos de SELECT/INSERT/UPDATE/DELETE em PL/SQL"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20203.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20204.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20205.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20206.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20203.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20204.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20205.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20206.webp)
 
 ### Estruturas de controle de fluxo
 
@@ -1889,19 +1889,19 @@ END LOOP;
     ```
 
 ??? note "Fotos dos slides (IF, CASE, LOOP, WHILE, FOR — sintaxe e exemplos)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20207.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20208.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20209.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20210.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20211.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20212.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20213.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20214.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20215.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20216.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20217.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20218.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20219.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20207.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20208.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20209.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20210.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20211.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20212.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20213.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20214.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20215.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20216.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20217.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20218.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20219.webp)
 
 ### Cursores
 
@@ -2064,18 +2064,18 @@ DECLARE
     ```
 
 ??? note "Fotos dos slides (fluxo, sintaxe, abrir/ler/fechar e variações do cursor)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20220.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20221.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20222.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20223.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20224.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20225.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20226.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20227.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20228.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20229.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20230.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20231.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20220.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20221.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20222.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20223.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20224.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20225.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20226.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20227.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20228.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20229.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20230.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20231.webp)
 
 ### Exceções
 
@@ -2179,13 +2179,13 @@ WHEN excecao1 [OR excecao2 ...] THEN
     ```
 
 ??? note "Fotos dos slides (fluxo, estrutura, exceções predefinidas e criadas pelo usuário)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20232.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20233.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20234.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20235.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20236.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20237.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20238.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20232.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20233.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20234.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20235.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20236.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20237.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20238.webp)
 
 ### Subprogramas
 
@@ -2357,16 +2357,16 @@ DROP FUNCTION qtd_pesq_instituicao;
 ```
 
 ??? note "Fotos dos slides (subprogramas: sintaxe, exemplos, chamada, parâmetros, modos IN/OUT/IN OUT e exclusão)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20239.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20240.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20241.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20242.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20243.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20244.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20245.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20246.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20247.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20248.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20239.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20240.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20241.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20242.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20243.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20244.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20245.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20246.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20247.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20248.webp)
 
 #### Organizando subprogramas em pacotes
 
@@ -2437,10 +2437,10 @@ DROP PACKAGE BODY teste_pkg;
 ```
 
 ??? note "Fotos dos slides (sintaxe, exemplo, chamada e remoção de pacotes)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20249.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20250.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20251.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20252.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20249.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20250.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20251.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20252.webp)
 
 ### Triggers
 
@@ -2588,14 +2588,14 @@ DROP TRIGGER tipo_linha_acoes;
 ```
 
 ??? note "Fotos dos slides (sintaxe geral, momento/evento, tipo comando/linha, ações e remoção de triggers)"
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20253.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20254.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20255.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20256.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20257.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20258.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20259.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20260.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20261.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20262.png)
-    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20263.png)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20253.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20254.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20255.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20256.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20257.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20258.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20259.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20260.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20261.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20262.webp)
+    ![image.png](../../assets/faculdade/periodo4/banco-de-dados/image%20263.webp)

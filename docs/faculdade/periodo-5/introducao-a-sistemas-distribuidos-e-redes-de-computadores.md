@@ -21,7 +21,7 @@ A transparência se manifesta em várias dimensões, cada uma escondendo um aspe
 - **Replicação**: esconde de usuários ou programadores de aplicação a existência de réplicas de recursos.
 
 ??? note "Imagem de referência (slide)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image.webp)
 
 **Definição moderna**: um sistema distribuído é uma coleção de sistemas computacionais em rede, nos quais processos e recursos estão espalhados por diferentes computadores.
 
@@ -48,7 +48,7 @@ Essa onipresença exige dinamicidade e adaptação constante às mudanças no am
 ### Centralizado vs. Descentralizado vs. Distribuído
 
 ??? note "Imagem de referência (diagrama dos três modelos como grafos de nós)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%201.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%201.webp)
 
 | Modelo | Definição | Observações |
 |---|---|---|
@@ -60,7 +60,7 @@ Essa onipresença exige dinamicidade e adaptação constante às mudanças no am
     O **DNS** (*Domain Name System*) traduz nomes de domínio para endereços IP numéricos, que os computadores usam para se encontrar e se comunicar.
 
     ??? note "Imagem de referência (árvore de nomes do DNS)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%202.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%202.webp)
 
     É um sistema hierárquico, distribuído, mas administrado de forma centralizada: sua raiz é logicamente centralizada, mas fisicamente distribuída e descentralizada entre diversas organizações. A hierarquia vai de Raiz (gerida pela IANA/ICANN, conhece quais servidores respondem por cada TLD) → TLD → Zona Delegada (recorte da árvore com autoridade sobre seus próprios nomes) → Subdomínios.
 
@@ -84,9 +84,9 @@ Essa onipresença exige dinamicidade e adaptação constante às mudanças no am
 A evolução dos modelos de SD acompanhou a evolução do compartilhamento de recursos computacionais, partindo de um único processo sequencial sobre um SO/hardware isolado, passando por múltiplos processos *multi-threaded* (concorrentes, mas ainda numa só máquina), até múltiplos processos comunicantes entre máquinas diferentes ligadas por uma rede — cada máquina rodando seu próprio SO sobre seu próprio hardware, mas cooperando via comunicação em rede.
 
 ??? note "Imagem de referência (evolução sequencial → multi-thread → múltiplas máquinas em rede)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%203.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%203.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%204.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%204.webp)
 
 #### Modelo Cliente/Servidor
 
@@ -102,7 +102,7 @@ O ciclo do protocolo RR é:
 O modelo cliente/servidor é tipicamente 1:N (um servidor para vários clientes). O servidor não precisa saber muito sobre o cliente, mas o cliente precisa conhecer o servidor — este compartilha seus recursos com aquele.
 
 ??? note "Imagem de referência (ciclo request/reply entre processo cliente e servidor)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%205.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%205.webp)
 
 #### Modelo P2P (Peer-to-Peer)
 
@@ -120,7 +120,7 @@ Tipos de redes P2P:
 - **Estruturado (DHT)**: usa tabelas de hash distribuídas para localizar recursos em $O(\log N)$.
 
 ??? note "Imagem de referência (rede baseada em servidor vs. rede peer-to-peer)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%206.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%206.webp)
 
 ### Desafios dos Sistemas Distribuídos
 
@@ -145,14 +145,14 @@ Dados dentro de um programa são estruturados (objetos, registros), enquanto men
 Exemplo: uma árvore binária com os valores `6, 5, 2, 8, 7, 9` (raiz 6, filhos 5 e 8, netos 2, 7 e 9) é percorrida e **linearizada** em um array sequencial `[6, 5, 2, 8, 7, 9]`, que é o formato que pode ser transmitido pela rede.
 
 ??? note "Imagem de referência (árvore → array linearizado)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%207.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%207.webp)
 
 **Unmarshalling**: o processo inverso — converter os dados recebidos de volta para um formato usável pelo sistema local, restaurando os itens de dados de acordo com sua estrutura original.
 
 Seguindo o exemplo: o array `[6, 5, 2, 8, 7, 9]` recebido pela rede é reconstruído de volta na árvore binária original (raiz 6, filhos 5 e 8, netos 2, 7 e 9).
 
 ??? note "Imagem de referência (array linearizado → árvore reconstruída)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%208.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%208.webp)
 
 Diferentes sistemas (escritos em diferentes linguagens ou plataformas) precisam entender uns aos outros, e marshalling/unmarshalling garantem que os dados possam ser convertidos para um formato universal e depois desconvertidos adequadamente.
 
@@ -163,14 +163,14 @@ Diferentes sistemas (escritos em diferentes linguagens ou plataformas) precisam 
     Exemplo: para o valor `n = 0x01020304` (byte 0 = `0x01`, byte 1 = `0x02`, byte 2 = `0x03`, byte 3 = `0x04`), o *push* para a memória é feito do byte 0 ao byte 3, na ordem em que aparecem — resultando em `n` armazenado em memória exatamente como `0x01  0x02  0x03  0x04`.
 
     ??? note "Imagem de referência (passo a passo do push em big-endian)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%209.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%209.webp)
 
 - **Little-endian**: o byte menos significativo é armazenado/transmitido primeiro. É o formato predominante nas arquiteturas x86, base da maioria dos PCs modernos.
 
     Exemplo: para o mesmo valor `n = 0x01020304`, o *push* para a memória é feito do byte 3 ao byte 0 (ordem invertida) — resultando em `n` armazenado em memória como `0x04  0x03  0x02  0x01`.
 
     ??? note "Imagem de referência (passo a passo do push em little-endian, comparado ao big-endian)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2010.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2010.webp)
 
 Para contornar essa ambiguidade, costuma-se incluir uma identificação de arquitetura diretamente na mensagem.
 
@@ -181,7 +181,7 @@ RPC é a execução de um procedimento em um espaço de endereço **diferente** 
 **Stubs**: componentes que facilitam a comunicação entre cliente e servidor. Um stub fica no lado do **cliente**, atuando como um proxy para o objeto remoto, e é responsável por empacotar as chamadas de método e enviar os dados pela rede — cuidando de transparência de acesso, tratamento local de algumas exceções, *marshalling* e *unmarshalling*.
 
 ??? note "Imagem de referência (stub do cliente e do servidor ligados pela rede)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2011.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2011.webp)
 
 **Skeleton**: fica no lado do **servidor**, recebendo a chamada do stub, desempacotando os dados, invocando o método real no objeto servidor e devolvendo o resultado. Stubs e skeletons juntos simplificam a comunicação, abstraindo detalhes como serialização de dados e comunicação em rede.
 
@@ -200,7 +200,7 @@ RPC é a execução de um procedimento em um espaço de endereço **diferente** 
 11. O stub do cliente **passa o resultado para o cliente**.
 
 ??? note "Imagem de referência (diagrama numerado da chamada RPC cliente ↔ servidor)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2012.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2012.webp)
 
 O módulo de comunicação usa um protocolo *request-reply* para a troca de mensagens entre cliente e servidor. A mensagem de aplicação (ex: `res = srv.Soma(a, b)`) é encapsulada nesse protocolo através de operações específicas:
 
@@ -209,7 +209,7 @@ O módulo de comunicação usa um protocolo *request-reply* para a troca de mens
 - **`SendReply`**: do lado do servidor, depois de executar a operação (`res = Soma(a,b)`), envia a mensagem de reply de volta ao cliente.
 
 ??? note "Imagem de referência (operações DoOperation / GetRequest / SendReply do protocolo request-reply)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2013.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2013.webp)
 
 **Passagem de parâmetros**: ao chamar `k = add(i, j)`, o fluxo entre as máquinas cliente e servidor é:
 
@@ -221,7 +221,7 @@ O módulo de comunicação usa um protocolo *request-reply* para a troca de mens
 6. O stub do servidor faz a chamada local real a `add`, dentro do processo servidor.
 
 ??? note "Imagem de referência (passagem de parâmetros cliente → servidor, passo a passo)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2014.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2014.webp)
 
 **Ligação (Binding)**: o mecanismo de RPC possui um *binder* para resolução de nomes, permitindo ligação dinâmica (de nome para endereço, em tempo de execução) e transparência de localização.
 
@@ -232,7 +232,7 @@ O módulo de comunicação usa um protocolo *request-reply* para a troca de mens
 Exemplo clássico em pseudo-Java: uma classe `HelloWorld` com um método local `sayHello()` que imprime `"Hello World!"`. No modelo RMI, o servidor registra o objeto remoto (`Naming.rebind("hello", this)`), e o cliente obtém uma referência remota a esse objeto (`Naming.lookup("rmi://hostB/Hello")`) e chama `hello_server.sayHello()` como se fosse uma chamada local — mas a chamada de fato atravessa a rede até o objeto remoto no servidor. É importante lembrar, aqui, das transparências de **localização** e de **acesso** (vistas no início do capítulo): o cliente não precisa saber onde o objeto está, nem que a chamada é remota.
 
 ??? note "Imagem de referência (exemplo de código RMI: classe local, servidor e cliente)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2015.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2015.webp)
 
 ### Middleware
 
@@ -246,7 +246,7 @@ Exemplo clássico em pseudo-Java: uma classe `HelloWorld` com um método local `
     Hoje em dia, os Sistemas Operacionais de Rede (SORs) estão sendo ressignificados/reconceituados para dar suporte à programação de redes — exemplos citados: **NOX**, **Onix** e **ONOS**.
 
 ??? note "Imagem de referência (três arquiteturas: SO distribuído, SO de rede, middleware)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2016.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2016.webp)
 
 Os principais tipos de middleware são:
 
@@ -254,12 +254,12 @@ Os principais tipos de middleware são:
 - **Message-Oriented Middleware (MOM)**: comunicação baseada em troca de mensagens, nos paradigmas de *publish-subscribe* — onde publicadores enviam eventos (`publish(e1)`, `publish(e2)`, `advertise(t1)`) para o sistema, e assinantes recebem o que lhes interessa (`subscribe(t1)`, `subscribe(t2)`, `notify(e1)`):
 
     ??? note "Imagem de referência (sistema publish-subscribe)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2017.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2017.webp)
 
     ou de fila de mensagens — onde produtores enviam (`Send`) mensagens para filas, e consumidores as recebem (`Receive`), consultam (`Poll`) ou são notificados (`Notify`):
 
     ??? note "Imagem de referência (sistema de fila de mensagens)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2018.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2018.webp)
 
 - **Object-Oriented Middleware (OOM)**: fornece referências para objetos-servidores, tarefas e serviços. Dois exemplos clássicos:
     - **DCOM** (*Distributed Component Object Model*): tecnologia proprietária da Microsoft para comunicação entre componentes de software distribuídos em rede.
@@ -282,7 +282,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
 - O Núcleo do ORB se conecta a um **Repositório de Interfaces** (metadados das interfaces IDL) e a um **Repositório de Implementações** (informações sobre os objetos-servidor em execução).
 
 ??? note "Imagem de referência (arquitetura do ORB: DII, stubs, esqueletos, POA e repositórios)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2019.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2019.webp)
 
 **Etapas de um sistema CORBA:**
 
@@ -296,7 +296,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
     O cliente envia um `número` ao servidor, que responde com a string `Hello <número>`. O exemplo está estruturado em três partes: (1) interface CORBA em IDL, (2) servidor em C++ implementando a lógica `Hello <número>`, (3) cliente em C++ enviando o número e recebendo a resposta.
 
     ??? note "Imagem de referência (diagrama cliente/servidor do exemplo)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2020.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2020.webp)
 
     **Servidor em C++** (implementando a lógica `Hello<número>`):
 
@@ -312,7 +312,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
         ```
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2021.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2021.webp)
 
     - Inclusões e namespace — `hello.hh` é gerado pelo compilador IDL (`omniidl -bcxx hello.idl`) e define a interface `Hello` que o servidor implementará:
 
@@ -323,7 +323,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
         ```
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2022.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2022.webp)
 
     - Implementação da interface — a classe `Hello_impl` herda de `POA_Hello` (gerada a partir do IDL) e implementa o método `sayHello`, que recebe um número inteiro e retorna a string `"Hello <número>"`:
 
@@ -339,7 +339,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
         ```
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2023.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2023.webp)
 
     - Inicialização do ORB e POA — inicializa o ORB, obtém referência ao `RootPOA` (responsável por gerenciar objetos CORBA no servidor), e o `POAManager` controla o ciclo de vida do objeto:
 
@@ -351,7 +351,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
         ```
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2024.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2024.webp)
 
     - Registro do objeto — cria uma instância de `Hello_impl`, registra-a no POA, e obtém a referência CORBA para esse objeto:
 
@@ -362,7 +362,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
         ```
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2025.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2025.webp)
 
     - Escrita da referência em arquivo — converte a referência do objeto em uma **IOR** (*Interoperable Object Reference*, string de identificação CORBA) e a salva em `hello.ior`, que será lida pelo cliente:
 
@@ -376,7 +376,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
         ```
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2026.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2026.webp)
 
     - Execução do servidor — ativa o `POAManager` e entra no loop de execução do ORB, aguardando chamadas de clientes:
 
@@ -386,7 +386,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
         ```
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2027.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2027.webp)
 
     - Tratamento de exceções — captura exceções CORBA:
 
@@ -398,12 +398,12 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
         ```
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2028.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2028.webp)
 
     - Resumo — o código implementa um servidor CORBA em C++ (usando o omniORB) que registra a interface `Hello`, escreve sua referência em `hello.ior` e aguarda chamadas de clientes. O cliente, ao usar esse arquivo, pode chamar `sayHello(n)` e receber a resposta `"Hello n"`.
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2029.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2029.webp)
 
     - Código completo do servidor:
 
@@ -457,7 +457,7 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
         ```
 
         ??? note "Imagem de referência"
-            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2030.png)
+            ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2030.webp)
 
     **Cliente em C++** (enviando o número e recebendo a resposta):
 
@@ -522,9 +522,9 @@ A arquitetura completa conecta o **Cliente** e o **Objeto (Servant)** ao núcleo
     O cliente lê a referência do servidor (arquivo `hello.ior`), chama o método remoto `sayHello(n)` passando o número fornecido como parâmetro, e exibe a resposta "Hello n".
 
     ??? note "Imagem de referência (código completo do cliente)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2031.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2031.webp)
 
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2032.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2032.webp)
 
     **Fluxo de uso:**
 
@@ -583,21 +583,21 @@ São métodos para localizar entidades que não usam uma estrutura hierárquica.
     Um computador transmite a pergunta "qual endereço MAC corresponde ao IP 141.23.56.23?", e apenas o computador com esse IP responde. A requisição (*request*) é enviada em broadcast para todos os sistemas da rede local; apenas o sistema com o IP perguntado responde (*reply*) em unicast, informando seu endereço físico (ex: `A4:6E:F4:59:83:AB`).
 
     ??? note "Imagem de referência (ARP request broadcast / reply unicast)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2033.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2033.webp)
 
 O broadcasting é ineficiente e não escala para redes grandes.
 
 **Ponteiros de encaminhamento (*Forwarding Pointers*)**: quando uma entidade (ex: um objeto) se move, ela deixa um "rastro" (um ponteiro) em sua localização antiga, apontando para a nova. Esse rastro forma um "histórico de mudanças" — cada vez que a entidade se move (posições 0, 1, 2, 3, 4...), um novo ponteiro liga a localização anterior à nova.
 
 ??? note "Imagem de referência (cadeia de ponteiros de encaminhamento após sucessivas mudanças)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2034.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2034.webp)
 
 A limitação é que as cadeias de ponteiros podem ficar longas (aumentando a latência), e se um ponteiro quebrar, a entidade é perdida.
 
 **Abordagem "Home-based" (baseada em residência)**: usada no Mobile IP. Cada entidade móvel tem um endereço "home" fixo; quando ela se move para uma rede visitante, registra seu novo endereço temporário (*care-of address*) junto a um "agente home" em sua rede de origem. Toda comunicação destinada à entidade é primeiro enviada para seu endereço home, e então encaminhada pelo agente home.
 
 ??? note "Imagem de referência (endereço home fixo e trajetória de movimentação da entidade)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2035.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2035.webp)
 
 A limitação é o aumento de latência, pois todo pacote faz um "triângulo" (remetente → home → destino).
 
@@ -609,7 +609,7 @@ A limitação é o aumento de latência, pois todo pacote faz um "triângulo" (r
     No exemplo da imagem: para resolver $k = 12$ a partir do nó 28, a finger table do nó 28 indica que o próximo salto é o nó 4 (pois $12 > 28$ "dá a volta" no anel, mas pela tabela o salto mais próximo sem passar é esse); o processo então continua a partir do nó 4 até alcançar o nó responsável. Já para resolver $k = 26$ a partir do nó 1, a busca segue saltando por nós sucessivamente mais próximos (18, 20, 21) até que o nó 21 reconheça que $21 < 26 < 28$ e encaminhe para o nó 28 — que então se torna responsável por $k = 26$.
 
     ??? note "Imagem de referência (anel Chord com finger tables e exemplo de resolução de chaves)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2036.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2036.webp)
 
 #### Nomeação Hierárquica
 
@@ -629,36 +629,36 @@ A interface `NamingContext` (como no CORBA Naming Service) define as operações
 - `resolve`: recupera um objeto através de um nome em um determinado contexto.
 
 ??? note "Imagem de referência (conceitos de Páginas Brancas e interface NamingContext)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2037.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2037.webp)
 
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2038.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2038.webp)
 
 Seu funcionamento: um servidor (`Server`) registra um nome associado a sua referência de objeto junto ao `Name Server` (operação `re/bind(name, obj_ref)`, passo 1), que mantém internamente uma tabela de pares `<name, object>` (passo 2). Quando um cliente (`Client`) quer usar esse serviço, ele consulta o `Name Server` pelo nome (`resolve(name)`, passo 3), que busca na tabela (passo 4) e devolve a referência do objeto; com essa referência em mãos, o cliente finalmente invoca o serviço diretamente no servidor (passo 5).
 
 ??? note "Imagem de referência (sequência de registro e resolução de nomes via Name Server)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2039.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2039.webp)
 
 **Navegação (Name Resolution)**: como os espaços de nomes (como o do DNS) são muito grandes, eles são particionados em múltiplos servidores de nomes, e a navegação é o processo de consultar esses servidores para resolver um nome. Existem quatro tipos:
 
 - **Iterativa**: o resultado de uma consulta retorna imediatamente para o cliente — se a consulta falha, o cliente sabe onde procurar em seguida.
 
     ??? note "Imagem de referência (cliente consulta NS1, NS2, NS3 sucessivamente)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2040.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2040.webp)
 
 - **Multicast**: o cliente consulta simultaneamente um grupo de servidores e espera pela primeira resposta.
 
     ??? note "Imagem de referência (cliente consulta NS1, NS2, NS3 em paralelo)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2041.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2041.webp)
 
 - **Não-recursiva controlada por servidor**: o cliente escolhe um servidor, que faz a navegação iterativa em seu nome.
 
     ??? note "Imagem de referência (NS1 consulta NS2 e NS3 e responde ao cliente)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2042.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2042.webp)
 
 - **Recursiva controlada por servidor**: servidores recursivamente contatam outros servidores, até o nome ser resolvido.
 
     ??? note "Imagem de referência (NS1 encaminha para NS2, que encaminha para NS3)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2043.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2043.webp)
 
 ### Tendências
 
@@ -747,7 +747,7 @@ O TCP, por sua vez, é **ponto-a-ponto** (um transmissor, um receptor) e impleme
 **Estrutura do segmento TCP:** o cabeçalho tem 32 bits de largura e contém, nesta ordem: porta origem + porta destino; número de sequência; número de reconhecimento; tamanho do cabeçalho + bits não usados + as flags **U**RG/**A**CK/**P**SH/**R**ST/**S**YN/**F**IN + janela de recepção; checksum + dados urgentes; opções (tamanho variável); e por fim os dados de aplicação (tamanho variável). É uma estrutura bem mais rica que o segmento UDP (que tem apenas porta origem/destino, tamanho e checksum antes dos dados).
 
 ??? note "Imagem de referência (campos do cabeçalho TCP, em comparação ao UDP)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2044.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2044.webp)
 
 - **Números de sequência (Seq)**: contados em bytes; referem-se ao número do primeiro byte de dados do segmento.
 - **Números de reconhecimento (ACK)**: o número do próximo byte que o receptor espera receber. O TCP usa ACKs cumulativos — um ACK para o byte 80 confirma que todos os bytes até o 79 foram recebidos.
@@ -769,7 +769,7 @@ O TCP, por sua vez, é **ponto-a-ponto** (um transmissor, um receptor) e impleme
 5. O servidor recebe o ACK e fecha a conexão; o cliente fecha após o timeout.
 
 ??? note "Imagem de referência (diagrama de tempo FIN/ACK/FIN/ACK)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2045.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2045.webp)
 
 #### Controle de Fluxo vs. Controle de Congestionamento
 
@@ -785,7 +785,7 @@ O TCP, por sua vez, é **ponto-a-ponto** (um transmissor, um receptor) e impleme
     Esse comportamento cria o característico gráfico de "dente de serra": a taxa de envio sobe linearmente (additive increase) até uma perda ser detectada, quando cai pela metade (multiplicative decrease), repetindo o ciclo — sondando continuamente por mais banda disponível.
 
     ??? note "Imagem de referência (gráfico dente de serra da taxa de envio do TCP)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2046.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2046.webp)
 
 A **janela de congestionamento** (`CongWin`) é a variável que o TCP usa para limitar sua taxa de envio, aproximadamente $\text{CongWin}/\text{RTT}$.
 
@@ -837,9 +837,9 @@ O **endereçamento "class-full"** era um sistema antigo que dividia os IPs em Cl
     | 223.1.3 | — | 1 | 223.1.3.27 |
 
     ??? note "Imagem de referência (topologia e tabelas de roteamento do Host A e do roteador)"
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2047.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2047.webp)
 
-        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2048.png)
+        ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2048.webp)
 
     O Host A (`223.1.1.1`) quer enviar um datagrama para o Host E (`223.1.2.2`):
 
@@ -883,7 +883,7 @@ Controla a comunicação na rede local, convertendo pacotes em **quadros** (*fra
 O processo de envio de dados envolve o **encapsulamento**: cada camada adiciona seu próprio cabeçalho (*header*) ao passar os dados para a camada abaixo.
 
 ??? note "Imagem de referência (pilha de camadas de origem e destino, com encapsulamento de M e H_t)"
-    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2049.png)
+    ![image.png](../../assets/faculdade/periodo5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/image%2049.webp)
 
 1. A camada de **Aplicação** cria uma mensagem $M$.
 2. A camada de **Transporte** recebe $M$ e adiciona seu cabeçalho $H_t$ — a unidade resultante é o **Segmento** ($H_t \mid M$).

@@ -5,7 +5,7 @@
 Antes de falar de funções, limites e derivadas, vale revisar a notação de conjuntos que aparece o tempo todo em Cálculo. A figura abaixo mostra os conjuntos numéricos clássicos (naturais, inteiros, racionais, irracionais e reais) e como eles se encaixam uns dentro dos outros.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231025211330.png)
+    ![](../../assets/faculdade/periodo1/20231025211330.webp)
 
 ### Símbolos usuais
 
@@ -28,7 +28,7 @@ Antes de falar de funções, limites e derivadas, vale revisar a notação de co
 A figura seguinte ilustra visualmente essas operações com diagramas de Venn.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231025211709.png)
+    ![](../../assets/faculdade/periodo1/20231025211709.webp)
 
 ## Expressões Numéricas
 
@@ -90,7 +90,7 @@ N = 6:  1  6  15 20 15  6  1
 Esses coeficientes são exatamente os números $\binom{n}{k}$ do **Binômio de Newton**, a fórmula geral para expandir $(x+y)^n$:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231025215905.png)
+    ![](../../assets/faculdade/periodo1/20231025215905.webp)
 
 $$\binom{n}{k} = \frac{n!}{(n-k)!\,k!}$$
 
@@ -117,7 +117,7 @@ $$p(x) \in \mathbb{R}[x] \iff p(x) = a_0x^0 + a_1x + a_2x^2 + \dots + a_nx^n$$
 !!! example "Exemplo"
     $p(x) = x^4 + x^3 + 3x^2 + 0x + 0$ tem coeficientes $(1,1,3,0,0)$, representados abaixo:
 
-    ![](../../assets/faculdade/periodo1/20231028145513.png)
+    ![](../../assets/faculdade/periodo1/20231028145513.webp)
 
 ### Grau do polinômio
 
@@ -159,7 +159,7 @@ onde $d(x)$ é o divisor, $q(x)$ é o quociente e $r(x)$ é o resto.
 !!! example "Exemplo"
     Dividindo $p(x) = 2x^4 - 3x^2 + x - 2$ por $d(x) = x^2 - x + 1$:
 
-    ![](../../assets/faculdade/periodo1/20231028154124.png)
+    ![](../../assets/faculdade/periodo1/20231028154124.webp)
 
     Resultado: $q(x) = 2x^2 + 2x - 3$ e $r(x) = -4x + 1$.
 
@@ -172,7 +172,7 @@ Sejam $p(x) \in \mathbb{R}[x]$ um polinômio não nulo e $a \in \mathbb{R}$. Diz
 
     Dividindo $p(x) = x^4 - 4x^2 + 2x + 1$ por $d(x) = x - 1$:
 
-    ![](../../assets/faculdade/periodo1/20231028155701.png)
+    ![](../../assets/faculdade/periodo1/20231028155701.webp)
 
     O resto é $r(x) = 0$ e o quociente é $q(x) = x^3+x^2-3x-1$, logo $p(x) = (x^3+x^2-3x-1)(x-1)$ — confirmando que $x-1$ é fator de $p(x)$.
 
@@ -201,15 +201,15 @@ O dispositivo de Briot-Ruffini é um algoritmo prático para dividir um polinôm
 !!! example "Exemplo: dividir $p(x) = 3x^3+2x^2+x+5$ por $d(x)=x+1$"
     **1.** Desenhamos dois segmentos de reta, um horizontal e outro vertical:
 
-    ![](../../assets/faculdade/periodo1/20231028163500.png)
+    ![](../../assets/faculdade/periodo1/20231028163500.webp)
 
     **2.** Colocamos os coeficientes de $p(x)$ acima do segmento horizontal, à direita do vertical, repetindo o primeiro coeficiente na linha de baixo. À esquerda do vertical colocamos a raiz do binômio (igualando o divisor a zero: $x+1=0 \Rightarrow x=-1$):
 
-    ![](../../assets/faculdade/periodo1/20231028163514.png)
+    ![](../../assets/faculdade/periodo1/20231028163514.webp)
 
     **3.** Multiplicamos a raiz pelo coeficiente mais recente da linha de baixo, somamos ao próximo coeficiente de cima, e repetimos até o fim:
 
-    ![](../../assets/faculdade/periodo1/20231028163526.png)
+    ![](../../assets/faculdade/periodo1/20231028163526.webp)
 
     **Lendo o resultado:** na parte inferior, à direita do traço vertical, ficam o quociente e, no último número, o resto. Como $\text{grau}(p)=3$ e $\text{grau}(d)=1$, temos $\text{grau}(q) = 3-1 = 2$, logo $q(x) = 3x^2 - x + 2$ e $r(x) = 3$.
 
@@ -233,12 +233,12 @@ $$(f\circ g)(x) = f(g(x)) \qquad \text{e} \qquad (g\circ f)(x) = g(f(x))$$
 **Função constante.** $f(x) = C$, com $C \in \mathbb{R}$. Seu gráfico é uma reta horizontal:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231104165905.png)
+    ![](../../assets/faculdade/periodo1/20231104165905.webp)
 
 **Função do 1º grau (função afim).** $f(x) = ax+b$, com $a,b \in \mathbb{R}$ e $a \neq 0$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231104170105.png)
+    ![](../../assets/faculdade/periodo1/20231104170105.webp)
 
 O coeficiente $a$ é a inclinação da reta (coeficiente angular), relacionado ao ângulo $\theta$ que a reta forma com o eixo $x$ por $a = \tan(\theta)$.
 
@@ -253,13 +253,13 @@ O coeficiente $a$ é a inclinação da reta (coeficiente angular), relacionado a
 **Função do 2º grau (função quadrática).** $f(x) = ax^2+bx+c$. As raízes são encontradas pela fórmula de Bhaskara. O gráfico é uma parábola:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231104171216.png)
+    ![](../../assets/faculdade/periodo1/20231104171216.webp)
 
 - $a>0 \Rightarrow$ concavidade para cima
 - $a<0 \Rightarrow$ concavidade para baixo
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231104171423.png)
+    ![](../../assets/faculdade/periodo1/20231104171423.webp)
 
 Aqui $\Delta$ (discriminante) determina quantas interseções a parábola tem com o eixo $x$.
 
@@ -295,7 +295,7 @@ Para a divisão, o domínio resultante é $D = D(f)\cap D(g)$ (excluindo onde $g
 $$\left(\frac{f}{g}\right)(x) = \frac{f(x)}{g(x)}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231107234927.png)
+    ![](../../assets/faculdade/periodo1/20231107234927.webp)
 
 ### Composição de funções
 
@@ -308,13 +308,13 @@ O **limite** é a ferramenta central do Cálculo: seu objetivo é determinar o c
 !!! example "Exemplos"
     **$f(x) = x+1$:**
 
-    ![](../../assets/faculdade/periodo1/20231109075923.png)
+    ![](../../assets/faculdade/periodo1/20231109075923.webp)
 
     À medida que $x$ se aproxima de $1$, o valor de $f(x)$ se aproxima de $2$.
 
     **$f(x) = x^3 - 1$:**
 
-    ![](../../assets/faculdade/periodo1/20231109080051.png)
+    ![](../../assets/faculdade/periodo1/20231109080051.webp)
 
     À medida que $x$ se aproxima de $1$, o valor de $f(x)$ se aproxima de $3$.
 
@@ -323,12 +323,12 @@ O **limite** é a ferramenta central do Cálculo: seu objetivo é determinar o c
 Seja $f(x)$ uma função definida perto do ponto $a \in \mathbb{R}$ (mas não necessariamente em $a$). Dizemos que $L \in \mathbb{R}$ é o limite de $f$ quando $x$ tende a $a$ se, tornando $x$ suficientemente próximo de $a$ (mas não igual a $a$), os valores de $f(x)$ ficam tão próximos de $L$ quanto quisermos. O limite de $f$ quando $x \to a$ **não depende** do valor de $f$ no ponto $a$ (ele pode nem existir ali). A notação é:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231109080419.png)
+    ![](../../assets/faculdade/periodo1/20231109080419.webp)
 
 $$\lim_{x\to a} f(x) = L$$
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20231109081612.png)
+    ![](../../assets/faculdade/periodo1/20231109081612.webp)
 
 ### Propriedades dos limites
 
@@ -340,54 +340,54 @@ As propriedades a seguir permitem calcular limites de combinações de funções
 4. $\lim_{x\to a}\left[\dfrac{f(x)}{g(x)}\right] = \dfrac{\lim_{x\to a}f(x)}{\lim_{x\to a}g(x)} = \dfrac{L}{M}$, quando $M\neq0$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231109081720.png)
+    ![](../../assets/faculdade/periodo1/20231109081720.webp)
 
 ??? example "Exemplos de aplicação"
-    ![](../../assets/faculdade/periodo1/20231109082246.png)
-    ![](../../assets/faculdade/periodo1/20231109083228.png)
-    ![](../../assets/faculdade/periodo1/20231109084426.png)
-    ![](../../assets/faculdade/periodo1/20231109084454.png)
-    ![](../../assets/faculdade/periodo1/20231109084741.png)
-    ![](../../assets/faculdade/periodo1/20231109084831.png)
-    ![](../../assets/faculdade/periodo1/20231109090803.png)
+    ![](../../assets/faculdade/periodo1/20231109082246.webp)
+    ![](../../assets/faculdade/periodo1/20231109083228.webp)
+    ![](../../assets/faculdade/periodo1/20231109084426.webp)
+    ![](../../assets/faculdade/periodo1/20231109084454.webp)
+    ![](../../assets/faculdade/periodo1/20231109084741.webp)
+    ![](../../assets/faculdade/periodo1/20231109084831.webp)
+    ![](../../assets/faculdade/periodo1/20231109090803.webp)
 
 ### Limites laterais
 
 Às vezes o comportamento de $f(x)$ é diferente conforme nos aproximamos de $a$ "pela esquerda" (valores menores que $a$) ou "pela direita" (valores maiores que $a$).
 
-**Limite lateral pela esquerda** ![](../../assets/faculdade/periodo1/20231109091448.png)
+**Limite lateral pela esquerda** ![](../../assets/faculdade/periodo1/20231109091448.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231109092100.png)
+    ![](../../assets/faculdade/periodo1/20231109092100.webp)
 
-**Limite lateral pela direita** ![](../../assets/faculdade/periodo1/20231109091740.png)
+**Limite lateral pela direita** ![](../../assets/faculdade/periodo1/20231109091740.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231109092114.png)
+    ![](../../assets/faculdade/periodo1/20231109092114.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20231109094344.png)
+    ![](../../assets/faculdade/periodo1/20231109094344.webp)
 
 Uma função $f$ possui limite em $a$ **se e somente se** o limite lateral pela esquerda é igual ao limite lateral pela direita:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231109091921.png)
+    ![](../../assets/faculdade/periodo1/20231109091921.webp)
 
 $$\lim_{x\to a} f(x) = L \iff \lim_{x\to a^-} f(x) = \lim_{x\to a^+} f(x) = L$$
 
 ### Limites e continuidade
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231207232727.png)
+    ![](../../assets/faculdade/periodo1/20231207232727.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20231207233055.png)
+    ![](../../assets/faculdade/periodo1/20231207233055.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231207233531.png)
+    ![](../../assets/faculdade/periodo1/20231207233531.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231207233618.png)
+    ![](../../assets/faculdade/periodo1/20231207233618.webp)
 
 No item (c) acima, os limites laterais são diferentes, logo não existe o limite naquele ponto; nesses casos, muitas vezes é preciso manipular algebricamente a expressão para conseguir calcular (ou mostrar a inexistência de) um limite.
 
@@ -403,15 +403,15 @@ No item (c) acima, os limites laterais são diferentes, logo não existe o limit
     $$\lim_{x\to1}\sqrt{\frac{x^2-1}{x-1}} = \sqrt{\lim_{x\to1}\frac{x^2-1}{x-1}} = \sqrt2$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231208000706.png)
+    ![](../../assets/faculdade/periodo1/20231208000706.webp)
 
 ### Limites no infinito
 
 Além de analisar o que ocorre quando $x$ se aproxima de um número finito, também interessa saber o que acontece com $f(x)$ quando $x \to +\infty$ ou $x \to -\infty$ — este é o comportamento assintótico da função, essencial para esboçar gráficos.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231208002253.png)
-    ![](../../assets/faculdade/periodo1/20231208002230.png)
+    ![](../../assets/faculdade/periodo1/20231208002253.webp)
+    ![](../../assets/faculdade/periodo1/20231208002230.webp)
 
 **Propriedades.**
 
@@ -421,12 +421,12 @@ Além de analisar o que ocorre quando $x$ se aproxima de um número finito, tamb
 - Se $\lim_{x\to+\infty}f(x)=+\infty$ e $\lim_{x\to+\infty}g(x)=0$, então $\lim_{x\to+\infty}[f(x)\cdot g(x)]$ é **indeterminado** ($\infty\cdot0$).
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231208002351.png)
+    ![](../../assets/faculdade/periodo1/20231208002351.webp)
 
 ## O problema da reta tangente
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231119123753.png)
+    ![](../../assets/faculdade/periodo1/20231119123753.webp)
 
 A derivada nasce de um problema geométrico: como encontrar a equação da reta que toca o gráfico de uma função em um único ponto, sem cruzá-lo — a **reta tangente**.
 
@@ -437,69 +437,69 @@ A derivada nasce de um problema geométrico: como encontrar a equação da reta 
 
     $$y = m(x-1) + 3$$
 
-    ![](../../assets/faculdade/periodo1/20231119125250.png)
+    ![](../../assets/faculdade/periodo1/20231119125250.webp)
 
-    ![](../../assets/faculdade/periodo1/20231119125427.png)
+    ![](../../assets/faculdade/periodo1/20231119125427.webp)
 
     Se $\Delta = 0$ ao substituir a reta na parábola, a reta toca o gráfico em um único ponto — exatamente a condição que caracteriza a tangência.
 
 !!! example "Exemplo: reta tangente a $f(x)=x^3$ em $P=(1,1)$"
     Equação da reta por $P(1,1)$: $y = m(x-1)+1$.
 
-    ![](../../assets/faculdade/periodo1/20231119131158.png)
+    ![](../../assets/faculdade/periodo1/20231119131158.webp)
 
     **Outra forma de resolver**, usando diretamente $m = \dfrac{y-y_0}{x-x_0}$:
 
-    ![](../../assets/faculdade/periodo1/20231120002246.png)
+    ![](../../assets/faculdade/periodo1/20231120002246.webp)
 
 !!! example "Exemplo: reta tangente a $f(x)=x^2-3x$ em $P=(1,-2)$"
     Equação da reta: $y+2 = m(x-1)$.
 
-    ![](../../assets/faculdade/periodo1/20231120002301.png)
+    ![](../../assets/faculdade/periodo1/20231120002301.webp)
 
 ### A reta tangente como limite de retas secantes
 
 A ideia mais poderosa (e que generaliza para qualquer função) é pensar a reta tangente como o **limite** de retas secantes: traçamos uma reta ligando o ponto de tangência a outro ponto próximo do gráfico, e fazemos esse segundo ponto se aproximar cada vez mais do primeiro.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231120002602.png)
+    ![](../../assets/faculdade/periodo1/20231120002602.webp)
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231120002809.png)
+    ![](../../assets/faculdade/periodo1/20231120002809.webp)
 
     **Reta tangente a $f(x)=x^3$ em $P=(1,1)$:**
 
-    ![](../../assets/faculdade/periodo1/20231120003429.png)
+    ![](../../assets/faculdade/periodo1/20231120003429.webp)
 
     **Reta tangente a $f(x)=x^3-4x$ em $P=(1,-2)$:**
 
-    ![](../../assets/faculdade/periodo1/20231120004010.png)
+    ![](../../assets/faculdade/periodo1/20231120004010.webp)
 
 ### Derivada
 
 **Definição.** A derivada de $f$ no ponto $x_0$ é o coeficiente angular $m$ dessa reta tangente, obtido como o limite das inclinações das retas secantes quando o incremento $h$ tende a $0$ (conceito de derivada "pela direita"):
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231120101615.png)
+    ![](../../assets/faculdade/periodo1/20231120101615.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231120004257.png)
+    ![](../../assets/faculdade/periodo1/20231120004257.webp)
 
 Ou seja, a derivada é igual ao coeficiente $m$; porém, ela é denotada $f'(x_0)$.
 
 !!! example "Exemplos"
     **Derivada de $f(x)=x^2$ em $x_0=0$:**
 
-    ![](../../assets/faculdade/periodo1/20231120005029.png)
+    ![](../../assets/faculdade/periodo1/20231120005029.webp)
 
     **Derivada de $f(x)=x^4-3x+5$ em $x_0=1$:**
 
-    ![](../../assets/faculdade/periodo1/20231120005141.png)
+    ![](../../assets/faculdade/periodo1/20231120005141.webp)
 
 **Função derivada.** Em vez de calcular a derivada em um ponto fixo, podemos deixar $x_0$ genérico e obter uma nova função $f'(x)$, que associa a cada ponto do domínio a inclinação da reta tangente ali:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231120102041.png)
+    ![](../../assets/faculdade/periodo1/20231120102041.webp)
 
 Aqui também $h$ sempre tende a $0$. É a função derivada $f'(x)$ que fornece a inclinação da reta tangente ao gráfico de $f$ em qualquer ponto.
 
@@ -520,12 +520,12 @@ f) $f(x)=\sqrt{x} \rightsquigarrow f'(x)=\dfrac{1}{2\sqrt{x}}$
 Em qualquer item acima, $f'(1)$ é a inclinação da reta tangente ao gráfico de $f$ no ponto $(1,1)$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231120100850.png)
+    ![](../../assets/faculdade/periodo1/20231120100850.webp)
 
 !!! example "Exemplos"
-    **Item (b):** ![](../../assets/faculdade/periodo1/20231120111005.png)
+    **Item (b):** ![](../../assets/faculdade/periodo1/20231120111005.webp)
 
-    **Item (f):** ![](../../assets/faculdade/periodo1/20231120111055.png)
+    **Item (f):** ![](../../assets/faculdade/periodo1/20231120111055.webp)
 
 ### Regras de derivação
 
@@ -534,13 +534,13 @@ Em qualquer item acima, $f'(1)$ é a inclinação da reta tangente ao gráfico d
 $$f(x) = x^N \quad \Rightarrow \quad f'(x_0) = Nx_0^{N-1}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231120005552.png)
+    ![](../../assets/faculdade/periodo1/20231120005552.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231120005614.png)
-    ![](../../assets/faculdade/periodo1/20231120100005.png)
-    ![](../../assets/faculdade/periodo1/20231120100425.png)
-    ![](../../assets/faculdade/periodo1/20231120100616.png)
+    ![](../../assets/faculdade/periodo1/20231120005614.webp)
+    ![](../../assets/faculdade/periodo1/20231120100005.webp)
+    ![](../../assets/faculdade/periodo1/20231120100425.webp)
+    ![](../../assets/faculdade/periodo1/20231120100616.webp)
 
 **Outras regras.** Sejam $f,g:(a,b)\to\mathbb{R}$ duas funções definidas no intervalo $(a,b)$. Então:
 
@@ -552,18 +552,18 @@ $$f(x) = x^N \quad \Rightarrow \quad f'(x_0) = Nx_0^{N-1}$$
 Também vale lembrar que a derivada de uma constante é sempre $0$: $(c)'=0$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231120204711.png)
-    ![](../../assets/faculdade/periodo1/20231120215854.png)
+    ![](../../assets/faculdade/periodo1/20231120204711.webp)
+    ![](../../assets/faculdade/periodo1/20231120215854.webp)
 
 **Regra da cadeia (ou regra da função composta).** Considere o problema de derivar $y = (x^3+2)^4$:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231120221242.png)
+    ![](../../assets/faculdade/periodo1/20231120221242.webp)
 
 Atribuímos $u = x^3+2$, de modo que $y = u^4$:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231120221531.png)
+    ![](../../assets/faculdade/periodo1/20231120221531.webp)
 
 $$\underbrace{\frac{dy}{du}}_{\text{derivada externa}} \cdot \underbrace{\frac{du}{dx}}_{\text{derivada interna}} = \underbrace{\frac{dy}{dx}}_{\text{derivada total}}$$
 
@@ -575,19 +575,19 @@ Em outras palavras: $y' = f'(u)\cdot u'$.
 !!! example "Exemplos"
     **Derivada de $f(x) = 4x^3-2x+5$:**
 
-    ![](../../assets/faculdade/periodo1/20231120212210.png)
+    ![](../../assets/faculdade/periodo1/20231120212210.webp)
 
     **Derivada de $f(x) = \dfrac{2x-3}{1-x}$:**
 
-    ![](../../assets/faculdade/periodo1/20231120212712.png)
+    ![](../../assets/faculdade/periodo1/20231120212712.webp)
 
     **Derivada de $f(x) = \dfrac{(x^2+1)^5}{x^3+x+1}$:**
 
-    ![](../../assets/faculdade/periodo1/20231120223458.png)
+    ![](../../assets/faculdade/periodo1/20231120223458.webp)
 
     **Derivada de $f(x) = (x^3+2)^{100}$:**
 
-    ![](../../assets/faculdade/periodo1/20231120224401.png)
+    ![](../../assets/faculdade/periodo1/20231120224401.webp)
 
     **Encontre $P$ e $Q$ pertencentes a $g(x) = 2x^3-3x^2-3x$ onde as retas tangentes sejam paralelas a $y=3x-2$:**
 
@@ -597,11 +597,11 @@ Em outras palavras: $y' = f'(u)\cdot u'$.
 
     Resolvendo por Bhaskara:
 
-    ![](../../assets/faculdade/periodo1/20231202172120.png)
+    ![](../../assets/faculdade/periodo1/20231202172120.webp)
 
     Portanto, os pontos $P$ e $Q$ são:
 
-    ![](../../assets/faculdade/periodo1/20231202172138.png)
+    ![](../../assets/faculdade/periodo1/20231202172138.webp)
 
 ## Trigonometria
 
@@ -612,131 +612,131 @@ A trigonometria entra em Cálculo 1 principalmente para derivar e integrar funç
 As relações métricas relacionam os lados (cateto oposto, cateto adjacente e hipotenusa) de um triângulo retângulo entre si (incluindo o Teorema de Pitágoras):
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128110252.png)
+    ![](../../assets/faculdade/periodo1/20231128110252.webp)
 
 Já as relações trigonométricas relacionam esses lados aos ângulos internos do triângulo (seno, cosseno, tangente):
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128110344.png)
+    ![](../../assets/faculdade/periodo1/20231128110344.webp)
 
 ### Arcos notáveis
 
 Os arcos notáveis ($30°$, $45°$ e $60°$, ou $\pi/6$, $\pi/4$ e $\pi/3$ em radianos) têm valores de seno, cosseno e tangente que vale a pena memorizar, pois aparecem o tempo todo:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231215000037.png)
+    ![](../../assets/faculdade/periodo1/20231215000037.webp)
 
 ### Aplicações
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128110641.png)
+    ![](../../assets/faculdade/periodo1/20231128110641.webp)
 
 ### Círculo trigonométrico
 
 O círculo trigonométrico (círculo de raio $1$ centrado na origem) é a ferramenta que generaliza seno e cosseno para qualquer ângulo, não só os de um triângulo retângulo — incluindo ângulos negativos ou maiores que $90°$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128111041.png)
+    ![](../../assets/faculdade/periodo1/20231128111041.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128111114.png)
+    ![](../../assets/faculdade/periodo1/20231128111114.webp)
 
 Por convenção, o 1º quadrante é o superior direito e o 4º quadrante é o inferior direito (seguindo o sentido anti-horário a partir do eixo $x$ positivo).
 
 ### Funções trigonométricas
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231128111256.png)
-    ![](../../assets/faculdade/periodo1/20231128111340.png)
+    ![](../../assets/faculdade/periodo1/20231128111256.webp)
+    ![](../../assets/faculdade/periodo1/20231128111340.webp)
 
 **Gráficos:**
 
 === "Seno"
-    ![](../../assets/faculdade/periodo1/20231128112036.png)
+    ![](../../assets/faculdade/periodo1/20231128112036.webp)
 
 === "Cosseno"
-    ![](../../assets/faculdade/periodo1/20231128112045.png)
+    ![](../../assets/faculdade/periodo1/20231128112045.webp)
 
 === "Tangente"
-    ![](../../assets/faculdade/periodo1/20231128112104.png)
+    ![](../../assets/faculdade/periodo1/20231128112104.webp)
 
 ### Identidades trigonométricas
 
 As identidades trigonométricas são igualdades que valem para todo ângulo (dentro do domínio), fundamentais para simplificar expressões antes de derivar, integrar ou calcular limites trigonométricos:
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231128111509.png)
-    ![](../../assets/faculdade/periodo1/20231128111726.png)
-    ![](../../assets/faculdade/periodo1/20231128111740.png)
-    ![](../../assets/faculdade/periodo1/20231128111935.png)
-    ![](../../assets/faculdade/periodo1/20231212202721.png)
-    ![](../../assets/faculdade/periodo1/20231212202859.png)
-    ![](../../assets/faculdade/periodo1/20231212204039.png)
-    ![](../../assets/faculdade/periodo1/20231212204332.png)
-    ![](../../assets/faculdade/periodo1/20240301140049.png)
+    ![](../../assets/faculdade/periodo1/20231128111509.webp)
+    ![](../../assets/faculdade/periodo1/20231128111726.webp)
+    ![](../../assets/faculdade/periodo1/20231128111740.webp)
+    ![](../../assets/faculdade/periodo1/20231128111935.webp)
+    ![](../../assets/faculdade/periodo1/20231212202721.webp)
+    ![](../../assets/faculdade/periodo1/20231212202859.webp)
+    ![](../../assets/faculdade/periodo1/20231212204039.webp)
+    ![](../../assets/faculdade/periodo1/20231212204332.webp)
+    ![](../../assets/faculdade/periodo1/20240301140049.webp)
 
 ### Teorema do confronto
 
 O Teorema do Confronto (ou *squeeze theorem*) diz que se $g(x) \le f(x) \le h(x)$ perto de $a$, e $\lim_{x\to a} g(x) = \lim_{x\to a} h(x) = L$, então $\lim_{x\to a} f(x) = L$ também — a função $f$ fica "espremida" entre $g$ e $h$ e é forçada a convergir para o mesmo limite. É exatamente essa ideia que permite demonstrar o limite trigonométrico fundamental abaixo.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128202010.png)
+    ![](../../assets/faculdade/periodo1/20231128202010.webp)
 
 ### Limite trigonométrico fundamental
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128202359.png)
+    ![](../../assets/faculdade/periodo1/20231128202359.webp)
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231128205422.png)
+    ![](../../assets/faculdade/periodo1/20231128205422.webp)
 
-    ![](../../assets/faculdade/periodo1/20231128205539.png) — outro limite trigonométrico fundamental.
+    ![](../../assets/faculdade/periodo1/20231128205539.webp) — outro limite trigonométrico fundamental.
 
-    ![](../../assets/faculdade/periodo1/20231213212424.png) — outro limite trigonométrico fundamental.
+    ![](../../assets/faculdade/periodo1/20231213212424.webp) — outro limite trigonométrico fundamental.
 
-    ![](../../assets/faculdade/periodo1/20231128205438.png)
+    ![](../../assets/faculdade/periodo1/20231128205438.webp)
 
-    ![](../../assets/faculdade/periodo1/20231202172611.png)
+    ![](../../assets/faculdade/periodo1/20231202172611.webp)
 
-    ![](../../assets/faculdade/periodo1/20231202172826.png)
+    ![](../../assets/faculdade/periodo1/20231202172826.webp)
 
 ### Derivadas de funções trigonométricas
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128205913.png)
+    ![](../../assets/faculdade/periodo1/20231128205913.webp)
 
 ??? note "Demonstração"
-    ![](../../assets/faculdade/periodo1/20231128210027.png)
+    ![](../../assets/faculdade/periodo1/20231128210027.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128205925.png)
+    ![](../../assets/faculdade/periodo1/20231128205925.webp)
 
 ??? note "Demonstração"
-    ![](../../assets/faculdade/periodo1/20231128205959.png)
+    ![](../../assets/faculdade/periodo1/20231128205959.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128210106.png)
+    ![](../../assets/faculdade/periodo1/20231128210106.webp)
 
 ??? note "Demonstração"
-    ![](../../assets/faculdade/periodo1/20231128210121.png)
+    ![](../../assets/faculdade/periodo1/20231128210121.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128210135.png)
+    ![](../../assets/faculdade/periodo1/20231128210135.webp)
 
 ??? note "Demonstração"
-    ![](../../assets/faculdade/periodo1/20231128210157.png)
+    ![](../../assets/faculdade/periodo1/20231128210157.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128210220.png)
+    ![](../../assets/faculdade/periodo1/20231128210220.webp)
 
 ??? note "Demonstração"
-    ![](../../assets/faculdade/periodo1/20231128210235.png)
+    ![](../../assets/faculdade/periodo1/20231128210235.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128210254.png)
+    ![](../../assets/faculdade/periodo1/20231128210254.webp)
 
 ??? note "Demonstração"
-    ![](../../assets/faculdade/periodo1/20231128210309.png)
+    ![](../../assets/faculdade/periodo1/20231128210309.webp)
 
 **Tabela para decorar:**
 
@@ -750,7 +750,7 @@ O Teorema do Confronto (ou *squeeze theorem*) diz que se $g(x) \le f(x) \le h(x)
 | $\text{cossec}(x)$ | $-\text{cotg}(x)\,\text{cossec}(x)$ |
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128210339.png)
+    ![](../../assets/faculdade/periodo1/20231128210339.webp)
 
 ### Outras derivadas importantes
 
@@ -761,9 +761,9 @@ $$[e^x]' = \lim_{h\to0}\frac{e^{x+h}-e^x}{h} = \lim_{h\to0}\frac{e^xe^h-e^x}{h} 
 $$\boxed{[e^x]' = e^x}$$
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231128212159.png)
-    ![](../../assets/faculdade/periodo1/20231128212102.png)
-    ![](../../assets/faculdade/periodo1/20231128212118.png)
+    ![](../../assets/faculdade/periodo1/20231128212159.webp)
+    ![](../../assets/faculdade/periodo1/20231128212102.webp)
+    ![](../../assets/faculdade/periodo1/20231128212118.webp)
 
 Se $x$ é uma função derivável, então $[e^x]' = x' \cdot e^x$.
 
@@ -772,7 +772,7 @@ Se $x$ é uma função derivável, então $[e^x]' = x' \cdot e^x$.
 $$\boxed{[\ln(x)]' = \frac{1}{x}}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231128213155.png)
+    ![](../../assets/faculdade/periodo1/20231128213155.webp)
 
 Se $x$ é uma função derivável, então $[\ln(x)]' = x' \cdot \dfrac{1}{x}$.
 
@@ -784,45 +784,45 @@ Se $x$ é uma função derivável, então $[\ln(x)]' = x' \cdot \dfrac{1}{x}$.
 $$\boxed{[a^x]' = a^x\ln(a)}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231208150935.png)
+    ![](../../assets/faculdade/periodo1/20231208150935.webp)
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231208151719.png)
+    ![](../../assets/faculdade/periodo1/20231208151719.webp)
 
     Se $x$ é uma função derivável, então $[a^x]' = x' \cdot a^x \cdot \ln(a)$.
 
-    ![](../../assets/faculdade/periodo1/20231208174322.png)
+    ![](../../assets/faculdade/periodo1/20231208174322.webp)
 
 **Derivada de uma função elevada a outra função** (requer derivação logarítmica):
 
 $$\boxed{\left[f(x)^{g(x)}\right]' = f(x)^{g(x)} \cdot \frac{d}{dx}\Big[g(x)\ln\big(f(x)\big)\Big]}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231208151730.png)
+    ![](../../assets/faculdade/periodo1/20231208151730.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20231208154537.png)
+    ![](../../assets/faculdade/periodo1/20231208154537.webp)
 
 **Derivada de logaritmo em base genérica.**
 
 $$\boxed{[\log_a(x)]' = \frac{1}{\ln(a)}\cdot\frac{1}{x}}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231208152121.png)
+    ![](../../assets/faculdade/periodo1/20231208152121.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231208152215.png)
+    ![](../../assets/faculdade/periodo1/20231208152215.webp)
 
 !!! example "Mais exemplos (regra da cadeia com funções trigonométricas e exponenciais)"
     **$z = \sin(x^2)$:**
 
-    ![](../../assets/faculdade/periodo1/20231208145924.png)
+    ![](../../assets/faculdade/periodo1/20231208145924.webp)
 
-    ![](../../assets/faculdade/periodo1/20231208150000.png)
+    ![](../../assets/faculdade/periodo1/20231208150000.webp)
 
-    ![](../../assets/faculdade/periodo1/20231208145837.png)
+    ![](../../assets/faculdade/periodo1/20231208145837.webp)
 
-    ![](../../assets/faculdade/periodo1/20231208145820.png)
+    ![](../../assets/faculdade/periodo1/20231208145820.webp)
 
 ### Derivada da função inversa
 
@@ -849,8 +849,8 @@ $$\left[f^{-1}(x)\right]' = \frac{1}{f'\big(f^{-1}(x)\big)}$$
     (confirmando, por este caminho alternativo, o resultado já visto acima.)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231208173159.png)
-    ![](../../assets/faculdade/periodo1/20231208173417.png)
+    ![](../../assets/faculdade/periodo1/20231208173159.webp)
+    ![](../../assets/faculdade/periodo1/20231208173417.webp)
 
 **Derivadas das funções trigonométricas inversas:**
 
@@ -858,85 +858,85 @@ $$\left[f^{-1}(x)\right]' = \frac{1}{f'\big(f^{-1}(x)\big)}$$
     $$[\text{arcsen}(x)]' = \frac{1}{\sqrt{1-x^2}}$$
 
     ??? note "Fotos do quadro"
-        ![](../../assets/faculdade/periodo1/20231208174513.png)
-        ![](../../assets/faculdade/periodo1/20231208174528.png)
+        ![](../../assets/faculdade/periodo1/20231208174513.webp)
+        ![](../../assets/faculdade/periodo1/20231208174528.webp)
 
-    Gráfico: ![](../../assets/faculdade/periodo1/20231208174620.png)
+    Gráfico: ![](../../assets/faculdade/periodo1/20231208174620.webp)
 
 === "Arccos (inversa do cosseno)"
     $$[\arccos(x)]' = -\frac{1}{\sqrt{1-x^2}}$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231208180440.png)
+        ![](../../assets/faculdade/periodo1/20231208180440.webp)
 
-    Gráfico: ![](../../assets/faculdade/periodo1/20231208191732.png)
+    Gráfico: ![](../../assets/faculdade/periodo1/20231208191732.webp)
 
 === "Arctg (inversa da tangente)"
     $$[\text{arctg}(x)]' = \frac{1}{1+x^2}$$
 
     ??? note "Fotos do quadro"
-        ![](../../assets/faculdade/periodo1/20231208180144.png)
-        ![](../../assets/faculdade/periodo1/20231208180203.png)
+        ![](../../assets/faculdade/periodo1/20231208180144.webp)
+        ![](../../assets/faculdade/periodo1/20231208180203.webp)
 
-    Gráfico: ![](../../assets/faculdade/periodo1/20231208180229.png)
+    Gráfico: ![](../../assets/faculdade/periodo1/20231208180229.webp)
 
 === "Arccot"
     $$[\text{arccot}(x)]' = -\frac{1}{1+x^2}$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231208192913.png)
+        ![](../../assets/faculdade/periodo1/20231208192913.webp)
 
 === "Arcsec (inversa da secante)"
     $$[\text{arcsec}(x)]' = \frac{1}{x\sqrt{x^2-1}}$$
 
     ??? note "Fotos do quadro"
-        ![](../../assets/faculdade/periodo1/20231208192208.png)
-        ![](../../assets/faculdade/periodo1/20231208192304.png)
+        ![](../../assets/faculdade/periodo1/20231208192208.webp)
+        ![](../../assets/faculdade/periodo1/20231208192304.webp)
 
 === "Arccossec (inversa da cossecante)"
     $$[\text{arccossec}(x)]' = -\frac{1}{x\sqrt{x^2-1}}$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231208194927.png)
+        ![](../../assets/faculdade/periodo1/20231208194927.webp)
 
 ### Derivação implícita
 
 Quando uma relação entre $x$ e $y$ não está escrita explicitamente como $y=f(x)$ (por exemplo, uma circunferência $x^2+y^2=r^2$), ainda é possível derivar ambos os lados em relação a $x$, tratando $y$ como função de $x$ e aplicando a regra da cadeia sempre que $y$ aparecer.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231209071403.png)
-    ![](../../assets/faculdade/periodo1/20231209071559.png)
-    ![](../../assets/faculdade/periodo1/20231209071817.png)
-    ![](../../assets/faculdade/periodo1/20231209074358.png)
+    ![](../../assets/faculdade/periodo1/20231209071403.webp)
+    ![](../../assets/faculdade/periodo1/20231209071559.webp)
+    ![](../../assets/faculdade/periodo1/20231209071817.webp)
+    ![](../../assets/faculdade/periodo1/20231209074358.webp)
 
 !!! tip "Observações gerais sobre derivação"
     - Ao usar a regra da cadeia, preste atenção não só nas fórmulas, mas na lógica: separe a derivada em "função" e "coeficiente/interior", pois a regra da cadeia é sempre "derivada de fora vezes derivada de dentro". Por isso, a derivada de uma função composta é sempre a derivada da função externa multiplicada pela derivada do seu argumento interno.
     - Uma função é **duas vezes diferenciável** se tanto ela quanto sua derivada são diferenciáveis. Se uma função é diferenciável em um ponto, sua derivada existe ali.
     - Conjugação de raiz cúbica (a lógica se estende a raízes de outros índices) é útil para calcular certos limites e derivadas que envolvem $\sqrt[3]{\cdot}$:
 
-    ![](../../assets/faculdade/periodo1/20231212220444.png)
+    ![](../../assets/faculdade/periodo1/20231212220444.webp)
 
 ## Teorema do Valor Intermediário (ou Teorema de Bolzano)
 
 Este é uma propriedade das **funções contínuas**: se $f$ é contínua em $[a,b]$ e $N$ é um valor entre $f(a)$ e $f(b)$, então existe pelo menos um $c \in [a,b]$ tal que $f(c) = N$. Intuitivamente, uma função contínua não pode "saltar" de um valor a outro sem passar por todos os valores intermediários.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240102211619.png)
+    ![](../../assets/faculdade/periodo1/20240102211619.webp)
 
 Toda função polinomial é contínua em $\mathbb{R}$. Uma consequência prática muito usada: para provar que uma função possui uma raiz em um intervalo, basta encontrar um ponto onde $f(x)$ é positivo e outro onde $f(x)$ é negativo — pelo TVI, deve existir uma raiz entre eles.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240102212449.png)
+    ![](../../assets/faculdade/periodo1/20240102212449.webp)
 
 ## Teorema do Valor Extremo (ou Teorema de Weierstrass)
 
 O Teorema do Valor Extremo garante que **toda função contínua em um intervalo fechado $[a,b]$ atinge um valor máximo absoluto e um valor mínimo absoluto** nesse intervalo (não necessariamente nas extremidades).
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240102213144.png)
+    ![](../../assets/faculdade/periodo1/20240102213144.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240102214612.png)
+    ![](../../assets/faculdade/periodo1/20240102214612.webp)
 
 Para entender esse teorema, é importante diferenciar extremos absolutos de extremos locais:
 
@@ -947,7 +947,7 @@ Para entender esse teorema, é importante diferenciar extremos absolutos de extr
     Todo extremo absoluto é também um extremo local, mas o contrário não é verdade: nem todo extremo local é absoluto.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240102213233.png)
+    ![](../../assets/faculdade/periodo1/20240102213233.webp)
 
 **Ponto crítico.** É um ponto $x$ no domínio de $f$ em que $f'(x) = 0$ ou $f'(x)$ não existe. Candidatos a extremos absolutos estão sempre entre os pontos críticos e as extremidades do domínio.
 
@@ -955,19 +955,19 @@ Para entender esse teorema, é importante diferenciar extremos absolutos de extr
 - Quando $f'(x)$ não existe em um ponto, isso costuma indicar uma **descontinuidade** ou um "bico" no gráfico.
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240102224143.png)
+    ![](../../assets/faculdade/periodo1/20240102224143.webp)
 
-    ![](../../assets/faculdade/periodo1/20240102230321.png)
+    ![](../../assets/faculdade/periodo1/20240102230321.webp)
 
     Logo, para $x = 3/2$ temos o valor mínimo de $1$, e para $x=1$ e $x=2$ temos o valor máximo de $2$.
 
-    ![](../../assets/faculdade/periodo1/20240102230029.png)
+    ![](../../assets/faculdade/periodo1/20240102230029.webp)
 
-    ![](../../assets/faculdade/periodo1/20240102231121.png)
+    ![](../../assets/faculdade/periodo1/20240102231121.webp)
 
-    ![](../../assets/faculdade/periodo1/20240102231818.png)
+    ![](../../assets/faculdade/periodo1/20240102231818.webp)
 
-    ![](../../assets/faculdade/periodo1/20240102232359.png)
+    ![](../../assets/faculdade/periodo1/20240102232359.webp)
 
 ## Teorema do Valor Médio
 
@@ -976,7 +976,7 @@ Para entender esse teorema, é importante diferenciar extremos absolutos de extr
 O Teorema de Rolle é um caso particular (e serve de base para demonstrar) o Teorema do Valor Médio: se $f$ é contínua em $[a,b]$, derivável em $(a,b)$ e $f(a)=f(b)$, então existe $c \in (a,b)$ tal que $f'(c) = 0$ — ou seja, em algum ponto entre $a$ e $b$ a função tem tangente horizontal.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240102233949.png)
+    ![](../../assets/faculdade/periodo1/20240102233949.webp)
 
 ### Teorema do Valor Médio
 
@@ -987,25 +987,25 @@ $$f'(c) = \frac{f(b)-f(a)}{b-a}$$
 Ou seja, existe um ponto onde a inclinação da reta tangente é igual à inclinação da reta secante que liga $(a,f(a))$ a $(b,f(b))$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240102234918.png)
+    ![](../../assets/faculdade/periodo1/20240102234918.webp)
 
 **Representação geométrica do teorema:**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240102235305.png)
+    ![](../../assets/faculdade/periodo1/20240102235305.webp)
 
 **Consequências:**
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240103000329.png)
-    ![](../../assets/faculdade/periodo1/20240103000337.png)
+    ![](../../assets/faculdade/periodo1/20240103000329.webp)
+    ![](../../assets/faculdade/periodo1/20240103000337.webp)
 
 !!! example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240103001047.png)
+    ![](../../assets/faculdade/periodo1/20240103001047.webp)
 
     Como $f(x)$ é uma função polinomial, ela é contínua; além disso, é derivável no intervalo $[1,3]$. Logo, as condições do Teorema do Valor Médio estão atendidas.
 
-    ![](../../assets/faculdade/periodo1/20240103002225.png)
+    ![](../../assets/faculdade/periodo1/20240103002225.webp)
 
 ## Sinal da 1ª derivada
 
@@ -1014,82 +1014,82 @@ O sinal de $f'(x)$ indica se a função está crescendo ou decrescendo: se $f'(x
 **Condições:**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240103110647.png)
+    ![](../../assets/faculdade/periodo1/20240103110647.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240103112706.png)
+    ![](../../assets/faculdade/periodo1/20240103112706.webp)
 
 !!! example "Exemplo: onde $f(x) = 3x^4-4x^3-12x^2+5$ é crescente e onde é decrescente"
-    ![](../../assets/faculdade/periodo1/20240103112436.png)
+    ![](../../assets/faculdade/periodo1/20240103112436.webp)
 
     **Gráfico:**
 
-    ![](../../assets/faculdade/periodo1/20240103112456.png)
+    ![](../../assets/faculdade/periodo1/20240103112456.webp)
 
     Pelo gráfico, fica fácil perceber que $f(x)$ possui vários pontos críticos, configurando máximos ou mínimos locais — ou seja, pode existir mais de um "$c$" ao longo do domínio da função.
 
 **Teste da primeira derivada** (critério para classificar pontos críticos em máximos ou mínimos locais a partir da troca de sinal de $f'$):
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240103112754.png)
+    ![](../../assets/faculdade/periodo1/20240103112754.webp)
 
 Em outras palavras:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240103113029.png)
+    ![](../../assets/faculdade/periodo1/20240103113029.webp)
 
 **Gráficos:**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240103112623.png)
+    ![](../../assets/faculdade/periodo1/20240103112623.webp)
 
 ## Sinal da 2ª derivada
 
 A segunda derivada, $f''(x)$, descreve a **concavidade** do gráfico: $f''(x) > 0$ indica concavidade para cima, $f''(x) < 0$ indica concavidade para baixo.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240103114050.png)
+    ![](../../assets/faculdade/periodo1/20240103114050.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240103121906.png)
+    ![](../../assets/faculdade/periodo1/20240103121906.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240103114552.png)
+    ![](../../assets/faculdade/periodo1/20240103114552.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240103121329.png)
+    ![](../../assets/faculdade/periodo1/20240103121329.webp)
 
 Os pontos em que ocorre mudança de concavidade são chamados de **pontos de inflexão** (pontos em que $f''(x)=0$ e a concavidade troca de sinal).
 
 !!! example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240103122036.png)
+    ![](../../assets/faculdade/periodo1/20240103122036.webp)
 
     Neste gráfico há um ponto de inflexão: a curva no intervalo $(0,12)$ é côncava para cima, e a partir do intervalo $(12,18)$ passa a ser côncava para baixo.
 
 **Teste da segunda derivada** (critério alternativo ao teste da primeira derivada para classificar pontos críticos):
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240103122453.png)
+    ![](../../assets/faculdade/periodo1/20240103122453.webp)
 
 Diferentemente do teste da primeira derivada, aqui a derivada no ponto crítico $c$ precisa estar definida (não pode ser um ponto onde $f'$ não existe).
 
 ??? example "Exemplo: máximos e mínimos relativos de $f(x) = -4x^3+3x^2+15$"
-    ![](../../assets/faculdade/periodo1/20240103123338.png)
+    ![](../../assets/faculdade/periodo1/20240103123338.webp)
 
 ## Problemas de otimização
 
 Problemas de otimização usam derivadas para encontrar o maior ou menor valor possível de uma grandeza (área, volume, custo, tempo...) sujeita a alguma restrição. A estratégia geral é: escrever a grandeza a otimizar como função de uma única variável, derivar, encontrar os pontos críticos e verificar qual deles corresponde ao máximo/mínimo desejado dentro do domínio válido do problema.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240111162107.png)
+    ![](../../assets/faculdade/periodo1/20240111162107.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240111162430.png)
-    ![](../../assets/faculdade/periodo1/20240111162444.png)
-    ![](../../assets/faculdade/periodo1/20240111162456.png)
+    ![](../../assets/faculdade/periodo1/20240111162430.webp)
+    ![](../../assets/faculdade/periodo1/20240111162444.webp)
+    ![](../../assets/faculdade/periodo1/20240111162456.webp)
 
 !!! example "Exemplo: caixa de volume máximo"
-    ![](../../assets/faculdade/periodo1/20240111163557.png)
+    ![](../../assets/faculdade/periodo1/20240111163557.webp)
 
     $$V = (50-2x)(30-2x)\cdot x = 4x^3 - 160x^2 + 1500x$$
 
@@ -1108,8 +1108,8 @@ Problemas de otimização usam derivadas para encontrar o maior ou menor valor p
     Calculando: $V(6{,}07) \approx 4104\ \text{cm}^3$, que é o ponto máximo da função. Logo, o valor de $x$ que maximiza o volume é $x \approx 6{,}07$.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240111174613.png)
-    ![](../../assets/faculdade/periodo1/20240111175942.png)
+    ![](../../assets/faculdade/periodo1/20240111174613.webp)
+    ![](../../assets/faculdade/periodo1/20240111175942.webp)
 
 ## Regra de L'Hôspital
 
@@ -1118,19 +1118,19 @@ Quando o cálculo direto de um limite resulta em uma forma indeterminada — tip
 $$\lim_{x\to a} \frac{f(x)}{g(x)} = \lim_{x\to a} \frac{f'(x)}{g'(x)} \qquad \text{(quando o lado esquerdo é } \tfrac{0}{0} \text{ ou } \tfrac{\infty}{\infty}\text{)}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240117193144.png)
+    ![](../../assets/faculdade/periodo1/20240117193144.webp)
 
 Se a forma indeterminada persistir após derivar uma vez, podemos aplicar a regra novamente, derivando quantas vezes forem necessárias.
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240117193604.png)
-    ![](../../assets/faculdade/periodo1/20240117193805.png)
+    ![](../../assets/faculdade/periodo1/20240117193604.webp)
+    ![](../../assets/faculdade/periodo1/20240117193805.webp)
 
-    ![](../../assets/faculdade/periodo1/20240117193751.png)
-    ![](../../assets/faculdade/periodo1/20240117193814.png)
+    ![](../../assets/faculdade/periodo1/20240117193751.webp)
+    ![](../../assets/faculdade/periodo1/20240117193814.webp)
 
-    ![](../../assets/faculdade/periodo1/20240117194750.png)
-    ![](../../assets/faculdade/periodo1/20240117195246.png)
+    ![](../../assets/faculdade/periodo1/20240117194750.webp)
+    ![](../../assets/faculdade/periodo1/20240117195246.webp)
 
 ## Assíntotas
 
@@ -1141,60 +1141,60 @@ Assíntotas são retas que o gráfico de uma função se aproxima indefinidament
 Uma assíntota vertical ocorre em valores de $x$ onde a função "explode" para $+\infty$ ou $-\infty$ — tipicamente onde o denominador de uma expressão se anula.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240118105332.png)
+    ![](../../assets/faculdade/periodo1/20240118105332.webp)
 
 Se o denominador do limite for igual a $0$ (e o numerador não), temos uma assíntota vertical. O foco aqui está no "$x$": procuramos os valores de $x$ que anulam o denominador.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240118105421.png)
-    ![](../../assets/faculdade/periodo1/20240118105507.png)
-    ![](../../assets/faculdade/periodo1/20240118105737.png)
-    ![](../../assets/faculdade/periodo1/20240118105707.png)
-    ![](../../assets/faculdade/periodo1/20240118105719.png)
-    ![](../../assets/faculdade/periodo1/20240118110354.png)
+    ![](../../assets/faculdade/periodo1/20240118105421.webp)
+    ![](../../assets/faculdade/periodo1/20240118105507.webp)
+    ![](../../assets/faculdade/periodo1/20240118105737.webp)
+    ![](../../assets/faculdade/periodo1/20240118105707.webp)
+    ![](../../assets/faculdade/periodo1/20240118105719.webp)
+    ![](../../assets/faculdade/periodo1/20240118110354.webp)
 
 ### Assíntotas horizontais
 
 Uma assíntota horizontal descreve o valor para o qual $f(x)$ se aproxima quando $x \to \pm\infty$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240118110554.png)
+    ![](../../assets/faculdade/periodo1/20240118110554.webp)
 
 Aqui o foco está no "$y$": calculamos $\lim_{x\to\pm\infty} f(x)$.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240118110715.png)
-    ![](../../assets/faculdade/periodo1/20240118110726.png)
-    ![](../../assets/faculdade/periodo1/20240118110735.png)
-    ![](../../assets/faculdade/periodo1/20240118111137.png)
-    ![](../../assets/faculdade/periodo1/20240118112825.png)
-    ![](../../assets/faculdade/periodo1/20240118112840.png)
+    ![](../../assets/faculdade/periodo1/20240118110715.webp)
+    ![](../../assets/faculdade/periodo1/20240118110726.webp)
+    ![](../../assets/faculdade/periodo1/20240118110735.webp)
+    ![](../../assets/faculdade/periodo1/20240118111137.webp)
+    ![](../../assets/faculdade/periodo1/20240118112825.webp)
+    ![](../../assets/faculdade/periodo1/20240118112840.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240118112950.png)
-    ![](../../assets/faculdade/periodo1/20240119140259.png)
-    ![](../../assets/faculdade/periodo1/20240118113543.png)
+    ![](../../assets/faculdade/periodo1/20240118112950.webp)
+    ![](../../assets/faculdade/periodo1/20240119140259.webp)
+    ![](../../assets/faculdade/periodo1/20240118113543.webp)
 
 ### Assíntotas oblíquas
 
 **Funções racionais.** Para calcular a assíntota oblíqua de uma função racional, basta dividir o polinômio do numerador pelo do denominador até chegar à forma irredutível; o quociente dessa divisão é a assíntota oblíqua. Existe assíntota oblíqua quando o grau do polinômio de cima é exatamente uma unidade maior que o grau do polinômio de baixo, e ela vale tanto para $+\infty$ quanto para $-\infty$.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240119142914.png)
+    ![](../../assets/faculdade/periodo1/20240119142914.webp)
 
 **Funções não racionais.**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240119151703.png)
+    ![](../../assets/faculdade/periodo1/20240119151703.webp)
 
 Para funções não racionais, é preciso calcular separadamente o comportamento para $+\infty$ e $-\infty$. Se o coeficiente angular $m$ obtido for igual a $0$, a assíntota é, na verdade, horizontal.
 
 !!! example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240119153545.png)
+    ![](../../assets/faculdade/periodo1/20240119153545.webp)
 
     Logo, $y = 1/2$ é uma assíntota horizontal.
 
-    ![](../../assets/faculdade/periodo1/20240119153637.png)
+    ![](../../assets/faculdade/periodo1/20240119153637.webp)
 
     Logo, $y = -2x - 1/2$ é uma assíntota oblíqua.
 
@@ -1205,18 +1205,18 @@ Para funções não racionais, é preciso calcular separadamente o comportamento
 A integral nasce do problema de calcular a área sob o gráfico de uma função entre dois pontos. A estratégia é aproximar essa área por uma soma de retângulos finos cada vez mais estreitos, e tomar o limite dessa soma quando o número de retângulos tende ao infinito.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240227191027.png)
-    ![](../../assets/faculdade/periodo1/20240227191048.png)
-    ![](../../assets/faculdade/periodo1/20240227191253.png)
-    ![](../../assets/faculdade/periodo1/20240227191433.png)
-    ![](../../assets/faculdade/periodo1/20240227191508.png)
+    ![](../../assets/faculdade/periodo1/20240227191027.webp)
+    ![](../../assets/faculdade/periodo1/20240227191048.webp)
+    ![](../../assets/faculdade/periodo1/20240227191253.webp)
+    ![](../../assets/faculdade/periodo1/20240227191433.webp)
+    ![](../../assets/faculdade/periodo1/20240227191508.webp)
 
 Ou seja: **calcular a integral é calcular a área** sob a curva.
 
 ### Notação
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240227193914.png)
+    ![](../../assets/faculdade/periodo1/20240227193914.webp)
 
 $$\int_a^b f(x)\,dx$$
 
@@ -1226,35 +1226,35 @@ $$\int_a^b f(x)\,dx$$
 - $[a,b]$ — intervalo fechado onde calculamos a área
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240227195248.png)
+    ![](../../assets/faculdade/periodo1/20240227195248.webp)
 
 - $f(x)$ — função a integrar
 - $dx$ — diferencial de $x$ (variável independente)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240227195431.png)
+    ![](../../assets/faculdade/periodo1/20240227195431.webp)
 
 Formalmente, a integral é definida como a **soma de Riemann**:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240227195717.png)
+    ![](../../assets/faculdade/periodo1/20240227195717.webp)
 
 $$\int_a^b f(x)\,dx = \lim_{n\to\infty} \sum_{i=1}^{n} f(x_i^*)\,\Delta x$$
 
 onde $f(x_i^*)$ é o valor de $f$ na extremidade direita do subintervalo $[x_{i-1}, x_i]$ (a "altura" de cada retângulo), e $\Delta x = \dfrac{x_i - x_{i-1}}{n}$ é a "base" de cada retângulo. Portanto, a integral de $f(x)$ em $[a,b]$ é o limite, quando $n \to \infty$, da soma de todas essas pequenas áreas retangulares, cada uma dada pela multiplicação da base ($\Delta x$) pela altura ($f(x_i^*)$).
 
 !!! example "Exemplo: calcule"
-    ![](../../assets/faculdade/periodo1/20240227191730.png)
+    ![](../../assets/faculdade/periodo1/20240227191730.webp)
 
-    ![](../../assets/faculdade/periodo1/20240227203007.png)
-    ![](../../assets/faculdade/periodo1/20240227203014.png)
-    ![](../../assets/faculdade/periodo1/20240227215144.png)
+    ![](../../assets/faculdade/periodo1/20240227203007.webp)
+    ![](../../assets/faculdade/periodo1/20240227203014.webp)
+    ![](../../assets/faculdade/periodo1/20240227215144.webp)
 
     !!! note "Fórmula de Faulhaber"
         Seja $n, p \in \mathbb{Z}_{+}^{*}$ (inteiros positivos, excluindo o zero). A fórmula de Faulhaber dá uma expressão fechada para a soma $1^p + 2^p + \dots + n^p$:
 
-        ![](../../assets/faculdade/periodo1/20240227203840.png)
-        ![](../../assets/faculdade/periodo1/20240227205005.png)
+        ![](../../assets/faculdade/periodo1/20240227203840.webp)
+        ![](../../assets/faculdade/periodo1/20240227205005.webp)
 
         Onde $p$ é a potência à qual os números estão elevados, $n^{p+1-i}$ é o último termo, e $B_i$ é o $i$-ésimo **número de Bernoulli**.
 
@@ -1263,39 +1263,39 @@ onde $f(x_i^*)$ é o valor de $f$ na extremidade direita do subintervalo $[x_{i-
 
         **Fórmula de recorrência:**
 
-        ![](../../assets/faculdade/periodo1/20240227213321.png)
+        ![](../../assets/faculdade/periodo1/20240227213321.webp)
 
         Se $n$ é ímpar e maior que $1$, então $B_n = 0$.
 
         **Fórmula usando a função zeta de Riemann:**
 
-        ![](../../assets/faculdade/periodo1/20240227210500.png)
+        ![](../../assets/faculdade/periodo1/20240227210500.webp)
 
         onde $\zeta(n)$ é a função zeta de Riemann:
 
-        ![](../../assets/faculdade/periodo1/20240227212141.png)
+        ![](../../assets/faculdade/periodo1/20240227212141.webp)
 
         **Sequência dos primeiros números de Bernoulli:**
 
-        ![](../../assets/faculdade/periodo1/20240227213451.png)
-        ![](../../assets/faculdade/periodo1/20240227213508.png)
+        ![](../../assets/faculdade/periodo1/20240227213451.webp)
+        ![](../../assets/faculdade/periodo1/20240227213508.webp)
 
         E assim por diante.
 
-    ![](../../assets/faculdade/periodo1/20240227215206.png)
+    ![](../../assets/faculdade/periodo1/20240227215206.webp)
 
-    ![](../../assets/faculdade/periodo1/20240227215255.png)
+    ![](../../assets/faculdade/periodo1/20240227215255.webp)
 
     O que estava "sobre $n$" pode ser cortado no limite, sem interferir no resultado final.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240227191743.png)
-    ![](../../assets/faculdade/periodo1/20240227215349.png)
+    ![](../../assets/faculdade/periodo1/20240227191743.webp)
+    ![](../../assets/faculdade/periodo1/20240227215349.webp)
 
 **Teorema:**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240227215911.png)
+    ![](../../assets/faculdade/periodo1/20240227215911.webp)
 
 ### Teorema fundamental do cálculo
 
@@ -1306,156 +1306,156 @@ Se $f$ for uma função contínua no intervalo $[a,b]$, então a função $F:[a,
 $$\frac{d}{dx}\left[\int_a^x f(t)\,dt\right] = f(x)$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240227220116.png)
+    ![](../../assets/faculdade/periodo1/20240227220116.webp)
 
 **Outra forma de aplicar** (quando os limites de integração são funções de $x$): se $F(x) = \int_{q(x)}^{p(x)} f(t)\,dt$, então
 
 $$F'(x) = f(p(x))\cdot p'(x) - f(q(x))\cdot q'(x)$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240228010502.png)
+    ![](../../assets/faculdade/periodo1/20240228010502.webp)
 
 Aqui, $f(p(x))$ significa substituir $p(x)$ no lugar de $t$, e $f(q(x))$ significa substituir $q(x)$ no lugar de $t$.
 
 **Primitiva.** Uma primitiva (ou antiderivada) de $f(x)$ é uma função $F(x)$ tal que $F'(x) = f(x)$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240227220136.png)
-    ![](../../assets/faculdade/periodo1/20240227220154.png)
+    ![](../../assets/faculdade/periodo1/20240227220136.webp)
+    ![](../../assets/faculdade/periodo1/20240227220154.webp)
 
 Como achar a primitiva do tipo $x^n$ (regra inversa à regra do tombo):
 
 $$\int x^n\,dx = \frac{x^{n+1}}{n+1} + C \qquad (n \neq -1)$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240227233936.png)
+    ![](../../assets/faculdade/periodo1/20240227233936.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240227220220.png)
-    ![](../../assets/faculdade/periodo1/20240227220254.png)
+    ![](../../assets/faculdade/periodo1/20240227220220.webp)
+    ![](../../assets/faculdade/periodo1/20240227220254.webp)
 
 **Propriedades da integral:**
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240227215513.png)
-    ![](../../assets/faculdade/periodo1/20240227215957.png)
-    ![](../../assets/faculdade/periodo1/20240229111622.png)
+    ![](../../assets/faculdade/periodo1/20240227215513.webp)
+    ![](../../assets/faculdade/periodo1/20240227215957.webp)
+    ![](../../assets/faculdade/periodo1/20240229111622.webp)
 
 !!! example "Exemplos de integrais"
-    ![](../../assets/faculdade/periodo1/20240227222454.png)
-    ![](../../assets/faculdade/periodo1/20240227223641.png)
+    ![](../../assets/faculdade/periodo1/20240227222454.webp)
+    ![](../../assets/faculdade/periodo1/20240227223641.webp)
 
-    ![](../../assets/faculdade/periodo1/20240227225017.png)
-    ![](../../assets/faculdade/periodo1/20240227233537.png)
+    ![](../../assets/faculdade/periodo1/20240227225017.webp)
+    ![](../../assets/faculdade/periodo1/20240227233537.webp)
 
-    ![](../../assets/faculdade/periodo1/20240227225027.png)
-    ![](../../assets/faculdade/periodo1/20240228001821.png)
+    ![](../../assets/faculdade/periodo1/20240227225027.webp)
+    ![](../../assets/faculdade/periodo1/20240228001821.webp)
 
-    ![](../../assets/faculdade/periodo1/20240227233117.png)
-    ![](../../assets/faculdade/periodo1/20240228001648.png)
+    ![](../../assets/faculdade/periodo1/20240227233117.webp)
+    ![](../../assets/faculdade/periodo1/20240228001648.webp)
 
-    ![](../../assets/faculdade/periodo1/20240227233126.png)
-    ![](../../assets/faculdade/periodo1/20240228002925.png)
+    ![](../../assets/faculdade/periodo1/20240227233126.webp)
+    ![](../../assets/faculdade/periodo1/20240228002925.webp)
 
-    ![](../../assets/faculdade/periodo1/20240227233156.png)
-    ![](../../assets/faculdade/periodo1/20240228002833.png)
+    ![](../../assets/faculdade/periodo1/20240227233156.webp)
+    ![](../../assets/faculdade/periodo1/20240228002833.webp)
 
-    ![](../../assets/faculdade/periodo1/20240227233204.png)
-    ![](../../assets/faculdade/periodo1/20240228002912.png)
+    ![](../../assets/faculdade/periodo1/20240227233204.webp)
+    ![](../../assets/faculdade/periodo1/20240228002912.webp)
 
-    ![](../../assets/faculdade/periodo1/20240227224253.png)
-    ![](../../assets/faculdade/periodo1/20240227224341.png)
+    ![](../../assets/faculdade/periodo1/20240227224253.webp)
+    ![](../../assets/faculdade/periodo1/20240227224341.webp)
 
-    ![](../../assets/faculdade/periodo1/20240228003252.png)
-    ![](../../assets/faculdade/periodo1/20240228004315.png)
+    ![](../../assets/faculdade/periodo1/20240228003252.webp)
+    ![](../../assets/faculdade/periodo1/20240228004315.webp)
 
-    ![](../../assets/faculdade/periodo1/20240228003312.png)
-    ![](../../assets/faculdade/periodo1/20240228004331.png)
+    ![](../../assets/faculdade/periodo1/20240228003312.webp)
+    ![](../../assets/faculdade/periodo1/20240228004331.webp)
 
-    ![](../../assets/faculdade/periodo1/20240228003326.png)
-    ![](../../assets/faculdade/periodo1/20240228004342.png)
+    ![](../../assets/faculdade/periodo1/20240228003326.webp)
+    ![](../../assets/faculdade/periodo1/20240228004342.webp)
 
-    ![](../../assets/faculdade/periodo1/20240228004806.png)
+    ![](../../assets/faculdade/periodo1/20240228004806.webp)
 
-    **Primeira forma:** ![](../../assets/faculdade/periodo1/20240228011022.png)
+    **Primeira forma:** ![](../../assets/faculdade/periodo1/20240228011022.webp)
 
-    **Segunda forma:** ![](../../assets/faculdade/periodo1/20240228011102.png)
+    **Segunda forma:** ![](../../assets/faculdade/periodo1/20240228011102.webp)
 
-    ![](../../assets/faculdade/periodo1/20240228011829.png)
-    ![](../../assets/faculdade/periodo1/20240228011908.png)
-    ![](../../assets/faculdade/periodo1/20240228011918.png)
-    ![](../../assets/faculdade/periodo1/20240228011934.png)
+    ![](../../assets/faculdade/periodo1/20240228011829.webp)
+    ![](../../assets/faculdade/periodo1/20240228011908.webp)
+    ![](../../assets/faculdade/periodo1/20240228011918.webp)
+    ![](../../assets/faculdade/periodo1/20240228011934.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229095303.png)
-    ![](../../assets/faculdade/periodo1/20240229101440.png)
+    ![](../../assets/faculdade/periodo1/20240229095303.webp)
+    ![](../../assets/faculdade/periodo1/20240229101440.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229095435.png)
-    ![](../../assets/faculdade/periodo1/20240229101504.png)
+    ![](../../assets/faculdade/periodo1/20240229095435.webp)
+    ![](../../assets/faculdade/periodo1/20240229101504.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229101521.png)
-    ![](../../assets/faculdade/periodo1/20240229111127.png)
+    ![](../../assets/faculdade/periodo1/20240229101521.webp)
+    ![](../../assets/faculdade/periodo1/20240229111127.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229101544.png)
-    ![](../../assets/faculdade/periodo1/20240229111118.png)
+    ![](../../assets/faculdade/periodo1/20240229101544.webp)
+    ![](../../assets/faculdade/periodo1/20240229111118.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229101601.png)
-    ![](../../assets/faculdade/periodo1/20240229111138.png)
+    ![](../../assets/faculdade/periodo1/20240229101601.webp)
+    ![](../../assets/faculdade/periodo1/20240229111138.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229101615.png)
-    ![](../../assets/faculdade/periodo1/20240229111022.png)
+    ![](../../assets/faculdade/periodo1/20240229101615.webp)
+    ![](../../assets/faculdade/periodo1/20240229111022.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229101626.png)
-    ![](../../assets/faculdade/periodo1/20240229111031.png)
+    ![](../../assets/faculdade/periodo1/20240229101626.webp)
+    ![](../../assets/faculdade/periodo1/20240229111031.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229101639.png)
-    ![](../../assets/faculdade/periodo1/20240229111045.png)
+    ![](../../assets/faculdade/periodo1/20240229101639.webp)
+    ![](../../assets/faculdade/periodo1/20240229111045.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229101653.png)
-    ![](../../assets/faculdade/periodo1/20240229111058.png)
+    ![](../../assets/faculdade/periodo1/20240229101653.webp)
+    ![](../../assets/faculdade/periodo1/20240229111058.webp)
 
 ### Áreas de regiões entre gráficos
 
 Quando a região de interesse está delimitada por duas curvas (não apenas pelo eixo $x$), a área entre elas é a integral da diferença entre a função "de cima" e a função "de baixo" no intervalo de interseção.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240229220149.png)
+    ![](../../assets/faculdade/periodo1/20240229220149.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240229101729.png)
-    ![](../../assets/faculdade/periodo1/20240229101745.png)
+    ![](../../assets/faculdade/periodo1/20240229101729.webp)
+    ![](../../assets/faculdade/periodo1/20240229101745.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229101808.png)
-    ![](../../assets/faculdade/periodo1/20240229101819.png)
+    ![](../../assets/faculdade/periodo1/20240229101808.webp)
+    ![](../../assets/faculdade/periodo1/20240229101819.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229101840.png)
-    ![](../../assets/faculdade/periodo1/20240229101916.png)
+    ![](../../assets/faculdade/periodo1/20240229101840.webp)
+    ![](../../assets/faculdade/periodo1/20240229101916.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308113316.png)
-    ![](../../assets/faculdade/periodo1/20240308113737.png)
+    ![](../../assets/faculdade/periodo1/20240308113316.webp)
+    ![](../../assets/faculdade/periodo1/20240308113737.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308113754.png)
-    ![](../../assets/faculdade/periodo1/20240308114401.png)
+    ![](../../assets/faculdade/periodo1/20240308113754.webp)
+    ![](../../assets/faculdade/periodo1/20240308114401.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308114751.png)
-    ![](../../assets/faculdade/periodo1/20240308115746.png)
+    ![](../../assets/faculdade/periodo1/20240308114751.webp)
+    ![](../../assets/faculdade/periodo1/20240308115746.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308120043.png)
-    ![](../../assets/faculdade/periodo1/20240308123005.png)
+    ![](../../assets/faculdade/periodo1/20240308120043.webp)
+    ![](../../assets/faculdade/periodo1/20240308123005.webp)
 
 ??? example "Mais exemplos"
-    ![](../../assets/faculdade/periodo1/20240229111851.png)
-    ![](../../assets/faculdade/periodo1/20240229111903.png)
+    ![](../../assets/faculdade/periodo1/20240229111851.webp)
+    ![](../../assets/faculdade/periodo1/20240229111903.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229111920.png)
-    ![](../../assets/faculdade/periodo1/20240229111932.png)
+    ![](../../assets/faculdade/periodo1/20240229111920.webp)
+    ![](../../assets/faculdade/periodo1/20240229111932.webp)
 
 **Tabela de integrais definidas:**
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240229214435.png)
-    ![](../../assets/faculdade/periodo1/20240229112138.png)
-    ![](../../assets/faculdade/periodo1/20240229215743.png)
-    ![](../../assets/faculdade/periodo1/20240229220850.png)
+    ![](../../assets/faculdade/periodo1/20240229214435.webp)
+    ![](../../assets/faculdade/periodo1/20240229112138.webp)
+    ![](../../assets/faculdade/periodo1/20240229215743.webp)
+    ![](../../assets/faculdade/periodo1/20240229220850.webp)
 
 ### Técnicas de integração
 
@@ -1464,37 +1464,37 @@ Quando a região de interesse está delimitada por duas curvas (não apenas pelo
 A ideia é identificar uma parte da expressão como uma nova variável $u$, de modo que a integral se simplifique em termos de $u$ e $du$ — é essencialmente a regra da cadeia "ao contrário".
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240229215944.png)
-    ![](../../assets/faculdade/periodo1/20240229215957.png)
-    ![](../../assets/faculdade/periodo1/20240229222719.png)
+    ![](../../assets/faculdade/periodo1/20240229215944.webp)
+    ![](../../assets/faculdade/periodo1/20240229215957.webp)
+    ![](../../assets/faculdade/periodo1/20240229222719.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240229223244.png)
-    ![](../../assets/faculdade/periodo1/20240229224419.png)
+    ![](../../assets/faculdade/periodo1/20240229223244.webp)
+    ![](../../assets/faculdade/periodo1/20240229224419.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229223253.png)
-    ![](../../assets/faculdade/periodo1/20240229224427.png)
+    ![](../../assets/faculdade/periodo1/20240229223253.webp)
+    ![](../../assets/faculdade/periodo1/20240229224427.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229224605.png)
-    ![](../../assets/faculdade/periodo1/20240229231142.png)
+    ![](../../assets/faculdade/periodo1/20240229224605.webp)
+    ![](../../assets/faculdade/periodo1/20240229231142.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229224614.png)
-    ![](../../assets/faculdade/periodo1/20240229231218.png)
+    ![](../../assets/faculdade/periodo1/20240229224614.webp)
+    ![](../../assets/faculdade/periodo1/20240229231218.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229224622.png)
-    ![](../../assets/faculdade/periodo1/20240229231151.png)
+    ![](../../assets/faculdade/periodo1/20240229224622.webp)
+    ![](../../assets/faculdade/periodo1/20240229231151.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229230300.png)
-    ![](../../assets/faculdade/periodo1/20240229232817.png)
+    ![](../../assets/faculdade/periodo1/20240229230300.webp)
+    ![](../../assets/faculdade/periodo1/20240229232817.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229224645.png)
-    ![](../../assets/faculdade/periodo1/20240229232828.png)
+    ![](../../assets/faculdade/periodo1/20240229224645.webp)
+    ![](../../assets/faculdade/periodo1/20240229232828.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229224703.png)
-    ![](../../assets/faculdade/periodo1/20240229231203.png)
+    ![](../../assets/faculdade/periodo1/20240229224703.webp)
+    ![](../../assets/faculdade/periodo1/20240229231203.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229232856.png)
-    ![](../../assets/faculdade/periodo1/20240229233427.png)
+    ![](../../assets/faculdade/periodo1/20240229232856.webp)
+    ![](../../assets/faculdade/periodo1/20240229233427.webp)
 
 #### Integração por partes
 
@@ -1503,152 +1503,152 @@ Usada quando o integrando é um produto de duas funções de tipos diferentes (e
 $$\int u\,dv = uv - \int v\,du$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240229235356.png)
+    ![](../../assets/faculdade/periodo1/20240229235356.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240229235541.png)
-    ![](../../assets/faculdade/periodo1/20240301000950.png)
+    ![](../../assets/faculdade/periodo1/20240229235541.webp)
+    ![](../../assets/faculdade/periodo1/20240301000950.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229235600.png)
-    ![](../../assets/faculdade/periodo1/20240301005655.png)
+    ![](../../assets/faculdade/periodo1/20240229235600.webp)
+    ![](../../assets/faculdade/periodo1/20240301005655.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229235615.png)
-    ![](../../assets/faculdade/periodo1/20240301005724.png)
+    ![](../../assets/faculdade/periodo1/20240229235615.webp)
+    ![](../../assets/faculdade/periodo1/20240301005724.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229235627.png)
-    ![](../../assets/faculdade/periodo1/20240301005836.png)
+    ![](../../assets/faculdade/periodo1/20240229235627.webp)
+    ![](../../assets/faculdade/periodo1/20240301005836.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229235636.png)
-    ![](../../assets/faculdade/periodo1/20240301135846.png)
-    ![](../../assets/faculdade/periodo1/20240301135905.png)
+    ![](../../assets/faculdade/periodo1/20240229235636.webp)
+    ![](../../assets/faculdade/periodo1/20240301135846.webp)
+    ![](../../assets/faculdade/periodo1/20240301135905.webp)
 
-    ![](../../assets/faculdade/periodo1/20240229235644.png)
-    ![](../../assets/faculdade/periodo1/20240301011307.png)
-    ![](../../assets/faculdade/periodo1/20240301011316.png)
+    ![](../../assets/faculdade/periodo1/20240229235644.webp)
+    ![](../../assets/faculdade/periodo1/20240301011307.webp)
+    ![](../../assets/faculdade/periodo1/20240301011316.webp)
 
 #### Integrais trigonométricas
 
 Produtos e potências de funções trigonométricas (como $\sin^m x \cos^n x$) têm técnicas específicas, geralmente baseadas em identidades trigonométricas que reduzem a potência ou trocam a função por sua "complementar".
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240301013327.png)
+    ![](../../assets/faculdade/periodo1/20240301013327.webp)
 
 !!! example "Exemplos"
-    **Regra da potência do cosseno ímpar:** ![](../../assets/faculdade/periodo1/20240301122218.png)
+    **Regra da potência do cosseno ímpar:** ![](../../assets/faculdade/periodo1/20240301122218.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301122908.png)
-    ![](../../assets/faculdade/periodo1/20240301122917.png)
+    ![](../../assets/faculdade/periodo1/20240301122908.webp)
+    ![](../../assets/faculdade/periodo1/20240301122917.webp)
 
-    **Regra da potência do seno e cosseno pares:** ![](../../assets/faculdade/periodo1/20240301122938.png)
+    **Regra da potência do seno e cosseno pares:** ![](../../assets/faculdade/periodo1/20240301122938.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301124341.png)
+    ![](../../assets/faculdade/periodo1/20240301124341.webp)
 
-    **Regra da potência do seno ímpar:** ![](../../assets/faculdade/periodo1/20240301130755.png)
+    **Regra da potência do seno ímpar:** ![](../../assets/faculdade/periodo1/20240301130755.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301131731.png)
-    ![](../../assets/faculdade/periodo1/20240301131751.png)
+    ![](../../assets/faculdade/periodo1/20240301131731.webp)
+    ![](../../assets/faculdade/periodo1/20240301131751.webp)
 
-    **Regra da potência do seno e cosseno pares:** ![](../../assets/faculdade/periodo1/20240301131816.png)
+    **Regra da potência do seno e cosseno pares:** ![](../../assets/faculdade/periodo1/20240301131816.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301135400.png)
-    ![](../../assets/faculdade/periodo1/20240301135439.png)
-    ![](../../assets/faculdade/periodo1/20240301135555.png)
+    ![](../../assets/faculdade/periodo1/20240301135400.webp)
+    ![](../../assets/faculdade/periodo1/20240301135439.webp)
+    ![](../../assets/faculdade/periodo1/20240301135555.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171638.png)
-    ![](../../assets/faculdade/periodo1/20240303235328.png)
+    ![](../../assets/faculdade/periodo1/20240301171638.webp)
+    ![](../../assets/faculdade/periodo1/20240303235328.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171646.png)
-    ![](../../assets/faculdade/periodo1/20240304005848.png)
+    ![](../../assets/faculdade/periodo1/20240301171646.webp)
+    ![](../../assets/faculdade/periodo1/20240304005848.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171656.png)
-    ![](../../assets/faculdade/periodo1/20240304010120.png)
+    ![](../../assets/faculdade/periodo1/20240301171656.webp)
+    ![](../../assets/faculdade/periodo1/20240304010120.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171759.png)
-    ![](../../assets/faculdade/periodo1/20240303235253.png)
+    ![](../../assets/faculdade/periodo1/20240301171759.webp)
+    ![](../../assets/faculdade/periodo1/20240303235253.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171805.png)
-    ![](../../assets/faculdade/periodo1/20240304004418.png)
+    ![](../../assets/faculdade/periodo1/20240301171805.webp)
+    ![](../../assets/faculdade/periodo1/20240304004418.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171812.png)
-    ![](../../assets/faculdade/periodo1/20240304005901.png)
+    ![](../../assets/faculdade/periodo1/20240301171812.webp)
+    ![](../../assets/faculdade/periodo1/20240304005901.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171834.png)
-    ![](../../assets/faculdade/periodo1/20240303235412.png)
+    ![](../../assets/faculdade/periodo1/20240301171834.webp)
+    ![](../../assets/faculdade/periodo1/20240303235412.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171842.png)
-    ![](../../assets/faculdade/periodo1/20240303235352.png)
+    ![](../../assets/faculdade/periodo1/20240301171842.webp)
+    ![](../../assets/faculdade/periodo1/20240303235352.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171848.png)
-    ![](../../assets/faculdade/periodo1/20240304002934.png)
-    ![](../../assets/faculdade/periodo1/20240304002944.png)
-    ![](../../assets/faculdade/periodo1/20240304003001.png)
+    ![](../../assets/faculdade/periodo1/20240301171848.webp)
+    ![](../../assets/faculdade/periodo1/20240304002934.webp)
+    ![](../../assets/faculdade/periodo1/20240304002944.webp)
+    ![](../../assets/faculdade/periodo1/20240304003001.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240301145630.png)
+    ![](../../assets/faculdade/periodo1/20240301145630.webp)
 
 Quando aparecer apenas $\tan(x)$ ou $\cot(x)$ na integral, utilize essa fórmula trigonométrica para reescrever o integrando em termos de $\sec$ ou $\csc$.
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240301135639.png)
-    ![](../../assets/faculdade/periodo1/20240301141612.png)
+    ![](../../assets/faculdade/periodo1/20240301135639.webp)
+    ![](../../assets/faculdade/periodo1/20240301141612.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301144622.png)
-    ![](../../assets/faculdade/periodo1/20240301144739.png)
-    ![](../../assets/faculdade/periodo1/20240301144754.png)
+    ![](../../assets/faculdade/periodo1/20240301144622.webp)
+    ![](../../assets/faculdade/periodo1/20240301144739.webp)
+    ![](../../assets/faculdade/periodo1/20240301144754.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171914.png)
-    ![](../../assets/faculdade/periodo1/20240304012234.png)
+    ![](../../assets/faculdade/periodo1/20240301171914.webp)
+    ![](../../assets/faculdade/periodo1/20240304012234.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240301145453.png)
+    ![](../../assets/faculdade/periodo1/20240301145453.webp)
 
 Quando aparecer apenas $\sec(x)$ ou $\csc(x)$, utilize esse macete.
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240301151013.png)
-    ![](../../assets/faculdade/periodo1/20240301153452.png)
-    ![](../../assets/faculdade/periodo1/20240301153504.png)
+    ![](../../assets/faculdade/periodo1/20240301151013.webp)
+    ![](../../assets/faculdade/periodo1/20240301153452.webp)
+    ![](../../assets/faculdade/periodo1/20240301153504.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301153407.png)
-    ![](../../assets/faculdade/periodo1/20240301153437.png)
+    ![](../../assets/faculdade/periodo1/20240301153407.webp)
+    ![](../../assets/faculdade/periodo1/20240301153437.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240301013345.png)
+    ![](../../assets/faculdade/periodo1/20240301013345.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240301154812.png)
-    ![](../../assets/faculdade/periodo1/20240301154819.png)
+    ![](../../assets/faculdade/periodo1/20240301154812.webp)
+    ![](../../assets/faculdade/periodo1/20240301154819.webp)
 
 Técnica para calcular a integral de $\tan(x)\sec(x)$, que também serve para $\csc(x)\cot(x)$.
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240301154739.png)
-    ![](../../assets/faculdade/periodo1/20240301163423.png)
+    ![](../../assets/faculdade/periodo1/20240301154739.webp)
+    ![](../../assets/faculdade/periodo1/20240301163423.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301161525.png)
-    ![](../../assets/faculdade/periodo1/20240301163438.png)
+    ![](../../assets/faculdade/periodo1/20240301161525.webp)
+    ![](../../assets/faculdade/periodo1/20240301163438.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301161536.png)
-    ![](../../assets/faculdade/periodo1/20240301171344.png)
-    ![](../../assets/faculdade/periodo1/20240301171356.png)
+    ![](../../assets/faculdade/periodo1/20240301161536.webp)
+    ![](../../assets/faculdade/periodo1/20240301171344.webp)
+    ![](../../assets/faculdade/periodo1/20240301171356.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171929.png)
-    ![](../../assets/faculdade/periodo1/20240304012443.png)
+    ![](../../assets/faculdade/periodo1/20240301171929.webp)
+    ![](../../assets/faculdade/periodo1/20240304012443.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171935.png)
-    ![](../../assets/faculdade/periodo1/20240304083018.png)
+    ![](../../assets/faculdade/periodo1/20240301171935.webp)
+    ![](../../assets/faculdade/periodo1/20240304083018.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301171945.png)
-    ![](../../assets/faculdade/periodo1/20240304012259.png)
+    ![](../../assets/faculdade/periodo1/20240301171945.webp)
+    ![](../../assets/faculdade/periodo1/20240304012259.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301172003.png)
-    ![](../../assets/faculdade/periodo1/20240304083005.png)
+    ![](../../assets/faculdade/periodo1/20240301172003.webp)
+    ![](../../assets/faculdade/periodo1/20240304083005.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301172009.png)
-    ![](../../assets/faculdade/periodo1/20240304012607.png)
+    ![](../../assets/faculdade/periodo1/20240301172009.webp)
+    ![](../../assets/faculdade/periodo1/20240304012607.webp)
 
-    ![](../../assets/faculdade/periodo1/20240301172022.png)
-    ![](../../assets/faculdade/periodo1/20240304011833.png)
+    ![](../../assets/faculdade/periodo1/20240301172022.webp)
+    ![](../../assets/faculdade/periodo1/20240304011833.webp)
 
 #### Substituição trigonométrica
 
@@ -1663,63 +1663,63 @@ Quando o integrando contém expressões do tipo $\sqrt{a^2-x^2}$, $\sqrt{a^2+x^2
 | $\sqrt{x^2-a^2}$ | $x=a\sec(t)$ | $\sqrt{x^2-a^2}=a\,\text{tg}(t)$ | $dx=a\sec(t)\text{tg}(t)\,dt$ |
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240304081252.png)
+    ![](../../assets/faculdade/periodo1/20240304081252.webp)
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240304080857.png)
-    ![](../../assets/faculdade/periodo1/20240304080925.png)
-    ![](../../assets/faculdade/periodo1/20240304080909.png)
-    ![](../../assets/faculdade/periodo1/20240304080940.png)
+    ![](../../assets/faculdade/periodo1/20240304080857.webp)
+    ![](../../assets/faculdade/periodo1/20240304080925.webp)
+    ![](../../assets/faculdade/periodo1/20240304080909.webp)
+    ![](../../assets/faculdade/periodo1/20240304080940.webp)
 
-    ![](../../assets/faculdade/periodo1/20240304081617.png)
+    ![](../../assets/faculdade/periodo1/20240304081617.webp)
 
-    **Primeira forma:** ![](../../assets/faculdade/periodo1/20240304083037.png)
+    **Primeira forma:** ![](../../assets/faculdade/periodo1/20240304083037.webp)
 
-    **Segunda forma:** ![](../../assets/faculdade/periodo1/20240304083047.png)
+    **Segunda forma:** ![](../../assets/faculdade/periodo1/20240304083047.webp)
 
-    ![](../../assets/faculdade/periodo1/20240304085837.png)
-    ![](../../assets/faculdade/periodo1/20240304085941.png)
-    ![](../../assets/faculdade/periodo1/20240304085957.png)
+    ![](../../assets/faculdade/periodo1/20240304085837.webp)
+    ![](../../assets/faculdade/periodo1/20240304085941.webp)
+    ![](../../assets/faculdade/periodo1/20240304085957.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308123552.png)
-    ![](../../assets/faculdade/periodo1/20240308144413.png)
-    ![](../../assets/faculdade/periodo1/20240308144433.png)
+    ![](../../assets/faculdade/periodo1/20240308123552.webp)
+    ![](../../assets/faculdade/periodo1/20240308144413.webp)
+    ![](../../assets/faculdade/periodo1/20240308144433.webp)
 
 **Área da elipse** (aplicação clássica da substituição trigonométrica):
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240304080334.png)
-    ![](../../assets/faculdade/periodo1/20240304080402.png)
-    ![](../../assets/faculdade/periodo1/20240304080526.png)
+    ![](../../assets/faculdade/periodo1/20240304080334.webp)
+    ![](../../assets/faculdade/periodo1/20240304080402.webp)
+    ![](../../assets/faculdade/periodo1/20240304080526.webp)
 
 #### Frações parciais
 
 Técnica usada para integrar funções racionais do tipo $\dfrac{P(x)}{Q(x)}$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240308145208.png)
+    ![](../../assets/faculdade/periodo1/20240308145208.webp)
 
 A ideia é decompor a fração em uma soma de frações mais simples, cujos denominadores são os fatores do denominador original, e integrar cada parcela separadamente.
 
 **Caso em que apenas o denominador é fatorável:**
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240308145415.png)
+    ![](../../assets/faculdade/periodo1/20240308145415.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308145426.png)
+    ![](../../assets/faculdade/periodo1/20240308145426.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308145616.png)
+    ![](../../assets/faculdade/periodo1/20240308145616.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308145632.png)
+    ![](../../assets/faculdade/periodo1/20240308145632.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308145704.png)
+    ![](../../assets/faculdade/periodo1/20240308145704.webp)
 
 **Caso em que numerador e denominador são ambos funções (grau do numerador $\ge$ grau do denominador).**
 
 Quando isso ocorre, primeiro dividimos o numerador pelo denominador:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240308150358.png)
+    ![](../../assets/faculdade/periodo1/20240308150358.webp)
 
 Onde $P(x)$ é o dividendo, $S(x)$ é o quociente, $Q(x)$ é o divisor e $R(x)$ é o resto. Depois, se possível, fatoramos completamente o denominador $Q(x)$ e, por fim, decompomos em frações parciais, encontrando os coeficientes:
 
@@ -1728,12 +1728,12 @@ Onde $P(x)$ é o dividendo, $S(x)$ é o quociente, $Q(x)$ é o divisor e $R(x)$ 
 $$\frac{R(x)}{Q(x)} = \frac{A_1}{a_1x+b_1}+\frac{A_2}{a_2x+b_2}+\dots+\frac{A_k}{a_kx+b_k}$$
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240308170019.png)
-    ![](../../assets/faculdade/periodo1/20240308170038.png)
+    ![](../../assets/faculdade/periodo1/20240308170019.webp)
+    ![](../../assets/faculdade/periodo1/20240308170038.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240308170051.png)
-    ![](../../assets/faculdade/periodo1/20240308170101.png)
+    ![](../../assets/faculdade/periodo1/20240308170051.webp)
+    ![](../../assets/faculdade/periodo1/20240308170101.webp)
 
 **Caso II — fatores lineares repetidos:** $Q(x)$ é um produto de fatores lineares, e alguns se repetem. Suponha que o fator $(a_1x+b_1)$ se repita $r$ vezes; então, em vez de um único termo $A_1/(a_1x+b_1)$, usamos:
 
@@ -1742,36 +1742,36 @@ $$\frac{A_1}{a_1x+b_1}+\frac{A_2}{(a_1x+b_1)^2}+\dots+\frac{A_r}{(a_1x+b_1)^r}$$
 Por exemplo: $\dfrac{x^3-x+1}{x^2(x-1)^3} = \dfrac{A}{x}+\dfrac{B}{x^2}+\dfrac{C}{x-1}+\dfrac{D}{(x-1)^2}+\dfrac{E}{(x-1)^3}$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240308170118.png)
-    ![](../../assets/faculdade/periodo1/20240308170143.png)
+    ![](../../assets/faculdade/periodo1/20240308170118.webp)
+    ![](../../assets/faculdade/periodo1/20240308170143.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240308170159.png)
-    ![](../../assets/faculdade/periodo1/20240308170207.png)
-    ![](../../assets/faculdade/periodo1/20240308170218.png)
+    ![](../../assets/faculdade/periodo1/20240308170159.webp)
+    ![](../../assets/faculdade/periodo1/20240308170207.webp)
+    ![](../../assets/faculdade/periodo1/20240308170218.webp)
 
 **Caso III — fatores quadráticos irredutíveis, nenhum repetido:** se $Q(x)$ tiver o fator $ax^2+bx+c$, onde $b^2-4ac<0$, então, além das frações parciais dos Casos I/II, a expressão para $R(x)/Q(x)$ terá um termo da forma $\dfrac{Ax+B}{ax^2+bx+c}$, onde $A$ e $B$ são constantes a determinar. Por exemplo, $f(x)=\dfrac{x}{(x-2)(x^2+1)(x^2+4)}$ tem decomposição $\dfrac{A}{x-2}+\dfrac{Bx+C}{x^2+1}+\dfrac{Dx+E}{x^2+4}$.
 
 Esse tipo de termo pode ser integrado completando o quadrado (se necessário) e usando a fórmula $\displaystyle\int\frac{dx}{x^2+a^2}=\frac1a\tan^{-1}\!\left(\frac xa\right)+C$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240308170229.png)
-    ![](../../assets/faculdade/periodo1/20240308170240.png)
-    ![](../../assets/faculdade/periodo1/20240308170248.png)
+    ![](../../assets/faculdade/periodo1/20240308170229.webp)
+    ![](../../assets/faculdade/periodo1/20240308170240.webp)
+    ![](../../assets/faculdade/periodo1/20240308170248.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240308170316.png)
-    ![](../../assets/faculdade/periodo1/20240308170324.png)
+    ![](../../assets/faculdade/periodo1/20240308170316.webp)
+    ![](../../assets/faculdade/periodo1/20240308170324.webp)
 
 ??? example "Exemplos completos"
-    ![](../../assets/faculdade/periodo1/20240308150506.png)
-    ![](../../assets/faculdade/periodo1/20240308153641.png)
+    ![](../../assets/faculdade/periodo1/20240308150506.webp)
+    ![](../../assets/faculdade/periodo1/20240308153641.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308153614.png)
-    ![](../../assets/faculdade/periodo1/20240308153819.png)
+    ![](../../assets/faculdade/periodo1/20240308153614.webp)
+    ![](../../assets/faculdade/periodo1/20240308153819.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308153911.png)
-    ![](../../assets/faculdade/periodo1/20240308161033.png)
+    ![](../../assets/faculdade/periodo1/20240308153911.webp)
+    ![](../../assets/faculdade/periodo1/20240308161033.webp)
 
-    ![](../../assets/faculdade/periodo1/20240308172257.png)
-    ![](../../assets/faculdade/periodo1/20240308173756.png)
+    ![](../../assets/faculdade/periodo1/20240308172257.webp)
+    ![](../../assets/faculdade/periodo1/20240308173756.webp)

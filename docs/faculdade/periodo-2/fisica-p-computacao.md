@@ -31,7 +31,7 @@ De acordo com sua capacidade de conduzir eletricidade, os materiais são classif
 A **força elétrica** é a força de interação entre duas cargas.
 
 ??? note "Diagrama de referência"
-    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled.png)
+    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled.webp)
 
 **Fórmula (Lei de Coulomb)**
 
@@ -51,7 +51,7 @@ A força elétrica é uma grandeza vetorial, podendo ser decomposta em $F_e \hat
 
 !!! note "Revisão de vetores"
     ??? note "Diagrama de referência"
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%201.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%201.webp)
 
 **Atração e repulsão**
 
@@ -62,34 +62,34 @@ A força elétrica é uma grandeza vetorial, podendo ser decomposta em $F_e \hat
     (O objetivo do exercício é determinar a quantidade de elétrons presente em cada carga.)
 
     ??? note "Resolução passo a passo (foto do caderno)"
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%202.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%202.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%203.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%203.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%204.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%204.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%205.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%205.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%206.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%206.webp)
 
 ### Princípio da superposição
 
 Trata da força resultante entre três ou mais cargas. O princípio afirma que a força entre duas cargas, dentro de um grupo de cargas, é **independente** da presença das demais cargas do grupo. Logo, a força elétrica resultante entre três ou mais cargas é o vetor resultante da soma das forças elétricas entre cada par de cargas.
 
 ??? note "Diagrama de referência"
-    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%207.png)
+    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%207.webp)
 
 !!! example
     ??? note "Resolução passo a passo (foto do caderno)"
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%208.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%208.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%209.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%209.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2010.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2010.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2011.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2011.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2012.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2012.webp)
 
     !!! warning "Correção de cálculo"
         Na resolução original, foi usado por engano $0{,}9/4{,}4$; o valor correto é $0{,}9/4{,}7 = 0{,}1914893617$. O $\arctan(0{,}1914893617)$ é exatamente $10{,}8°$.
@@ -121,39 +121,39 @@ Onde:
     A direção do campo elétrico é contrária ao local onde a carga está (aponta para fora da carga).
 
     ??? note "Diagrama de referência"
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2013.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2013.webp)
 
 === "Carga negativa"
     O campo elétrico aponta em direção ao local onde a carga está.
 
     ??? note "Diagrama de referência"
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2014.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2014.webp)
 
 **Linhas de fluxo**
 
 As linhas de fluxo fornecem a direção e o sentido do campo $E$ local. A densidade das linhas é proporcional à intensidade de $E$, que por sua vez é proporcional à carga $q$ e inversamente proporcional a $r^2$. Em outras palavras, onde as linhas de fluxo estão mais próximas umas das outras (mais densas), existem mais linhas; onde estão mais espaçadas, existem menos linhas.
 
 ??? note "Diagrama de referência"
-    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2015.png)
+    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2015.webp)
 
 !!! example
     ??? note "Resolução passo a passo (foto do caderno)"
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2016.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2016.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2017.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2017.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2018.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2018.webp)
 
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2019.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2019.webp)
 
 **Campo gerado por várias cargas**
 
 Da mesma forma que a força elétrica, o campo elétrico resultante gerado por várias cargas é a soma vetorial (princípio da superposição) do campo gerado por cada carga individualmente.
 
 ??? note "Diagramas de referência"
-    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2020.png)
+    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2020.webp)
 
-    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2021.png)
+    ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2021.webp)
 
 ### Energia potencial elétrica
 
@@ -174,7 +174,7 @@ Para calcular a energia potencial elétrica entre **duas** cargas, basta aplicar
 
 !!! example
     ??? note "Resolução passo a passo (foto do caderno)"
-        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2022.png)
+        ![Untitled](../../assets/faculdade/periodo2/fisica-p-computacao/Untitled%2022.webp)
 
 ### Potencial elétrico
 

@@ -35,9 +35,9 @@ C++ oferece uma variedade de tipos inteiros e de ponto flutuante, cada um com um
 | `long double` | 10 bytes | -1.1E+4932 | 3.4E-4932 | 19 dígitos |
 
 ??? note "Fotos do livro-texto (tabelas de tipos)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image.webp)
 
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%201.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%201.webp)
 
 A linguagem também define uma sequência de **caracteres especiais** (sequências de escape, como `\n`, `\t`, `\\`), usadas para representar caracteres que não podem ser digitados diretamente em uma string:
 
@@ -59,7 +59,7 @@ A linguagem também define uma sequência de **caracteres especiais** (sequênci
 | `\xhh` (dígitos hexadecimais) | valor numérico de um caractere | hh (hexadecimal) |
 
 ??? note "Foto do livro-texto (tabela de caracteres especiais)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%202.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%202.webp)
 
 ### Macros
 
@@ -72,7 +72,7 @@ A linguagem também define uma sequência de **caracteres especiais** (sequênci
 ```
 
 ??? note "Foto do livro-texto (exemplo de macros)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%203.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%203.webp)
 
 Além do `#define`, o pré-processador do C++ oferece outras diretivas relacionadas:
 
@@ -136,9 +136,9 @@ Os manipuladores atuam sobre *fields* (campos) específicos da formatação, por
 | `internal` | Alinha o sinal à esquerda e o valor numérico à direita. |
 
 ??? note "Fotos do livro-texto (tabelas de manipuladores de campo)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%204.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%204.webp)
 
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%205.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%205.webp)
 
 O método **`.setf()`** faz parte da classe `std::ios`, sendo, portanto, aplicável a todas as classes de `iostream`. Ele é usado para configurar *flags* que definem o comportamento de uma stream. Sua sintaxe é `stream.setf(flag, mask)`, em que `flag` define qual funcionalidade se quer modificar, e `mask` (opcional) determina qual configuração está sendo modificada — por exemplo, `cout.setf(std::ios::showpos)`. O método **`.unsetf()`** faz o inverso de `.setf()`.
 
@@ -159,7 +159,7 @@ Strings em C++ (via `std::string`) suportam uma série de operações convenient
 Em C++, é possível declarar **protótipos de funções** separadamente da sua implementação — útil para organizar código em arquivos de cabeçalho. Quando uma função é chamada, a pilha de execução (*stack*) do programa registra o estado da chamada: ao entrar na função (`push`), são empilhados, de baixo para cima, o último parâmetro, ..., o primeiro parâmetro, o **return address** (endereço de retorno) e outros objetos locais; ao retornar (`pop`), essa pilha é desempilhada na ordem inversa.
 
 ??? note "Foto do livro-texto (pilha de execução de uma chamada de função)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%206.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%206.webp)
 
 Uma **inline function** é uma função em que o compilador tenta expandir o próprio corpo da função diretamente no ponto onde ela é chamada, em vez de realizar uma chamada de função tradicional (com todo o custo de salvar/restaurar a pilha). O compilador já considera, por padrão, que funções definidas dentro de uma classe são inline — não é preciso usar explicitamente a palavra-chave `inline`, a não ser que o compilador decida que a função é muito grande, envolve operações complexas demais, ou que a expansão inline não traria ganho de desempenho. Inline é útil, portanto, para funções pequenas e simples.
 
@@ -283,17 +283,17 @@ Em C++, arrays e ponteiros estão intimamente relacionados: o nome de um array, 
 | `arr + 3` | `arr[3]` | — |
 
 ??? note "Foto do livro-texto (relação entre ponteiros e elementos do array)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%207.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%207.webp)
 
 Por exemplo, em `int* ptr = arr;`, o ponteiro `ptr` passa a apontar para `arr[0]`. A partir disso, as três formas de expressão abaixo são equivalentes: **`&arr[i]`**, **`arr + i`** e **`ptr + i`**.
 
 ??? note "Foto do livro-texto (formas equivalentes de endereço)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%208.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%208.webp)
 
 E, de forma mais geral, as quatro formas abaixo também são equivalentes entre si: **`arr[i]`**, **`*(arr + i)`**, **`*(ptr + i)`** e **`ptr[i]`**.
 
 ??? note "Foto do livro-texto (formas equivalentes de acesso)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%209.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%209.webp)
 
 ### Exception handling (tratamento de exceções)
 
@@ -346,7 +346,7 @@ DayTime& operator++() // Increment seconds and handle overflow.
 ```
 
 ??? note "Foto do livro-texto (sobrecarga de operadores)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%2010.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%2010.webp)
 
 Com isso, objetos de uma classe podem ser usados em operações aritméticas e lógicas, e o que acontece exatamente depende de como o operador foi implementado para aquela classe.
 
@@ -681,7 +681,7 @@ Em C++, o tipo de herança é determinado pelo especificador de acesso usado (`p
 | Objetivo | Esconde completamente os membros de outros contextos. | Oferece acesso controlado para classes derivadas. |
 
 ??? note "Foto do livro-texto (private vs. protected)"
-    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%2011.png)
+    ![image.png](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/image%2011.webp)
 
 Os construtores da classe base **não são herdados automaticamente**, mas podem (e normalmente devem) ser chamados explicitamente a partir da classe derivada.
 
@@ -962,7 +962,7 @@ Em linguagens orientadas a objetos, o ADT, juntamente com sua implementação, c
     O termo "data structure" costuma se referir a dados armazenados na memória principal de um computador. O termo relacionado **file structure** costuma se referir à organização de dados em armazenamento periférico, como um disco rígido ou CD.
 
 ??? note "Foto do livro-texto (trecho original)"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2032.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2032.webp)
 
 ### Listas
 
@@ -1133,7 +1133,7 @@ Essa abordagem utiliza ponteiros e alocação de memória dinâmica, em vez de u
 Na classe da lista propriamente dita, costuma haver três ponteiros: um apontando para o início da lista (`head`), outro para o final (`tail`) e outro para a posição do elemento atual (`curr`). Diferentemente das listas baseadas em array, **não é preciso declarar um tamanho fixo** quando a lista encadeada é criada — por isso, o parâmetro de tamanho é dispensável nesse tipo de implementação.
 
 ??? note "Diagrama de referência (nó de uma lista encadeada simples)"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2033.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2033.webp)
 
 Existem ainda variações sobre a lista encadeada simples:
 
@@ -1141,9 +1141,9 @@ Existem ainda variações sobre a lista encadeada simples:
 - **Circular Linked Lists (listas circulares)** — o último nó da lista aponta de volta para o primeiro (em vez de apontar para `nullptr`), formando um ciclo.
 
 ??? note "Diagramas de referência (lista duplamente encadeada e lista circular)"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2034.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2034.webp)
 
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2035.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2035.webp)
 
 ##### Array-based list vs. Linked list
 
@@ -1165,7 +1165,7 @@ Uma **pilha (stack)** é uma estrutura semelhante a uma lista, mas na qual os el
 Na prática, quase sempre se usa a disciplina **LIFO**. O exemplo clássico para entender esse comportamento é uma pilha de pratos: o último prato colocado é o primeiro a ser removido. Essa restrição torna a pilha menos flexível do que uma lista genérica, mas não compromete sua eficiência — pelo contrário, é justamente essa restrição que permite implementações extremamente simples e rápidas.
 
 ??? note "Diagrama de referência (push/pop em uma pilha, LIFO)"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2036.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2036.webp)
 
 #### Operações básicas
 
@@ -1263,7 +1263,7 @@ Ambas as abordagens (array e encadeada) são eficientes para as operações típ
 Assim como as pilhas, as **filas (queues)** são estruturas semelhantes a uma lista, que fornecem acesso restrito aos seus elementos. A diferença central é a disciplina de acesso: os elementos são inseridos no **final** da fila (operação `enqueue`) e removidos do **início** da fila (operação `dequeue`) — seguindo a disciplina **FIFO** (*First In, First Out*).
 
 ??? note "Diagrama de referência (enqueue/dequeue em uma fila, FIFO)"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2037.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2037.webp)
 
 #### Operações básicas
 
@@ -1406,7 +1406,7 @@ int size(Dictionary d);
 ```
 
 ??? note "Foto do livro-texto (ADT do dicionário)"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2038.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2038.webp)
 
 ---
 
@@ -1415,7 +1415,7 @@ int size(Dictionary d);
 Uma **árvore** (mais precisamente, uma *árvore livre*) é um grafo **conectado** e **acíclico**. Um grafo acíclico, mas não necessariamente conectado, é chamado de **floresta** (uma coleção de árvores desconexas entre si).
 
 ??? note "Diagrama de referência (exemplo de árvore e de floresta)"
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2039.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2039.webp)
 
 ### Árvores enraizadas
 
@@ -1450,9 +1450,9 @@ A raiz da árvore é o único vértice que não é filho de ninguém (não possu
 ??? example "Exemplo de BST (raiz 9)"
     Árvore com raiz `9`: à esquerda, `5` (com filhos `1` e `7`, e `1` tendo ainda um filho à direita `4`); à direita, `12` (com filho à esquerda `10`). A mesma árvore pode ser representada com ponteiros explícitos de filho esquerdo/direito (`null` quando não há filho):
 
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2040.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2040.webp)
 
-    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2041.png)
+    ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2041.webp)
 
 ### Traversals (Travessias)
 
@@ -1468,9 +1468,9 @@ Na pré-ordem, percorremos primeiro a **raiz**, depois a **subárvore esquerda**
     Pré-ordem (segunda árvore, com valores representados em 4 dígitos): 5, 3, 2, 1, 4, 7, 6, 8, 7, 12, 9, 14, 23, 21, 18, 56.
 
     ??? note "Diagramas de referência (as duas árvores do exemplo)"
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2042.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2042.webp)
 
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2043.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2043.webp)
 
 #### In-order (em-ordem)
 
@@ -1482,9 +1482,9 @@ Na em-ordem, percorremos primeiro toda a **subárvore esquerda**, depois a **rai
     Em-ordem (segunda árvore): 1, 2, 3, 4, 5, 6, 7, 7, 8, 9, 12, 14, 18, 21, 23, 56.
 
     ??? note "Diagramas de referência (as duas árvores do exemplo)"
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2044.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2044.webp)
 
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2045.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2045.webp)
 
 #### Post-order (pós-ordem)
 
@@ -1496,9 +1496,9 @@ Na pós-ordem, percorremos primeiro toda a **subárvore esquerda**, depois toda 
     Pós-ordem (segunda árvore): 1, 2, 4, 3, 6, 7, 9, 18, 21, 56, 23, 14, 12, 8, 7, 5.
 
     ??? note "Diagramas de referência (as duas árvores do exemplo)"
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2046.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2046.webp)
 
-        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2047.png)
+        ![Untitled](../../assets/faculdade/periodo3/estruturas-de-dados-orientadas-a-objetos/Untitled%2047.webp)
 
 !!! tip "Quando usar cada travessia"
     - **Pré-ordem** é útil para *copiar* uma árvore (criar um clone), já que a raiz é processada antes das subárvores.

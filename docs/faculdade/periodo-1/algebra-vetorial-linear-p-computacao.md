@@ -21,7 +21,7 @@ A distância é a principal ferramenta que permite transformar elementos geomét
 **Distância com coordenadas:** cada ponto do plano é identificado por um par ordenado de coordenadas (ex.: $A=(1,3)$), o que nos permite tratar posições geométricas como números.
 
 ??? note "Gráfico de referência"
-    ![](../../assets/faculdade/periodo1/20231026072756.png)
+    ![](../../assets/faculdade/periodo1/20231026072756.webp)
 
 ### Pontos
 
@@ -36,7 +36,7 @@ $$\text{dist}(A,B) = \sqrt{(x_b-x_a)^2+(y_b-y_a)^2}$$
 Um vetor carrega três informações extraídas da geometria: **direção**, **sentido** e **módulo** (comprimento).
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231026073107.png)
+    ![](../../assets/faculdade/periodo1/20231026073107.webp)
 
 Se $v = G-A$ e $u = Q-H$, então $v = (G_x-A_x,\, G_y-A_y)$ e $u = (Q_x-H_x,\, Q_y-H_y)$. Com isso, o vetor $v$ pode ser pensado como partindo da origem $(0,0)$ até $(G_x-A_x, G_y-A_y)$ — isto é, um vetor representa apenas "deslocamento", independentemente de onde ele é desenhado no plano.
 
@@ -60,7 +60,7 @@ $$|v| = \sqrt{(x_b-x_a)^2+(y_b-y_a)^2+(z_b-z_a)^2}$$
 - Distributividade da mult. por escalar sobre a adição de escalares: $(c+k)\cdot v=c\cdot v+k\cdot v$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231026073357.png)
+    ![](../../assets/faculdade/periodo1/20231026073357.webp)
 
 **Operações com vetores.** Dados $u=(a,b)$ e $v=(c,d)$:
 
@@ -125,7 +125,7 @@ No $\mathbb{R}^3$, para $u=(x_1,y_1,z_1)$: $\|u\| = \sqrt{x_1^2+y_1^2+z_1^2}$.
 
     onde $L_2$ é o lado oposto ao ângulo $\alpha$. Aplicando ao triângulo formado pelos vetores $u$, $v$ e $u-v$ (o lado do triângulo corresponde à norma):
 
-    ![](../../assets/faculdade/periodo1/20231030200733.png)
+    ![](../../assets/faculdade/periodo1/20231030200733.webp)
 
     $$\|u-v\|^2 = \|u\|^2+\|v\|^2-2\|u\|\|v\|\cos(\alpha)$$
 
@@ -149,7 +149,7 @@ No $\mathbb{R}^3$, para $u=(x_1,y_1,z_1)$: $\|u\| = \sqrt{x_1^2+y_1^2+z_1^2}$.
 **Normalização de vetores.** Normalizar um vetor é "deixá-lo no padrão": o padrão de comprimento é $1$, mantendo a mesma direção e sentido.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231030213305.png)
+    ![](../../assets/faculdade/periodo1/20231030213305.webp)
 
 Se $u=kv$ com $\|u\|=1$: $\|kv\|=1 \Rightarrow |k|\|v\|=1 \Rightarrow k = \dfrac{1}{\|v\|}$ (assumindo $k>0$ para manter o sentido). Logo:
 
@@ -174,19 +174,19 @@ Dois vetores $u$ e $v$ são **ortogonais** se $u\cdot v = 0$ (o ângulo entre el
 A projeção ortogonal representa um vetor sobre a direção de outro — como a "sombra" de $u$ projetada sobre a reta de $v$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231030215806.png)
+    ![](../../assets/faculdade/periodo1/20231030215806.webp)
 
 Projetar $u$ ortogonalmente sobre $v$ significa formar um ângulo de $90°$ entre o "resíduo" e $v$. Na figura, a reta em azul claro é a reta projetante ($u$ menos a projeção de $u$ sobre $v$) e a reta em verde é a própria projeção de $u$ sobre $v$. O complemento da projeção de $u$ sobre $v$ é ortogonal a $v$ — essa é justamente a condição que caracteriza a projeção como **ortogonal**.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231030221548.png)
+    ![](../../assets/faculdade/periodo1/20231030221548.webp)
 
 A projeção de $u$ sobre $v$ é um múltiplo de $v$, isto é, $\text{proj}_v(u) = kv$ para alguma constante $k$ (que "encolhe" $v$ até o ponto em que a reta projetante toca $v$ ortogonalmente). Como queremos que $u - \text{proj}_v(u)$ seja ortogonal a $v$:
 
 $$(u-kv)\cdot v = 0$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231030221606.png)
+    ![](../../assets/faculdade/periodo1/20231030221606.webp)
 
 Isolando $k$: $u\cdot v - k(v\cdot v) = 0 \Rightarrow k = \dfrac{u\cdot v}{v\cdot v}$. Substituindo de volta:
 
@@ -213,7 +213,7 @@ $$\text{proj}_v(u) = \left(\frac{u\cdot v}{v\cdot v}\right)v$$
 !!! example "Exemplo"
     Dados $A=(1,1,1)$, $B=(2,3,0)$, $C=(1,2,4)$, encontre o pé da altura relativa ao vértice $A$.
 
-    ![](../../assets/faculdade/periodo1/20231031195307.png)
+    ![](../../assets/faculdade/periodo1/20231031195307.webp)
 
     Sejam $BA = A-B = (-1,-2,1)$ e $BC = C-B = (-1,-1,4)$. O pé da altura $P_a$ é $P_a = B + \text{proj}_{BC}(BA)$:
 
@@ -228,14 +228,14 @@ Dados dois vetores $v$ e $u$ no $\mathbb{R}^3$, o **produto vetorial** $v\times 
 Existem dois vetores ortogonais possíveis para um mesmo par $a,b$ que compartilham o mesmo ponto inicial; um deles é $a\times b$, e o outro — de sentido invertido — é $-a\times b$ ou, equivalentemente, $b\times a$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231108205413.png)
+    ![](../../assets/faculdade/periodo1/20231108205413.webp)
 
 O produto vetorial mede o quanto dois vetores apontam em direções diferentes. Diferente do produto escalar (que retorna um número), o produto vetorial **retorna outro vetor**. Notação: $v\times u$.
 
 **Base canônica.** Em álgebra linear, uma **base** de um espaço vetorial é um conjunto de vetores linearmente independentes que geram esse espaço (voltaremos a essa definição formalmente mais adiante). A **base canônica** é a base mais primitiva: no $\mathbb{R}^3$, é dada pelo conjunto $\{(1,0,0),(0,1,0),(0,0,1)\}$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231108204721.png)
+    ![](../../assets/faculdade/periodo1/20231108204721.webp)
 
 Por convenção, chamamos $(1,0,0)$ de $i$, $(0,1,0)$ de $j$ e $(0,0,1)$ de $k$ — logo, a base canônica do $\mathbb{R}^3$ é $\{i,j,k\}$. Qualquer vetor pode ser escrito como combinação desses três:
 
@@ -249,14 +249,14 @@ $$(x,y,z) = (x,0,0)+(0,y,0)+(0,0,z) = x(1,0,0)+y(0,1,0)+z(0,0,1) = xi+yj+zk$$
 $$u\times v = \det\begin{pmatrix} i & j & k \\ a & b & c \\ d & e & f \end{pmatrix}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231108205655.png)
+    ![](../../assets/faculdade/periodo1/20231108205655.webp)
 
 **Como calcular o determinante de uma matriz $3\times3$ (Regra de Sarrus).** Repetem-se as duas primeiras colunas à direita da matriz; somam-se os produtos das três diagonais "descendo" (da esquerda para a direita) e subtraem-se os produtos das três diagonais "subindo":
 
 $$\det = (a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}) - (a_{13}a_{22}a_{31}+a_{11}a_{23}a_{32}+a_{12}a_{21}a_{33})$$
 
 ??? note "Foto do quadro (Regra de Sarrus)"
-    ![](../../assets/faculdade/periodo1/20231108205828.png)
+    ![](../../assets/faculdade/periodo1/20231108205828.webp)
 
 !!! example "Exemplo"
     $u=(1,2,-3)$ e $v=(4,1,5)$:
@@ -266,7 +266,7 @@ $$\det = (a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}) - (a_{13}a_{
     $$= 10i - 12j + k - 8k + 3i - 5j = 13i - 17j - 7k$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231108205800.png)
+        ![](../../assets/faculdade/periodo1/20231108205800.webp)
 
     $(13,-17,-7)$ é o vetor ortogonal resultante. Para checar a ortogonalidade, basta fazer o produto escalar com cada um dos vetores originais (deve dar $0$):
 
@@ -285,7 +285,7 @@ $$\det = (a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}) - (a_{13}a_{
 $$\text{área do paralelogramo} = \|u\times v\|$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231108214940.png)
+    ![](../../assets/faculdade/periodo1/20231108214940.webp)
 
 Como consequência, a área do triângulo formado por $u$ e $v$ é metade disso:
 
@@ -294,7 +294,7 @@ $$\text{área do triângulo} = \frac{\|u\times v\|}{2}$$
 Outra forma de calcular a área do paralelogramo é por meio da projeção ortogonal:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231108215843.png)
+    ![](../../assets/faculdade/periodo1/20231108215843.webp)
 
 $$\text{área do paralelogramo} = \|v\|\cdot\|u-\text{proj}_v(u)\|$$
 
@@ -305,7 +305,7 @@ Ainda outra forma, usando o seno do ângulo entre os vetores:
 (com $b=u$, $a=v$)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231108220613.png)
+    ![](../../assets/faculdade/periodo1/20231108220613.webp)
 
 Como $\sin(\theta) = h/\|u\|$ (cateto oposto sobre hipotenusa), $h = \|u\|\sin(\theta)$. Logo:
 
@@ -324,7 +324,7 @@ onde a área da base é $\|u\times v\|$ (o paralelogramo formado por dois dos ve
 ### Circunferência
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231026075643.png)
+    ![](../../assets/faculdade/periodo1/20231026075643.webp)
 
 **Equação reduzida:** $(x-x_c)^2+(y-y_c)^2 = r^2$, onde $(x_c,y_c)$ é o centro e $r$ o raio.
 
@@ -352,9 +352,9 @@ $$ax^2+bxy+cy^2+dx+ey+f = 0$$
 | **Parábola** | $y'=\dfrac{1}{4A}x'^2$ (ou, com os eixos trocados, $x'=\dfrac{1}{4A}y'^2$) |
 
 ??? note "Fotos do quadro (equações de cada cônica)"
-    ![](../../assets/faculdade/periodo1/20231026074215.png)
-    ![](../../assets/faculdade/periodo1/20231026074246.png)
-    ![](../../assets/faculdade/periodo1/20231026074328.png)
+    ![](../../assets/faculdade/periodo1/20231026074215.webp)
+    ![](../../assets/faculdade/periodo1/20231026074246.webp)
+    ![](../../assets/faculdade/periodo1/20231026074328.webp)
 
 ### Esfera
 
@@ -379,7 +379,7 @@ Quando o centro está na origem $(0,0,0)$: $x^2+y^2+z^2=r^2$.
 Dados um ponto $P=(x_0,y_0)$ e um vetor $v=(a,b)$, qual é o lugar geométrico dos pontos $Q$ tais que $Q-P$ é ortogonal a $v$?
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231113112307.png)
+    ![](../../assets/faculdade/periodo1/20231113112307.webp)
 
 Chamando $Q-P$ de $u$, para que $u$ seja ortogonal a $v$, precisamos de $u\cdot v=0$:
 
@@ -388,7 +388,7 @@ $$\big((x,y)-(x_0,y_0)\big)\cdot(a,b) = 0 \;\Rightarrow\; a(x-x_0)+b(y-y_0) = 0$
 (onde $r$ é a reta resultante)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231113112916.png)
+    ![](../../assets/faculdade/periodo1/20231113112916.webp)
 
 Essa é a forma **cartesiana** de uma reta: $v=(a,b)$ é o **vetor normal** da reta (perpendicular a ela).
 
@@ -398,7 +398,7 @@ Essa é a forma **cartesiana** de uma reta: $v=(a,b)$ é o **vetor normal** da r
     $$r = \{(x,y)\in\mathbb{R}^2 \mid 2(x-5)+1(y-(-3))=0\} = \{2x-10+y+3=0\} = \{2x+y-7=0\}$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231113113139.png)
+        ![](../../assets/faculdade/periodo1/20231113113139.webp)
 
 !!! example "Exemplo: interseção entre $R: 2x+y=-3$ e $S: -3x+2y=1$"
     Resolvendo o sistema $2\times2$ formado por $R$ e $S$: multiplicando a 1ª equação por $-2$,
@@ -408,7 +408,7 @@ Essa é a forma **cartesiana** de uma reta: $v=(a,b)$ é o **vetor normal** da r
     Substituindo em $R$: $2(-1)+y=-3 \Rightarrow y=-1$. Logo $R\cap S = \{(-1,-1)\}$.
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231113113559.png)
+        ![](../../assets/faculdade/periodo1/20231113113559.webp)
 
 ### Posições relativas de duas retas no $\mathbb{R}^2$
 
@@ -440,12 +440,12 @@ Essa é a forma **cartesiana** de uma reta: $v=(a,b)$ é o **vetor normal** da r
     Subtraindo a 1ª da 2ª: $4a-4b=0 \Rightarrow a=b$. Substituindo na 1ª: $a-2a+c=0 \Rightarrow -a+c=0 \Rightarrow c=a$. Logo a reta é $r: ax+ay+a=0 \Rightarrow a(x+y+1)=0 \Rightarrow r: x+y+1=0$ — o mesmo resultado.
 
     ??? note "Fotos do quadro (resolução completa)"
-        ![](../../assets/faculdade/periodo1/20231113114142.png)
-        ![](../../assets/faculdade/periodo1/20231113114204.png)
-        ![](../../assets/faculdade/periodo1/20231113114530.png)
-        ![](../../assets/faculdade/periodo1/20231113114634.png)
-        ![](../../assets/faculdade/periodo1/20231113114646.png)
-        ![](../../assets/faculdade/periodo1/20231113115010.png)
+        ![](../../assets/faculdade/periodo1/20231113114142.webp)
+        ![](../../assets/faculdade/periodo1/20231113114204.webp)
+        ![](../../assets/faculdade/periodo1/20231113114530.webp)
+        ![](../../assets/faculdade/periodo1/20231113114634.webp)
+        ![](../../assets/faculdade/periodo1/20231113114646.webp)
+        ![](../../assets/faculdade/periodo1/20231113115010.webp)
 
 ### Forma explícita (paramétrica) de retas
 
@@ -456,8 +456,8 @@ $$Q(t) = A + t\cdot v, \quad t\in\mathbb{R}$$
 Em coordenadas, com $A=(x_0,y_0)$ e $v=(a,b)$: $Q=(x,y)=(x_0+at,\, y_0+bt)$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231113115842.png)
-    ![](../../assets/faculdade/periodo1/20231113115900.png)
+    ![](../../assets/faculdade/periodo1/20231113115842.webp)
+    ![](../../assets/faculdade/periodo1/20231113115900.webp)
 
 Aqui, $v$ é o **vetor diretor** da reta (um vetor com a mesma direção dessa reta); $x, x_0, a$ correspondem ao eixo $x$, e $y, y_0, b$ ao eixo $y$.
 
@@ -519,7 +519,7 @@ Dados dois pontos $A$ e $B$, com $v=B-A$ (logo $B=A+v$), a reta por $A$ na dire�
 $$P(t) = A+tv = (x_0+at,\, y_0+bt,\, z_0+ct)$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231115214251.png)
+    ![](../../assets/faculdade/periodo1/20231115214251.webp)
 
 !!! example "Exemplo: reta por $A=(3,-2,1)$ na direção de $v=(5,2,4)$"
     $$r: \{x=3+5t,\; y=-2+2t,\; z=1+4t\}$$
@@ -550,8 +550,8 @@ Expandindo, chegamos à forma geral do plano:
 $$\pi = \{(x,y,z)\in\mathbb{R}^3 \mid ax+by+cz+d=0\}, \quad \text{onde } d = -(ax_0+by_0+cz_0)$$
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231115220620.png)
-    ![](../../assets/faculdade/periodo1/20231115220811.png)
+    ![](../../assets/faculdade/periodo1/20231115220620.webp)
+    ![](../../assets/faculdade/periodo1/20231115220811.webp)
 
 !!! example "Exemplo"
     $P=(3,7,-2)$, $v=(4,-1,2)$. O plano ortogonal a $v$ passando por $P$:
@@ -576,8 +576,8 @@ Dados $\pi_1: ax+by+cz+d=0$ e $\pi_2: ex+fy+gz+h=0$, logo, a reta $r = \pi_1\cap
 $$r = \left\{(x,y,z)\in\mathbb{R}^3 \;\middle|\; \begin{cases}ax+by+cz+d=0\\ex+fy+gz+h=0\end{cases}\right\}$$
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231115223633.png)
-    ![](../../assets/faculdade/periodo1/20231115223816.png)
+    ![](../../assets/faculdade/periodo1/20231115223633.webp)
+    ![](../../assets/faculdade/periodo1/20231115223816.webp)
 
 !!! example "Exemplo: de reta paramétrica para interseção de planos"
     $r: \{x=1-2t,\, y=3+2t,\, z=-1-t\}$. O vetor diretor é $(-2,2,-1)$.
@@ -595,7 +595,7 @@ $$r = \left\{(x,y,z)\in\mathbb{R}^3 \;\middle|\; \begin{cases}ax+by+cz+d=0\\ex+f
 
     $$\pi_2: 1(x-1)+0(y-3)+(-2)(z+1) = x-2z-3=0$$
 
-    ![](../../assets/faculdade/periodo1/20231115225752.png)
+    ![](../../assets/faculdade/periodo1/20231115225752.webp)
 
     **Forma algébrica alternativa:** isolamos $t$ em um dos eixos de $r$ e substituímos nos outros dois. De $z=-1-t$, $t=-1-z$:
 
@@ -607,14 +607,14 @@ $$r = \left\{(x,y,z)\in\mathbb{R}^3 \;\middle|\; \begin{cases}ax+by+cz+d=0\\ex+f
     $s: \{2x-y+2z=1,\; x+y-3z=4\}$. Os vetores normais são $w=(2,-1,2)$ e $u=(1,1,-3)$.
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231116010517.png)
+        ![](../../assets/faculdade/periodo1/20231116010517.webp)
 
     O produto vetorial $w\times u$ gera um vetor $v$ ortogonal a ambos — e, portanto, paralelo à reta de interseção $s$. Após achar $v$, basta um ponto qualquer de $s$ para montar a forma paramétrica.
 
     $$w\times u = \det\begin{pmatrix} i & j & k \\ 2 & -1 & 2 \\ 1 & 1 & -3 \end{pmatrix} = (1,8,3)$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231116010655.png)
+        ![](../../assets/faculdade/periodo1/20231116010655.webp)
 
     Arbitrando $z=0$: $2x-y=1$ e $x+y=4$. Somando as equações: $x=5/3$, e substituindo, $y=7/3$. Logo $P=(5/3,7/3,0)$.
 
@@ -642,7 +642,7 @@ $$r = \left\{(x,y,z)\in\mathbb{R}^3 \;\middle|\; \begin{cases}ax+by+cz+d=0\\ex+f
     A circunferência $\pi\cap E$ tem centro $C_0=(0,-3,1)$ e raio $\sqrt{10}$.
 
     ??? note "Fotos do quadro (resolução completa)"
-        ![](../../assets/faculdade/periodo1/20231121200612.png)
+        ![](../../assets/faculdade/periodo1/20231121200612.webp)
 
 !!! tip "Importante"
     Na descrição cartesiana, o vetor diretor tem o mesmo sentido do plano, reta, etc.
@@ -656,15 +656,15 @@ $$(u\times v)\cdot w = \det\begin{pmatrix} u_x & u_y & u_z \\ v_x & v_y & v_z \\
 O **módulo** desse valor é o volume do paralelepípedo formado pelos três vetores. Se o produto misto for $0$, os vetores são coplanares (não formam um paralelepípedo com volume positivo) — e, no caso de retas, isso indica que elas não são reversas.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231121204349.png)
+    ![](../../assets/faculdade/periodo1/20231121204349.webp)
 
 ## Posições relativas de retas no espaço
 
 No $\mathbb{R}^3$, duas retas podem ser paralelas, coincidentes, concorrentes ou **reversas** (não se cruzam e não são paralelas — só é possível em três ou mais dimensões).
 
 ??? note "Diagramas de referência (posições relativas de retas e planos)"
-    ![](../../assets/faculdade/periodo1/20231121205918.png)
-    ![](../../assets/faculdade/periodo1/20231121202635.png)
+    ![](../../assets/faculdade/periodo1/20231121205918.webp)
+    ![](../../assets/faculdade/periodo1/20231121202635.webp)
 
 !!! note
     Retas reversas não ocorrem no $\mathbb{R}^2$.
@@ -675,7 +675,7 @@ No $\mathbb{R}^3$, duas retas podem ser paralelas, coincidentes, concorrentes ou
 - Vetores diretores **não múltiplos**? Têm **interseção**? Se sim, são **concorrentes**; se não, são **reversas**.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231121210142.png)
+    ![](../../assets/faculdade/periodo1/20231121210142.webp)
 
 !!! example "Exemplos"
     **$r: \{x=1+t,y=2-t\}$ e $s: 2x+3y-3=0$:** o vetor diretor de $r$ é $(1,-1)$ e o normal de $s$ é $(2,3)$. O produto escalar entre eles é diferente de $0$, logo (estando no $\mathbb{R}^2$) as retas são concorrentes. Verificando: $2(1+t)+3(2-t)-3=0 \Rightarrow t=5$; substituindo em $r$: $x=6, y=-3$. Interseção: $(6,-3)$.
@@ -683,7 +683,7 @@ No $\mathbb{R}^3$, duas retas podem ser paralelas, coincidentes, concorrentes ou
     **$r:\{x=1+t,y=2-t\}$ e $s: 3x+3y-5=0$:** o vetor diretor de $r$ é $(1,-1)$ e o normal de $s$ é $(3,3)$. Como $(1,-1)\cdot(3,3)=3-3=0$, a direção de $r$ é perpendicular ao normal de $s$ — ou seja, $r$ é paralela a $s$ (ou coincidente com ela). Testamos um ponto de $r$, $P=(1,2)$, em $s$: $3(1)+3(2)-5=4\neq0$, logo $P\notin s$ e as retas **não** são coincidentes — são **paralelas**. Confirmando por substituição direta: $3(1+t)+3(2-t)-5=0 \Rightarrow 3+3t+6-3t-5=0 \Rightarrow 4=0$ (falso, nenhuma solução — consistente com retas paralelas sem interseção; se fossem coincidentes, teríamos $0=0$, verdadeiro para qualquer $t$).
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231121212111.png)
+        ![](../../assets/faculdade/periodo1/20231121212111.webp)
 
     **$\pi_1: 2x+y-2z=5$ e $\pi_2: x+2y+2z=1$:** vetores normais $(2,1,-2)$ e $(1,2,2)$ não são múltiplos entre si, logo os planos são concorrentes (se fossem retas, haveria também a possibilidade de serem reversas).
 
@@ -694,7 +694,7 @@ No $\mathbb{R}^3$, duas retas podem ser paralelas, coincidentes, concorrentes ou
     Igualando: $1+2t=2-3t \Rightarrow 5t=1 \Rightarrow t=\frac15$, e então $q=2t-1=-\frac35$. Verificando na coordenada $z$: $z_r=-1-t=-\frac65$ e $z_s=1-q=\frac85$. Como $-\frac65\neq\frac85$, não há ponto comum nas três coordenadas simultaneamente — as retas são **reversas**.
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231121214035.png)
+        ![](../../assets/faculdade/periodo1/20231121214035.webp)
 
     Em geral: calculamos $t$ e $q$ a partir de duas coordenadas e substituímos na terceira; se os resultados diferirem, não há interseção e as retas são reversas.
 
@@ -709,7 +709,7 @@ Definimos a distância entre duas regiões $A$ (com pontos $P$) e $B$ (com ponto
 $$d_{AB} = \sqrt{(x_b-x_a)^2+(y_b-y_a)^2}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231121221753.png)
+    ![](../../assets/faculdade/periodo1/20231121221753.webp)
 
 !!! example "Exemplo"
     Distância entre $P=(43,-76)$ e $Q=(-87,114)$:
@@ -717,7 +717,7 @@ $$d_{AB} = \sqrt{(x_b-x_a)^2+(y_b-y_a)^2}$$
     $$\|Q-P\| = \sqrt{(-87-43)^2+(114-(-76))^2} = \sqrt{53000}$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231121225114.png)
+        ![](../../assets/faculdade/periodo1/20231121225114.webp)
 
 **Ponto a reta.** Para achar a distância entre um ponto $P=(x_0,y_0)$ e uma reta $r: ax+by+c=0$, buscamos uma reta $s$ ortogonal a $r$ que passa por $P$, encontramos o ponto de interseção $Q_2 = s\cap r$, e calculamos $\|P-Q_2\|$.
 
@@ -728,10 +728,10 @@ $$a(x_0+at)+b(y_0+bt)+c=0 \;\Rightarrow\; (a^2+b^2)t+ax_0+by_0+c=0 \;\Rightarrow
 o que dá o ponto de interseção $Q_2 = \left(x_0-a\cdot\dfrac{ax_0+by_0+c}{a^2+b^2},\; y_0-b\cdot\dfrac{ax_0+by_0+c}{a^2+b^2}\right)$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231121222925.png)
-    ![](../../assets/faculdade/periodo1/20231121222423.png)
-    ![](../../assets/faculdade/periodo1/20231121222508.png)
-    ![](../../assets/faculdade/periodo1/20231121223003.png)
+    ![](../../assets/faculdade/periodo1/20231121222925.webp)
+    ![](../../assets/faculdade/periodo1/20231121222423.webp)
+    ![](../../assets/faculdade/periodo1/20231121222508.webp)
+    ![](../../assets/faculdade/periodo1/20231121223003.webp)
 
 Logo, $\text{dist}(P,r) = \text{dist}(P,Q_2) = \|P-Q_2\|$:
 
@@ -742,14 +742,14 @@ Que é equivalente a (os termos $x_0$ e $y_0$ se cancelam, sobrando as frações
 $$d(P,r) = \sqrt{\frac{a^2(ax_0+by_0+c)^2}{(a^2+b^2)^2}+\frac{b^2(ax_0+by_0+c)^2}{(a^2+b^2)^2}} = \sqrt{\frac{(a^2+b^2)(ax_0+by_0+c)^2}{(a^2+b^2)^2}} = \frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$$
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231121223050.png)
-    ![](../../assets/faculdade/periodo1/20231121223101.png)
-    ![](../../assets/faculdade/periodo1/20231121223141.png)
+    ![](../../assets/faculdade/periodo1/20231121223050.webp)
+    ![](../../assets/faculdade/periodo1/20231121223101.webp)
+    ![](../../assets/faculdade/periodo1/20231121223141.webp)
 
 Chegando à fórmula direta da distância entre ponto e reta. Em resumo, o método é: (1) achar uma reta $S:(x_0,y_0)+t(a,b)$ perpendicular a $R$ passando por $P$; (2) achar a interseção $P'$ de $S$ e $R$; (3) calcular a distância de $P$ para $P'$ — mas a fórmula fechada abaixo evita ter que repetir esses passos toda vez:
 
 ??? note "Foto do quadro (resumo do método)"
-    ![](../../assets/faculdade/periodo1/20231121223240.png)
+    ![](../../assets/faculdade/periodo1/20231121223240.webp)
 
 $$\text{dist}(P,r) = \frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$$
 
@@ -759,12 +759,12 @@ onde $(x_0,y_0)$ são as coordenadas de $P$, e $a,b,c$ vêm diretamente da forma
     $$\text{dist}(P,r) = \frac{|5(6)+(-3)(17)+(-40)|}{\sqrt{5^2+(-3)^2}} = \frac{|30-51-40|}{\sqrt{34}} = \frac{61}{\sqrt{34}}$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231121224702.png)
+        ![](../../assets/faculdade/periodo1/20231121224702.webp)
 
 **Reta a reta (paralelas).** Se as retas forem paralelas, podemos pegar um ponto de uma delas e calcular a distância desse ponto até a outra reta (usando a fórmula de ponto a reta acima). Se não forem paralelas, existirá um ponto de interseção, e a distância entre as retas será $0$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231121225418.png)
+    ![](../../assets/faculdade/periodo1/20231121225418.webp)
 
 !!! example "Exemplo: distância entre $r: 2x+2y-3=0$ e $s: 3x+3y-5=0$"
     Primeiro verificamos que as retas são paralelas, pois os vetores normais, $(2,2)$ e $(3,3)$, são múltiplos entre si. Escolhemos um ponto $P$ em $r$ (com $x=0$): $2(0)+2y-3=0 \Rightarrow y=\tfrac32$, logo $P=(0,\tfrac32)$.
@@ -772,7 +772,7 @@ onde $(x_0,y_0)$ são as coordenadas de $P$, e $a,b,c$ vêm diretamente da forma
     $$\text{dist}(r,s) = \text{dist}(P,s) = \frac{\left|3(0)+3\left(\tfrac32\right)+(-5)\right|}{\sqrt{3^2+3^2}} = \frac{\left|-\tfrac12\right|}{3\sqrt2} = \frac{1}{6\sqrt2}$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231121233544.png)
+        ![](../../assets/faculdade/periodo1/20231121233544.webp)
 
 !!! example "Exemplo: distância entre circunferência e reta"
     $C: (x-2)^2+(y+3)^2=25$ (centro $(2,-3)$, raio $5$) e $r: 4x-5y-30=0$.
@@ -782,7 +782,7 @@ onde $(x_0,y_0)$ são as coordenadas de $P$, e $a,b,c$ vêm diretamente da forma
     Como $\text{dist}(\text{centro},r) < \text{raio} = 5$, a reta corta a circunferência em dois pontos, logo $\text{dist}(C,r)=0$. (Em geral, se $\text{dist}(\text{centro},r) > \text{raio}$, a reta não intercepta a circunferência, e $\text{dist}(C,r) = \text{dist}(\text{centro},r) - \text{raio}$.)
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231121234527.png)
+        ![](../../assets/faculdade/periodo1/20231121234527.webp)
 
 ### Distância no $\mathbb{R}^3$
 
@@ -791,7 +791,7 @@ onde $(x_0,y_0)$ são as coordenadas de $P$, e $a,b,c$ vêm diretamente da forma
 $$d = \sqrt{(x_1-x_0)^2+(y_1-y_0)^2+(z_1-z_0)^2}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231121234706.png)
+    ![](../../assets/faculdade/periodo1/20231121234706.webp)
 
 !!! example "Exemplo"
     Distância entre $P=(15,32,-4)$ e $Q=(12,12,32)$:
@@ -799,14 +799,14 @@ $$d = \sqrt{(x_1-x_0)^2+(y_1-y_0)^2+(z_1-z_0)^2}$$
     $$\text{dist}(P,Q) = \sqrt{(12-15)^2+(12-32)^2+(32-(-4))^2} = \sqrt{1705}$$
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231122001713.png)
+        ![](../../assets/faculdade/periodo1/20231122001713.webp)
 
 **Ponto a reta.** Também segue a mesma lógica, com uma coordenada extra. Para $A=(x_a,y_a,z_a)$ e $r: ax+by+cz+d=0$ com vetor normal $(a,b,c)$:
 
 $$\text{dist}(P,r) = \frac{|ax_a+by_a+cz_a+d|}{\|(a,b,c)\|}$$
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231122000044.png)
+    ![](../../assets/faculdade/periodo1/20231122000044.webp)
 
 **Outro método.** Dados um ponto $Q$ qualquer da reta $r$, seu vetor diretor $v$, e o ponto $P$ cuja distância a $r$ queremos:
 
@@ -815,7 +815,7 @@ $$d(P,r) = \left\|\overrightarrow{QP} - \text{proj}_v\!\left(\overrightarrow{QP}
 ou seja, a distância é a norma do "resíduo" de $\overrightarrow{QP}$ depois de remover sua componente na direção de $r$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231123073829.png)
+    ![](../../assets/faculdade/periodo1/20231123073829.webp)
 
 !!! example "Exemplo: $P=(2,3,1)$; $r: 4x-y+2z-10=0$"
     $$\text{dist}(P,r) = \frac{|4(2)+(-1)(3)+2(1)+(-10)|}{\sqrt{4^2+(-1)^2+2^2}} = \frac{|8-3+2-10|}{\sqrt{21}} = \frac{3}{\sqrt{21}}$$
@@ -825,8 +825,8 @@ ou seja, a distância é a norma do "resíduo" de $\overrightarrow{QP}$ depois d
 $P=(x_0,y_0,z_0)$; $\pi: ax+by+cz+d=0$ com vetor normal $(a,b,c)$. A reta auxiliar é $r: \{x=x_0+at,\, y=y_0+bt,\, z=z_0+ct\}$. Substituindo $r$ em $\pi$: $a(x_0+at)+b(y_0+bt)+c(z_0+ct)+d=0 \Rightarrow t = \dfrac{-ax_0-by_0-cz_0-d}{a^2+b^2+c^2}$, o que dá o ponto $Q=r(t)$. A distância entre $Q$ e $P$ é a distância buscada: $\text{dist}(P,\pi)=\text{dist}(P,Q)=\dfrac{|ax_0+by_0+cz_0+d|}{\sqrt{a^2+b^2+c^2}}$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231122002452.png)
-    ![](../../assets/faculdade/periodo1/20231122002643.png)
+    ![](../../assets/faculdade/periodo1/20231122002452.webp)
+    ![](../../assets/faculdade/periodo1/20231122002643.webp)
 
 Alternativamente, podemos substituir diretamente as coordenadas de $P$ e o vetor normal de $\pi$ na fórmula geral:
 
@@ -835,7 +835,7 @@ $$\text{dist}(P,\pi) = \frac{|ax_0+by_0+cz_0+d|}{\sqrt{a^2+b^2+c^2}}$$
 Em resumo, o método é: (1) achar uma reta ortogonal ao plano que passa por $P$ (o vetor normal do plano é o vetor diretor dessa reta); (2) calcular a interseção do plano com a reta, obtendo $Q$; (3) calcular a distância de $P$ a $Q$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231122002721.png)
+    ![](../../assets/faculdade/periodo1/20231122002721.webp)
 
 !!! example "Exemplo"
     $E: (x-1)^2+(y+1)^2+(z-2)^2=16$ (esfera, centro $(1,-1,2)$, raio $4$) e $\pi: 2x-5y+3z+15=0$. Qual $\text{dist}(E,\pi)$?
@@ -847,13 +847,13 @@ Em resumo, o método é: (1) achar uma reta ortogonal ao plano que passa por $P$
     $$\text{dist}(E,\pi) = \text{dist}(\text{centro},\pi) - 4 = \frac{28}{\sqrt{38}} - 4$$
 
     ??? note "Fotos do quadro (resolução completa)"
-        ![](../../assets/faculdade/periodo1/20231122003654.png)
+        ![](../../assets/faculdade/periodo1/20231122003654.webp)
 
 **Reta a plano.** Mesma lógica da distância entre ponto e plano: pegamos um ponto $P$ na reta $r$, construímos uma reta $s$ perpendicular ao plano passando por $P$, encontramos a interseção $Q$ de $s$ com o plano, e calculamos $\text{dist}(P,Q)$ — ou, diretamente, $\text{dist}(P,\pi)=\dfrac{|ax_0+by_0+cz_0+d|}{\sqrt{a^2+b^2+c^2}}$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231122003839.png)
-    ![](../../assets/faculdade/periodo1/20231122003850.png)
+    ![](../../assets/faculdade/periodo1/20231122003839.webp)
+    ![](../../assets/faculdade/periodo1/20231122003850.webp)
 
 !!! example "Exemplo: distância entre $\pi: 2x-3y+z-5=0$ e $r:\{x=1+t,\, y=-2t,\, z=3t-2\}$"
     Primeiro testamos se $r$ intercepta $\pi$, substituindo as coordenadas de $r$ na equação de $\pi$:
@@ -863,7 +863,7 @@ Em resumo, o método é: (1) achar uma reta ortogonal ao plano que passa por $P$
     Substituindo de volta em $r$: $P=\left(\frac{16}{11},-\frac{10}{11},-\frac{7}{11}\right)$. Como esse ponto satisfaz $\pi$ por construção, $\text{dist}(P,\pi)=0$ — ou seja, a reta $r$ **intercepta** o plano $\pi$ (a distância entre eles é $0$).
 
     ??? note "Fotos do quadro (resolução completa)"
-        ![](../../assets/faculdade/periodo1/20231122011000.png)
+        ![](../../assets/faculdade/periodo1/20231122011000.webp)
 
 **Reta a reta.**
 
@@ -872,27 +872,27 @@ Em resumo, o método é: (1) achar uma reta ortogonal ao plano que passa por $P$
     - *Método 1:* achamos um ponto $P$ de uma das retas $R$, um plano que contém $P$ e tem como normal o vetor diretor da outra reta $S$, e a interseção desse plano com $S$ (o ponto $Q$). A distância é a norma da diferença entre $P$ e $Q$.
 
         ??? note "Fotos do quadro (Método 1)"
-            ![](../../assets/faculdade/periodo1/20231122103056.png)
-            ![](../../assets/faculdade/periodo1/20231122103034.png)
+            ![](../../assets/faculdade/periodo1/20231122103056.webp)
+            ![](../../assets/faculdade/periodo1/20231122103034.webp)
 
     - *Método 2:* tomamos dois pontos quaisquer, um em cada reta, formando um vetor $v$ (a diferença entre eles). Projetamos $v$ sobre o vetor diretor $u$ de uma das retas, obtendo $\text{proj}_u(v) = \dfrac{v\cdot u}{u\cdot u}u$. A distância é a norma de $v - \text{proj}_u(v)$.
 
         ??? note "Fotos do quadro (Método 2)"
-            ![](../../assets/faculdade/periodo1/20231122103109.png)
-            ![](../../assets/faculdade/periodo1/20231122103044.png)
+            ![](../../assets/faculdade/periodo1/20231122103109.webp)
+            ![](../../assets/faculdade/periodo1/20231122103044.webp)
 
         Também pode ser expresso em termos do produto vetorial: dados $u$ e $v$ os vetores diretores das duas retas e $w=\overrightarrow{QP}$ (com $Q$ em uma reta e $P$ na outra), a distância é a norma da projeção de $w$ sobre $u\times v$:
 
         $$d(r,s) = \left\|\text{proj}_{u\times v}(w)\right\|$$
 
         ??? note "Foto do quadro"
-            ![](../../assets/faculdade/periodo1/20231123073709.png)
+            ![](../../assets/faculdade/periodo1/20231123073709.webp)
 
 - **Reversas:** encontramos um par de planos paralelos, cada um contendo uma das retas. Calculando o produto vetorial entre os vetores diretores das retas, obtemos o vetor normal comum a esses planos; depois, basta calcular a distância entre uma reta e o plano que contém a outra.
 
     ??? note "Fotos do quadro"
-        ![](../../assets/faculdade/periodo1/20231122103615.png)
-        ![](../../assets/faculdade/periodo1/20231122103625.png)
+        ![](../../assets/faculdade/periodo1/20231122103615.webp)
+        ![](../../assets/faculdade/periodo1/20231122103625.webp)
 
     !!! example "Exemplo: calcule a distância entre $r:\{x=t,\,y=2,\,z=-1+3t\}$ e $s:\{x=2+t,\,y=2+4t,\,z=-3+2t\}$"
         Vetor diretor de $r$: $v=(1,0,3)$; vetor diretor de $s$: $u=(1,4,2)$. Pontos: $P=(0,2,-1)\in r$ (tomando $t=0$) e $Q=(2,2,-3)\in s$ (tomando $t=0$).
@@ -902,7 +902,7 @@ Em resumo, o método é: (1) achar uma reta ortogonal ao plano que passa por $P$
         $$v\times u = \det\begin{pmatrix} i & j & k \\ -3 & 1 & -2 \\ 1 & 1 & 2 \end{pmatrix} = (4,4,-4)$$
 
         ??? note "Foto do quadro"
-            ![](../../assets/faculdade/periodo1/20231122111123.png)
+            ![](../../assets/faculdade/periodo1/20231122111123.webp)
 
         Encontramos os dois planos; como o produto vetorial entre os dois vetores diretores é diferente de $0$, as retas são concorrentes ou reversas. Usando a normal $(4,4,-4)$ (ou, simplificando, $(1,1,-1)$) e cada um dos pontos:
 
@@ -919,7 +919,7 @@ Em resumo, o método é: (1) achar uma reta ortogonal ao plano que passa por $P$
         $$d(r,s) = d(P,\pi_2) = \frac{|1\cdot1+1\cdot2+(-1)\cdot(-1)+(-7)|}{\sqrt{1^2+1^2+(-1)^2}} = \frac{|1+2+1-7|}{\sqrt3} = \frac{3}{\sqrt3} = \sqrt3$$
 
         ??? note "Foto do quadro"
-            ![](../../assets/faculdade/periodo1/20231122111156.png)
+            ![](../../assets/faculdade/periodo1/20231122111156.webp)
 
 ## Álgebra Linear
 
@@ -932,8 +932,8 @@ $$\begin{cases}a_{11}x_1+a_{12}x_2+\dots+a_{1n}x_n=b_1\\a_{21}x_1+a_{22}x_2+\dot
 Os $a_{ij}$ são os **coeficientes** do sistema; $x_1,x_2,\dots,x_n$ são as **incógnitas**; e $b_1,b_2,\dots,b_m$ são os **termos independentes**.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231130110110.png)
-    ![](../../assets/faculdade/periodo1/20231130110140.png)
+    ![](../../assets/faculdade/periodo1/20231130110110.webp)
+    ![](../../assets/faculdade/periodo1/20231130110140.webp)
 
 !!! example "Exemplo"
     $$\begin{cases}2x_1-3x_3+5x_5=-2\\x_2+x_3-4x_4+x_5=0\\4x_1-x_2+2x_3-5x_5=5\end{cases}$$
@@ -941,12 +941,12 @@ Os $a_{ij}$ são os **coeficientes** do sistema; $x_1,x_2,\dots,x_n$ são as **i
     Sistema linear com 3 equações e 5 incógnitas.
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231130110203.png)
+        ![](../../assets/faculdade/periodo1/20231130110203.webp)
 
 **Solução de um sistema $m\times n$.** É uma $n$-upla $(x_1,x_2,\dots,x_n)$ de valores reais tais que, substituídas as incógnitas, geram expressões numéricas verdadeiras em todas as equações do sistema.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231130110410.png)
+    ![](../../assets/faculdade/periodo1/20231130110410.webp)
 
 !!! example "Exemplo: a quádrupla $(1,-2,3,4)$ é solução do sistema $3\times4$: $\{2x_1-3x_2+4x_4=24;\; 3x_1+5x_2-x_3+x_4=-6;\; 4x_2-2x_3-3x_4=-26\}$?"
     Substituindo: $2(1)-3(-2)+4(4)=24 \Rightarrow 24=24$ (V); $3(1)+5(-2)-3+4=-6 \Rightarrow -6=-6$ (V); $4(-2)-2(3)-3(4)=-26 \Rightarrow -26=-26$ (V). Como as três equações são satisfeitas, $(1,-2,3,4)$ **é** solução.
@@ -954,8 +954,8 @@ Os $a_{ij}$ são os **coeficientes** do sistema; $x_1,x_2,\dots,x_n$ são as **i
     Já a quádrupla $(1,-2,2,4)$ **não** é solução: $2(1)-3(-2)+4(4)=24\Rightarrow24=24$ (V), mas $3(1)+5(-2)-2+4=-6\Rightarrow-5=-6$ (F) — como pelo menos uma equação falha, a quádrupla não é solução.
 
     ??? note "Fotos do quadro"
-        ![](../../assets/faculdade/periodo1/20231130110435.png)
-        ![](../../assets/faculdade/periodo1/20231130110445.png)
+        ![](../../assets/faculdade/periodo1/20231130110435.webp)
+        ![](../../assets/faculdade/periodo1/20231130110445.webp)
 
 ### Resolução de sistemas
 
@@ -964,17 +964,17 @@ Todo sistema linear admite exatamente um dos três tipos de conjunto-solução:
 **Solução única.** Existe exatamente uma $n$-upla $(x_1,x_2,\dots,x_n)$ que satisfaz todas as equações simultaneamente (ex.: $x_1=1,\,x_2=2,\,x_3=3,\dots,x_n=n$).
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231130110554.png)
+    ![](../../assets/faculdade/periodo1/20231130110554.webp)
 
 **Sem solução.** Nenhuma $n$-upla satisfaz todas as equações ao mesmo tempo — por exemplo, um sistema com $x_1+x_2+\dots+x_n=1$ e $x_1+x_2+\dots+x_n=2$ simultaneamente é impossível.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231130110606.png)
+    ![](../../assets/faculdade/periodo1/20231130110606.webp)
 
 **Soluções infinitas.** Para entender esse caso, precisamos do conceito de **matrizes de um sistema $m\times n$**.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231130110726.png)
+    ![](../../assets/faculdade/periodo1/20231130110726.webp)
 
 Podemos representar o sistema matricialmente, onde $A$ é a matriz dos coeficientes, $X$ é a matriz (coluna) das incógnitas e $b$ é a matriz (coluna) dos termos independentes, de modo que o sistema é $AX=b$:
 
@@ -983,8 +983,8 @@ $$A = \begin{pmatrix}a_{11}&a_{12}&\dots&a_{1n}\\a_{21}&a_{22}&\dots&a_{2n}\\\vd
 $A$ é a matriz dos coeficientes ($m\times n$); $X$ é a matriz (vetor-coluna) das incógnitas ($n\times1$); $b$ é a matriz (vetor-coluna) dos termos independentes ($m\times1$).
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231130110832.png)
-    ![](../../assets/faculdade/periodo1/20231130110843.png)
+    ![](../../assets/faculdade/periodo1/20231130110832.webp)
+    ![](../../assets/faculdade/periodo1/20231130110843.webp)
 
 !!! example "Exemplo: seja $S$ o sistema $3\times6$: $\{2x_1-3x_2+4x_6=1;\; x_2+3x_4-x_5=2;\; x_1+x_2+x_3-x_4+x_5-2x_6=2\}$"
     Pode ser representado matricialmente por $A\cdot X=b$, onde
@@ -992,8 +992,8 @@ $A$ é a matriz dos coeficientes ($m\times n$); $X$ é a matriz (vetor-coluna) d
     $$A = \begin{pmatrix}2&-3&0&0&0&4\\0&1&0&3&-1&0\\1&1&1&-1&1&-2\end{pmatrix}, \quad X=\begin{pmatrix}x_1\\x_2\\x_3\\x_4\\x_5\\x_6\end{pmatrix}, \quad b=\begin{pmatrix}1\\2\\2\end{pmatrix}$$
 
     ??? note "Fotos do quadro"
-        ![](../../assets/faculdade/periodo1/20231130110927.png)
-        ![](../../assets/faculdade/periodo1/20231130110945.png)
+        ![](../../assets/faculdade/periodo1/20231130110927.webp)
+        ![](../../assets/faculdade/periodo1/20231130110945.webp)
 
 **Por que sistemas arbitrários admitem infinitas soluções quando não admitem solução única?** No contexto matricial, a solução do sistema é uma matriz de números $\tilde{X}$ tal que, substituindo o vetor de incógnitas $X$, gera uma equação matricial verdadeira: $AX=b$, substituindo $\tilde{X}$ em $X$: $A\tilde{X}=b$ (V).
 
@@ -1014,13 +1014,13 @@ $$A(k\tilde{X}) = k\cdot A\tilde{X} = k\cdot0 = 0 \quad \text{(V)}$$
     $\tilde{X}=(2,1,-3,5)$ é solução, pois $A\tilde{X}=0$. Para $k=2$: $2\tilde{X}=(4,2,-6,10)$ também é solução, pois $A(2\tilde{X})=0$.
 
 ??? note "Fotos do quadro (demonstração e exemplos)"
-    ![](../../assets/faculdade/periodo1/20231130111211.png)
-    ![](../../assets/faculdade/periodo1/20231130111225.png)
-    ![](../../assets/faculdade/periodo1/20231130111351.png)
-    ![](../../assets/faculdade/periodo1/20231130111439.png)
-    ![](../../assets/faculdade/periodo1/20231130111454.png)
-    ![](../../assets/faculdade/periodo1/20231130111642.png)
-    ![](../../assets/faculdade/periodo1/20231130111848.png)
+    ![](../../assets/faculdade/periodo1/20231130111211.webp)
+    ![](../../assets/faculdade/periodo1/20231130111225.webp)
+    ![](../../assets/faculdade/periodo1/20231130111351.webp)
+    ![](../../assets/faculdade/periodo1/20231130111439.webp)
+    ![](../../assets/faculdade/periodo1/20231130111454.webp)
+    ![](../../assets/faculdade/periodo1/20231130111642.webp)
+    ![](../../assets/faculdade/periodo1/20231130111848.webp)
 
 Generalizando para um sistema não homogêneo $AX=b$ (com $b\neq0$) e seu **sistema homogêneo associado** $AX=0$: suponha que $\tilde{X}_1$ e $\tilde{X}_2$ são soluções do sistema geral, isto é, $A\tilde{X}_1=b$ (V) e $A\tilde{X}_2=b$ (V).
 
@@ -1032,7 +1032,7 @@ Generalizando para um sistema não homogêneo $AX=b$ (com $b\neq0$) e seu **sist
     O sistema homogêneo associado, $\{2x+y-z=0;\;x-y+z=0\}$, tem como solução a reta $r$ que passa pela origem; $2\tilde X$ **não** é solução do sistema original (apenas do homogêneo), o que ilustra que as infinitas soluções de um sistema não homogêneo formam uma reta deslocada da origem, não um subespaço passando por ela.
 
     ??? note "Foto do quadro"
-        ![](../../assets/faculdade/periodo1/20231130112053.png)
+        ![](../../assets/faculdade/periodo1/20231130112053.webp)
 
 Quando um sistema admite infinitas soluções, podemos descrevê-las geometricamente: se $\tilde{X}_1$ e $\tilde{X}_2$ são duas soluções diferentes, $\tilde{X}_2-\tilde{X}_1$ é um "vetor direção" ao longo do qual toda combinação com uma solução ainda é solução: $\tilde{X}_3 = \tilde{X}_1 + k(\tilde{X}_2-\tilde{X}_1)$ também é solução, para qualquer $k\in\mathbb{R}$.
 
@@ -1043,8 +1043,8 @@ $$A\tilde{X}_3 = A\big(\tilde{X}_1+k(\tilde{X}_2-\tilde{X}_1)\big) = \underbrace
 confirmando que $\tilde{X}_3$ também é solução do sistema $AX=b$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231130112652.png)
-    ![](../../assets/faculdade/periodo1/20231130112749.png)
+    ![](../../assets/faculdade/periodo1/20231130112652.webp)
+    ![](../../assets/faculdade/periodo1/20231130112749.webp)
 
 ### Resolução por eliminação de incógnitas
 
@@ -1055,17 +1055,17 @@ confirmando que $\tilde{X}_3$ também é solução do sistema $AX=b$.
 3. **Soma de outra linha** ($L_i+k\cdot L_j \to L_i$): preserva as soluções, pois é invertível fazendo $L_i-k\cdot L_j \to L_i$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231204223706.png)
-    ![](../../assets/faculdade/periodo1/20231204223751.png)
+    ![](../../assets/faculdade/periodo1/20231204223706.webp)
+    ![](../../assets/faculdade/periodo1/20231204223751.webp)
 (matriz na forma ampliada: inclui também a coluna $b$)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231204223843.png)
+    ![](../../assets/faculdade/periodo1/20231204223843.webp)
 
 O objetivo é zerar sistematicamente os coeficientes abaixo da diagonal principal, aplicando operações elementares-linha:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231204225443.png)
+    ![](../../assets/faculdade/periodo1/20231204225443.webp)
 
 Com isso, descobrimos, por exemplo, que $w=-4/5$, e seguimos fazendo operações para descobrir as demais incógnitas.
 
@@ -1082,37 +1082,37 @@ Com isso, descobrimos, por exemplo, que $w=-4/5$, e seguimos fazendo operações
 - **Forma escada:** a forma mais reduzida/irredutível de uma matriz.
 - **Matriz transposta** ($M^T$): troca linha por coluna; uma matriz $M_{i\times j}$ se torna $M_{j\times i}^T$.
 
-    ![](../../assets/faculdade/periodo1/20231221111944.png)
+    ![](../../assets/faculdade/periodo1/20231221111944.webp)
 
     !!! example "Exemplo"
-        ![](../../assets/faculdade/periodo1/20231221111221.png)
+        ![](../../assets/faculdade/periodo1/20231221111221.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231204225755.png)
-    ![](../../assets/faculdade/periodo1/20231204225949.png)
-    ![](../../assets/faculdade/periodo1/20231204230504.png)
-    ![](../../assets/faculdade/periodo1/20231204230515.png)
-    ![](../../assets/faculdade/periodo1/20231204230614.png)
+    ![](../../assets/faculdade/periodo1/20231204225755.webp)
+    ![](../../assets/faculdade/periodo1/20231204225949.webp)
+    ![](../../assets/faculdade/periodo1/20231204230504.webp)
+    ![](../../assets/faculdade/periodo1/20231204230515.webp)
+    ![](../../assets/faculdade/periodo1/20231204230614.webp)
 
 ??? example "Exemplo: pivô, posto e nulidade da matriz"
-    ![](../../assets/faculdade/periodo1/20231204230931.png)
-    ![](../../assets/faculdade/periodo1/20231204231613.png)
+    ![](../../assets/faculdade/periodo1/20231204230931.webp)
+    ![](../../assets/faculdade/periodo1/20231204231613.webp)
 
 **Propriedades das matrizes em cada caso:**
 
 | Tipo de solução | Condição na matriz ampliada $(A\mid b)$ |
 |---|---|
-| **Única** | ![](../../assets/faculdade/periodo1/20231204231753.png) |
-| **Nenhuma** | ![](../../assets/faculdade/periodo1/20231204231857.png) |
-| **Infinitas** | ![](../../assets/faculdade/periodo1/20231204231926.png) |
+| **Única** | ![](../../assets/faculdade/periodo1/20231204231753.webp) |
+| **Nenhuma** | ![](../../assets/faculdade/periodo1/20231204231857.webp) |
+| **Infinitas** | ![](../../assets/faculdade/periodo1/20231204231926.webp) |
 
 ### Resolução por parametrização
 
 Quando o sistema admite infinitas soluções, identificamos as **variáveis independentes** (as colunas sem pivô) e atribuímos a cada uma um parâmetro livre.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231204232102.png)
-    ![](../../assets/faculdade/periodo1/20231204232136.png)
+    ![](../../assets/faculdade/periodo1/20231204232102.webp)
+    ![](../../assets/faculdade/periodo1/20231204232136.webp)
 
 !!! example "Exemplo"
     Variáveis independentes: $x_1, x_3, x_5, x_8$ (colunas sem pivô). Atribuímos: $x_1=t,\, x_3=s,\, x_5=r,\, x_8=q$.
@@ -1126,47 +1126,47 @@ Quando o sistema admite infinitas soluções, identificamos as **variáveis inde
     $$x_4=4-3s-3q \qquad x_6=7+5q \qquad x_7=6-4q$$
 
 !!! example "Mais exemplos completos"
-    ![](../../assets/faculdade/periodo1/20231207101232.png)
+    ![](../../assets/faculdade/periodo1/20231207101232.webp)
 
     Deixando a matriz na forma escada:
 
-    ![](../../assets/faculdade/periodo1/20231207101629.png)
-    ![](../../assets/faculdade/periodo1/20231207101723.png)
+    ![](../../assets/faculdade/periodo1/20231207101629.webp)
+    ![](../../assets/faculdade/periodo1/20231207101723.webp)
 
     Identificado o tipo de conjunto-solução, parametrizamos:
 
-    ![](../../assets/faculdade/periodo1/20231207101817.png) (os coeficientes das colunas sem pivô recebem os parâmetros)
+    ![](../../assets/faculdade/periodo1/20231207101817.webp) (os coeficientes das colunas sem pivô recebem os parâmetros)
 
     **Descrição das soluções:**
 
-    ![](../../assets/faculdade/periodo1/20231207101933.png)
+    ![](../../assets/faculdade/periodo1/20231207101933.webp)
 
-    ![](../../assets/faculdade/periodo1/20231207102158.png)
+    ![](../../assets/faculdade/periodo1/20231207102158.webp)
 
-    ![](../../assets/faculdade/periodo1/20231207102221.png)
+    ![](../../assets/faculdade/periodo1/20231207102221.webp)
 
     Deixando a matriz na forma escada:
 
-    ![](../../assets/faculdade/periodo1/20231207102324.png)
-    ![](../../assets/faculdade/periodo1/20231207102336.png)
-    ![](../../assets/faculdade/periodo1/20231207102345.png)
-    ![](../../assets/faculdade/periodo1/20231207102404.png)
+    ![](../../assets/faculdade/periodo1/20231207102324.webp)
+    ![](../../assets/faculdade/periodo1/20231207102336.webp)
+    ![](../../assets/faculdade/periodo1/20231207102345.webp)
+    ![](../../assets/faculdade/periodo1/20231207102404.webp)
 
     **Conjuntos-solução:**
 
-    ![](../../assets/faculdade/periodo1/20231207102547.png)
-    ![](../../assets/faculdade/periodo1/20231207102601.png)
+    ![](../../assets/faculdade/periodo1/20231207102547.webp)
+    ![](../../assets/faculdade/periodo1/20231207102601.webp)
 
     No caso de o sistema admitir infinitas soluções, parametrizamos a matriz:
 
-    ![](../../assets/faculdade/periodo1/20231207102644.png)
-    ![](../../assets/faculdade/periodo1/20231207102703.png)
+    ![](../../assets/faculdade/periodo1/20231207102644.webp)
+    ![](../../assets/faculdade/periodo1/20231207102703.webp)
 
 ### Matriz inversa
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231207103344.png)
-    ![](../../assets/faculdade/periodo1/20231207103406.png)
+    ![](../../assets/faculdade/periodo1/20231207103344.webp)
+    ![](../../assets/faculdade/periodo1/20231207103406.webp)
 
 Se o determinante da matriz é diferente de $0$, a matriz é **inversível**.
 
@@ -1174,34 +1174,34 @@ Se o determinante da matriz é diferente de $0$, a matriz é **inversível**.
     Para multiplicar duas matrizes $A$ e $B$, multiplicamos a primeira linha de $A$ pela primeira coluna de $B$ para obter o termo $a_{11}$ do resultado, e repetimos o processo para todos os termos. O resultado tem tamanho (linhas de $A$) × (colunas de $B$).
 
     !!! example "Exemplo"
-        ![](../../assets/faculdade/periodo1/20231207105302.png)
+        ![](../../assets/faculdade/periodo1/20231207105302.webp)
 
 Uma matriz é **invertível** se admite uma matriz inversa, e a multiplicação entre ela e sua inversa resulta na matriz identidade.
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231207103654.png)
-    ![](../../assets/faculdade/periodo1/20231207103708.png)
+    ![](../../assets/faculdade/periodo1/20231207103654.webp)
+    ![](../../assets/faculdade/periodo1/20231207103708.webp)
 
-    ![](../../assets/faculdade/periodo1/20231207105353.png)
+    ![](../../assets/faculdade/periodo1/20231207105353.webp)
 
     Deixando a matriz na forma escada:
 
-    ![](../../assets/faculdade/periodo1/20231207105430.png)
-    ![](../../assets/faculdade/periodo1/20231207105453.png)
+    ![](../../assets/faculdade/periodo1/20231207105430.webp)
+    ![](../../assets/faculdade/periodo1/20231207105453.webp)
 
 ### Matriz elementar
 
 Uma matriz elementar representa uma única operação elementar-linha aplicada à matriz identidade.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231207105837.png)
+    ![](../../assets/faculdade/periodo1/20231207105837.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20231207105904.png)
+    ![](../../assets/faculdade/periodo1/20231207105904.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231207105916.png)
-    ![](../../assets/faculdade/periodo1/20231207105930.png)
+    ![](../../assets/faculdade/periodo1/20231207105916.webp)
+    ![](../../assets/faculdade/periodo1/20231207105930.webp)
 
 **Operações elementares e suas inversas:**
 
@@ -1212,43 +1212,43 @@ Uma matriz elementar representa uma única operação elementar-linha aplicada �
 | $L_i \leftarrow L_i - k\cdot L_j$ | $L_i \leftarrow L_i + k\cdot L_j$ |
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231207110157.png)
-    ![](../../assets/faculdade/periodo1/20231207110215.png)
-    ![](../../assets/faculdade/periodo1/20231207110224.png)
-    ![](../../assets/faculdade/periodo1/20231207110237.png)
-    ![](../../assets/faculdade/periodo1/20231207110306.png)
-    ![](../../assets/faculdade/periodo1/20231207110347.png)
-    ![](../../assets/faculdade/periodo1/20231207110403.png)
+    ![](../../assets/faculdade/periodo1/20231207110157.webp)
+    ![](../../assets/faculdade/periodo1/20231207110215.webp)
+    ![](../../assets/faculdade/periodo1/20231207110224.webp)
+    ![](../../assets/faculdade/periodo1/20231207110237.webp)
+    ![](../../assets/faculdade/periodo1/20231207110306.webp)
+    ![](../../assets/faculdade/periodo1/20231207110347.webp)
+    ![](../../assets/faculdade/periodo1/20231207110403.webp)
 
 **Escalonamento usando matrizes elementares.** Qualquer sequência de operações elementares-linha pode ser representada como uma sequência de multiplicações por matrizes elementares.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20231219094326.png)
-    ![](../../assets/faculdade/periodo1/20231219094439.png)
-    ![](../../assets/faculdade/periodo1/20231219094656.png)
-    ![](../../assets/faculdade/periodo1/20231219094707.png)
-    ![](../../assets/faculdade/periodo1/20231219094717.png)
+    ![](../../assets/faculdade/periodo1/20231219094326.webp)
+    ![](../../assets/faculdade/periodo1/20231219094439.webp)
+    ![](../../assets/faculdade/periodo1/20231219094656.webp)
+    ![](../../assets/faculdade/periodo1/20231219094707.webp)
+    ![](../../assets/faculdade/periodo1/20231219094717.webp)
 
 Seja $S$ o sistema $AX=b$; podemos escalonar o sistema aplicando uma sequência de matrizes elementares até chegar à forma escada:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231219094837.png)
+    ![](../../assets/faculdade/periodo1/20231219094837.webp)
 
 Se $S: AX=b$ tem solução única ($A$ quadrada, e o escalonamento resulta na matriz identidade), então:
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231219094959.png)
-    ![](../../assets/faculdade/periodo1/20231219101245.png)
+    ![](../../assets/faculdade/periodo1/20231219094959.webp)
+    ![](../../assets/faculdade/periodo1/20231219101245.webp)
 
 Isto é, $[A\mid I] \to [I\mid A^{-1}]$: escalonar a matriz ampliada $[A\mid I]$ até $A$ se tornar a identidade produz $A^{-1}$ no lado direito.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231219095013.png)
-    ![](../../assets/faculdade/periodo1/20231219101311.png)
+    ![](../../assets/faculdade/periodo1/20231219095013.webp)
+    ![](../../assets/faculdade/periodo1/20231219101311.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20231219095741.png)
-    ![](../../assets/faculdade/periodo1/20231219101555.png)
+    ![](../../assets/faculdade/periodo1/20231219095741.webp)
+    ![](../../assets/faculdade/periodo1/20231219101555.webp)
 
 ## Espaço vetorial
 
@@ -1257,22 +1257,22 @@ Seja $V$ um conjunto com duas operações definidas sobre seus elementos: soma (
 **Propriedades:**
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231219102310.png)
-    ![](../../assets/faculdade/periodo1/20231219102327.png)
-    ![](../../assets/faculdade/periodo1/20231219102401.png)
+    ![](../../assets/faculdade/periodo1/20231219102310.webp)
+    ![](../../assets/faculdade/periodo1/20231219102327.webp)
+    ![](../../assets/faculdade/periodo1/20231219102401.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231219102546.png)
-    ![](../../assets/faculdade/periodo1/20231219102610.png)
+    ![](../../assets/faculdade/periodo1/20231219102546.webp)
+    ![](../../assets/faculdade/periodo1/20231219102610.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219104215.png)
-    ![](../../assets/faculdade/periodo1/20231219104237.png)
+    ![](../../assets/faculdade/periodo1/20231219104215.webp)
+    ![](../../assets/faculdade/periodo1/20231219104237.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219104307.png)
-    ![](../../assets/faculdade/periodo1/20231219104409.png)
+    ![](../../assets/faculdade/periodo1/20231219104307.webp)
+    ![](../../assets/faculdade/periodo1/20231219104409.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219104426.png)
-    ![](../../assets/faculdade/periodo1/20231219104437.png)
+    ![](../../assets/faculdade/periodo1/20231219104426.webp)
+    ![](../../assets/faculdade/periodo1/20231219104437.webp)
 
 ### Subespaço vetorial
 
@@ -1281,46 +1281,46 @@ Seja $(V,+,\cdot)$ um espaço vetorial e $S\subset V$ um subconjunto de $V$. Que
 **Definição.** $S$ é um subespaço vetorial de $V$ se:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231219110345.png)
+    ![](../../assets/faculdade/periodo1/20231219110345.webp)
 
 (em resumo: $S$ contém o vetor zero, e é fechado sob soma e multiplicação por escalar.)
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231219111124.png)
-    ![](../../assets/faculdade/periodo1/20231219111150.png)
+    ![](../../assets/faculdade/periodo1/20231219111124.webp)
+    ![](../../assets/faculdade/periodo1/20231219111150.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219111635.png)
+    ![](../../assets/faculdade/periodo1/20231219111635.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219111946.png)
-    ![](../../assets/faculdade/periodo1/20231219115411.png)
+    ![](../../assets/faculdade/periodo1/20231219111946.webp)
+    ![](../../assets/faculdade/periodo1/20231219115411.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219115429.png)
-    ![](../../assets/faculdade/periodo1/20231219121618.png)
-    ![](../../assets/faculdade/periodo1/20231219121629.png)
+    ![](../../assets/faculdade/periodo1/20231219115429.webp)
+    ![](../../assets/faculdade/periodo1/20231219121618.webp)
+    ![](../../assets/faculdade/periodo1/20231219121629.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219131957.png)
+    ![](../../assets/faculdade/periodo1/20231219131957.webp)
 
     **Verificando a primeira condição:**
 
-    ![](../../assets/faculdade/periodo1/20231219132102.png)
-    ![](../../assets/faculdade/periodo1/20231219132125.png)
-    ![](../../assets/faculdade/periodo1/20231219132139.png)
-    ![](../../assets/faculdade/periodo1/20231219132150.png)
+    ![](../../assets/faculdade/periodo1/20231219132102.webp)
+    ![](../../assets/faculdade/periodo1/20231219132125.webp)
+    ![](../../assets/faculdade/periodo1/20231219132139.webp)
+    ![](../../assets/faculdade/periodo1/20231219132150.webp)
 
     **Verificando a segunda condição:**
 
-    ![](../../assets/faculdade/periodo1/20231219132231.png)
-    ![](../../assets/faculdade/periodo1/20231219132242.png)
-    ![](../../assets/faculdade/periodo1/20231219132315.png)
-    ![](../../assets/faculdade/periodo1/20231219132404.png)
+    ![](../../assets/faculdade/periodo1/20231219132231.webp)
+    ![](../../assets/faculdade/periodo1/20231219132242.webp)
+    ![](../../assets/faculdade/periodo1/20231219132315.webp)
+    ![](../../assets/faculdade/periodo1/20231219132404.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219132436.png)
-    ![](../../assets/faculdade/periodo1/20231219132507.png)
-    ![](../../assets/faculdade/periodo1/20231219132531.png)
-    ![](../../assets/faculdade/periodo1/20231219132543.png)
-    ![](../../assets/faculdade/periodo1/20231219132555.png)
-    ![](../../assets/faculdade/periodo1/20231219132608.png)
-    ![](../../assets/faculdade/periodo1/20231219132624.png)
+    ![](../../assets/faculdade/periodo1/20231219132436.webp)
+    ![](../../assets/faculdade/periodo1/20231219132507.webp)
+    ![](../../assets/faculdade/periodo1/20231219132531.webp)
+    ![](../../assets/faculdade/periodo1/20231219132543.webp)
+    ![](../../assets/faculdade/periodo1/20231219132555.webp)
+    ![](../../assets/faculdade/periodo1/20231219132608.webp)
+    ![](../../assets/faculdade/periodo1/20231219132624.webp)
 
 !!! tip "Relação com sistemas lineares"
     Todo subespaço vetorial é conjunto-solução de um sistema linear **homogêneo** ($AX=0$); e todo conjunto-solução de um sistema linear homogêneo é um subespaço do espaço de soluções.
@@ -1330,65 +1330,65 @@ Seja $(V,+,\cdot)$ um espaço vetorial e $S\subset V$ um subconjunto de $V$. Que
 **Interseção.** A interseção de dois subespaços vetoriais é também um subespaço vetorial.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231219164542.png)
-    ![](../../assets/faculdade/periodo1/20231219164653.png)
-    ![](../../assets/faculdade/periodo1/20231219164704.png)
-    ![](../../assets/faculdade/periodo1/20231219164720.png)
-    ![](../../assets/faculdade/periodo1/20231219165035.png)
-    ![](../../assets/faculdade/periodo1/20231219165047.png)
+    ![](../../assets/faculdade/periodo1/20231219164542.webp)
+    ![](../../assets/faculdade/periodo1/20231219164653.webp)
+    ![](../../assets/faculdade/periodo1/20231219164704.webp)
+    ![](../../assets/faculdade/periodo1/20231219164720.webp)
+    ![](../../assets/faculdade/periodo1/20231219165035.webp)
+    ![](../../assets/faculdade/periodo1/20231219165047.webp)
 
 **Soma.** A soma de dois subespaços $U$ e $W$, denotada $U+W$, é o conjunto de todas as somas $u+w$ com $u\in U$ e $w\in W$ — também um subespaço vetorial.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231219165115.png)
-    ![](../../assets/faculdade/periodo1/20231219165141.png)
-    ![](../../assets/faculdade/periodo1/20231219165736.png)
+    ![](../../assets/faculdade/periodo1/20231219165115.webp)
+    ![](../../assets/faculdade/periodo1/20231219165141.webp)
+    ![](../../assets/faculdade/periodo1/20231219165736.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231219174716.png)
-    ![](../../assets/faculdade/periodo1/20231219174730.png)
-    ![](../../assets/faculdade/periodo1/20231219183400.png)
-    ![](../../assets/faculdade/periodo1/20231219191315.png)
-    ![](../../assets/faculdade/periodo1/20231219191328.png)
+    ![](../../assets/faculdade/periodo1/20231219174716.webp)
+    ![](../../assets/faculdade/periodo1/20231219174730.webp)
+    ![](../../assets/faculdade/periodo1/20231219183400.webp)
+    ![](../../assets/faculdade/periodo1/20231219191315.webp)
+    ![](../../assets/faculdade/periodo1/20231219191328.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219224803.png)
-    ![](../../assets/faculdade/periodo1/20231219224814.png)
-    ![](../../assets/faculdade/periodo1/20231219224826.png)
+    ![](../../assets/faculdade/periodo1/20231219224803.webp)
+    ![](../../assets/faculdade/periodo1/20231219224814.webp)
+    ![](../../assets/faculdade/periodo1/20231219224826.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219232753.png)
-    ![](../../assets/faculdade/periodo1/20231219232931.png)
-    ![](../../assets/faculdade/periodo1/20231219232953.png)
-    ![](../../assets/faculdade/periodo1/20231219233019.png)
-    ![](../../assets/faculdade/periodo1/20231219233028.png)
-    ![](../../assets/faculdade/periodo1/20231219233040.png)
+    ![](../../assets/faculdade/periodo1/20231219232753.webp)
+    ![](../../assets/faculdade/periodo1/20231219232931.webp)
+    ![](../../assets/faculdade/periodo1/20231219232953.webp)
+    ![](../../assets/faculdade/periodo1/20231219233019.webp)
+    ![](../../assets/faculdade/periodo1/20231219233028.webp)
+    ![](../../assets/faculdade/periodo1/20231219233040.webp)
 
 ## Combinações lineares
 
 Uma combinação linear dos vetores $v_1,\dots,v_n$ é qualquer expressão da forma $a_1v_1+\dots+a_nv_n$, com $a_i\in\mathbb{R}$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231219234610.png)
+    ![](../../assets/faculdade/periodo1/20231219234610.webp)
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231219234629.png)
+    ![](../../assets/faculdade/periodo1/20231219234629.webp)
 
-    ![](../../assets/faculdade/periodo1/20231219234639.png)
-    ![](../../assets/faculdade/periodo1/20231219234737.png)
+    ![](../../assets/faculdade/periodo1/20231219234639.webp)
+    ![](../../assets/faculdade/periodo1/20231219234737.webp)
 
     (neste exemplo, chegamos a um absurdo ao concluir que $0=1$ — ou seja, o vetor em questão **não** é combinação linear dos demais.)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20231219235434.png)
+    ![](../../assets/faculdade/periodo1/20231219235434.webp)
 
 **Notação:** $\{v_1,\dots,v_n\}$ denota o conjunto dos vetores; $[v_1,\dots,v_n]$ (também denotado $S$) denota o conjunto de **todas** as combinações lineares desses vetores.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20231219235445.png)
-    ![](../../assets/faculdade/periodo1/20231219235500.png)
+    ![](../../assets/faculdade/periodo1/20231219235445.webp)
+    ![](../../assets/faculdade/periodo1/20231219235500.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20231219235537.png)
-    ![](../../assets/faculdade/periodo1/20231219235606.png)
+    ![](../../assets/faculdade/periodo1/20231219235537.webp)
+    ![](../../assets/faculdade/periodo1/20231219235606.webp)
 
 ### Independência e dependência linear
 
@@ -1403,13 +1403,13 @@ Uma combinação linear dos vetores $v_1,\dots,v_n$ é qualquer expressão da fo
     $\{v_1,\dots,v_n\}$ é LD se e somente se **pelo menos um** desses vetores é combinação linear dos demais.
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240103190239.png)
+    ![](../../assets/faculdade/periodo1/20240103190239.webp)
 
-    ![](../../assets/faculdade/periodo1/20240103190300.png)
+    ![](../../assets/faculdade/periodo1/20240103190300.webp)
 
-    ![](../../assets/faculdade/periodo1/20240103190156.png)
+    ![](../../assets/faculdade/periodo1/20240103190156.webp)
 
-    ![](../../assets/faculdade/periodo1/20240103190210.png)
+    ![](../../assets/faculdade/periodo1/20240103190210.webp)
 
 ## Conjunto gerador
 
@@ -1429,18 +1429,18 @@ Em outras palavras, a base de um espaço vetorial é um conjunto de vetores **LI
 Um conjunto de vetores é base de um espaço vetorial se e somente se o conjunto é LI **e** qualquer vetor do espaço pode ser escrito como combinação linear dos vetores da base.
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240104145958.png)
+    ![](../../assets/faculdade/periodo1/20240104145958.webp)
 
-    ![](../../assets/faculdade/periodo1/20240104150055.png)
+    ![](../../assets/faculdade/periodo1/20240104150055.webp)
 
-    ![](../../assets/faculdade/periodo1/20240104150107.png)
+    ![](../../assets/faculdade/periodo1/20240104150107.webp)
 
 ### Dimensão
 
 Qualquer base de um espaço vetorial sempre tem o **mesmo número** de elementos — esse número é a **dimensão** do espaço, denotada $\dim V$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240104155232.png)
+    ![](../../assets/faculdade/periodo1/20240104155232.webp)
 
 - $\dim \mathbb{R}^n = n$
 - O conjunto dos polinômios de grau até $n$ tem dimensão $n+1$
@@ -1449,300 +1449,300 @@ Qualquer base de um espaço vetorial sempre tem o **mesmo número** de elementos
 ### Teoremas sobre bases
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240104151403.png)
+    ![](../../assets/faculdade/periodo1/20240104151403.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240104151456.png)
+    ![](../../assets/faculdade/periodo1/20240104151456.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240104172059.png)
-    ![](../../assets/faculdade/periodo1/20240104172115.png)
-    ![](../../assets/faculdade/periodo1/20240104172140.png)
-    ![](../../assets/faculdade/periodo1/20240104172149.png)
+    ![](../../assets/faculdade/periodo1/20240104172059.webp)
+    ![](../../assets/faculdade/periodo1/20240104172115.webp)
+    ![](../../assets/faculdade/periodo1/20240104172140.webp)
+    ![](../../assets/faculdade/periodo1/20240104172149.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240104151518.png)
+    ![](../../assets/faculdade/periodo1/20240104151518.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240104151853.png)
-    ![](../../assets/faculdade/periodo1/20240104151903.png)
+    ![](../../assets/faculdade/periodo1/20240104151853.webp)
+    ![](../../assets/faculdade/periodo1/20240104151903.webp)
 
 Ou seja: para ser base, é preciso ser LI, e para ser LI, o sistema homogêneo associado precisa admitir **apenas** a solução trivial (solução única). Os vetores são LD se o sistema admitir infinitas soluções.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240104154421.png)
+    ![](../../assets/faculdade/periodo1/20240104154421.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240104154655.png)
-    ![](../../assets/faculdade/periodo1/20240104154755.png)
+    ![](../../assets/faculdade/periodo1/20240104154655.webp)
+    ![](../../assets/faculdade/periodo1/20240104154755.webp)
 
 Se $\dim V = n$, **qualquer** conjunto de $n$ vetores LI forma automaticamente uma base de $V$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240104155111.png)
+    ![](../../assets/faculdade/periodo1/20240104155111.webp)
 
 (seria um absurdo ter mais de $n$ vetores LI, já que toda base do mesmo espaço precisa ter o mesmo número de elementos.)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240104155357.png)
-    ![](../../assets/faculdade/periodo1/20240104160523.png)
-    ![](../../assets/faculdade/periodo1/20240104160533.png)
+    ![](../../assets/faculdade/periodo1/20240104155357.webp)
+    ![](../../assets/faculdade/periodo1/20240104160523.webp)
+    ![](../../assets/faculdade/periodo1/20240104160533.webp)
 
 **Coordenadas em relação a uma base.** Sejam $\beta=\{v_1,\dots,v_n\}$ base de $V$ e $v\in V$ com $v=a_1v_1+\dots+a_nv_n$. Chamamos $a_1,\dots,a_n$ de **coordenadas de $v$ em relação à base $\beta$**, representadas matricialmente:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240104161037.png)
+    ![](../../assets/faculdade/periodo1/20240104161037.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240104161251.png)
-    ![](../../assets/faculdade/periodo1/20240104161309.png)
-    ![](../../assets/faculdade/periodo1/20240104161323.png)
+    ![](../../assets/faculdade/periodo1/20240104161251.webp)
+    ![](../../assets/faculdade/periodo1/20240104161309.webp)
+    ![](../../assets/faculdade/periodo1/20240104161323.webp)
 
 ??? example "Exemplo: verifique se os conjuntos são LI"
-    ![](../../assets/faculdade/periodo1/20240104165142.png)
-    ![](../../assets/faculdade/periodo1/20240104171211.png)
+    ![](../../assets/faculdade/periodo1/20240104165142.webp)
+    ![](../../assets/faculdade/periodo1/20240104171211.webp)
 
 ### Extração de uma base a partir de um gerador
 
 Para extrair uma base a partir de um conjunto gerador, basta considerar os vetores como linhas de uma matriz e escaloná-la até a forma escada: os vetores (linhas) não nulos resultantes são LI e formam uma base.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240104174400.png)
+    ![](../../assets/faculdade/periodo1/20240104174400.webp)
 
 !!! example "Exemplo: encontre a base e a dimensão dos seguintes conjuntos"
-    ![](../../assets/faculdade/periodo1/20240104174508.png)
-    ![](../../assets/faculdade/periodo1/20240104181246.png)
+    ![](../../assets/faculdade/periodo1/20240104174508.webp)
+    ![](../../assets/faculdade/periodo1/20240104181246.webp)
 
-    ![](../../assets/faculdade/periodo1/20240104174517.png)
-    ![](../../assets/faculdade/periodo1/20240104181444.png)
+    ![](../../assets/faculdade/periodo1/20240104174517.webp)
+    ![](../../assets/faculdade/periodo1/20240104181444.webp)
 
     $\dim S_2 = 2$
 
-    ![](../../assets/faculdade/periodo1/20240104174527.png)
-    ![](../../assets/faculdade/periodo1/20240104181434.png)
+    ![](../../assets/faculdade/periodo1/20240104174527.webp)
+    ![](../../assets/faculdade/periodo1/20240104181434.webp)
 
-    ![](../../assets/faculdade/periodo1/20240104174537.png)
-    ![](../../assets/faculdade/periodo1/20240104181425.png)
+    ![](../../assets/faculdade/periodo1/20240104174537.webp)
+    ![](../../assets/faculdade/periodo1/20240104181425.webp)
 
 ### Mudança de base
 
 A matriz de mudança de base converte as coordenadas de um vetor em uma base para as coordenadas do mesmo vetor em outra base.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240109173254.png)
-    ![](../../assets/faculdade/periodo1/20240109173450.png)
-    ![](../../assets/faculdade/periodo1/20240109173542.png)
-    ![](../../assets/faculdade/periodo1/20240109174032.png)
-    ![](../../assets/faculdade/periodo1/20240109173655.png)
-    ![](../../assets/faculdade/periodo1/20240109173756.png)
+    ![](../../assets/faculdade/periodo1/20240109173254.webp)
+    ![](../../assets/faculdade/periodo1/20240109173450.webp)
+    ![](../../assets/faculdade/periodo1/20240109173542.webp)
+    ![](../../assets/faculdade/periodo1/20240109174032.webp)
+    ![](../../assets/faculdade/periodo1/20240109173655.webp)
+    ![](../../assets/faculdade/periodo1/20240109173756.webp)
 
 **Outra forma de explicar:**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240109175303.png)
+    ![](../../assets/faculdade/periodo1/20240109175303.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240109184942.png)
+    ![](../../assets/faculdade/periodo1/20240109184942.webp)
 
-    ![](../../assets/faculdade/periodo1/20240109193128.png)
-    ![](../../assets/faculdade/periodo1/20240109193143.png)
+    ![](../../assets/faculdade/periodo1/20240109193128.webp)
+    ![](../../assets/faculdade/periodo1/20240109193143.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240109185702.png)
+    ![](../../assets/faculdade/periodo1/20240109185702.webp)
 
 !!! example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240109193212.png)
-    ![](../../assets/faculdade/periodo1/20240109193242.png)
+    ![](../../assets/faculdade/periodo1/20240109193212.webp)
+    ![](../../assets/faculdade/periodo1/20240109193242.webp)
 
     Com isso:
 
-    ![](../../assets/faculdade/periodo1/20240208104844.png)
-    ![](../../assets/faculdade/periodo1/20240208104900.png)
+    ![](../../assets/faculdade/periodo1/20240208104844.webp)
+    ![](../../assets/faculdade/periodo1/20240208104900.webp)
 
 ## Transformações Lineares
 
 Uma transformação linear é uma função $T: V \to W$ entre espaços vetoriais que preserva soma e multiplicação por escalar: $T(u+v)=T(u)+T(v)$ e $T(ku)=kT(u)$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240208105337.png)
+    ![](../../assets/faculdade/periodo1/20240208105337.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240208105839.png)
-    ![](../../assets/faculdade/periodo1/20240208110851.png)
-    ![](../../assets/faculdade/periodo1/20240208110912.png)
+    ![](../../assets/faculdade/periodo1/20240208105839.webp)
+    ![](../../assets/faculdade/periodo1/20240208110851.webp)
+    ![](../../assets/faculdade/periodo1/20240208110912.webp)
 
 A transformação linear do vetor nulo é sempre o próprio vetor nulo: $T(0)=0$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240208111055.png)
+    ![](../../assets/faculdade/periodo1/20240208111055.webp)
 
 ??? example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240208111249.png)
-    ![](../../assets/faculdade/periodo1/20240208111420.png)
+    ![](../../assets/faculdade/periodo1/20240208111249.webp)
+    ![](../../assets/faculdade/periodo1/20240208111420.webp)
 
-    ![](../../assets/faculdade/periodo1/20240208111430.png)
-    ![](../../assets/faculdade/periodo1/20240208111610.png)
-    ![](../../assets/faculdade/periodo1/20240208111623.png)
+    ![](../../assets/faculdade/periodo1/20240208111430.webp)
+    ![](../../assets/faculdade/periodo1/20240208111610.webp)
+    ![](../../assets/faculdade/periodo1/20240208111623.webp)
 
-    ![](../../assets/faculdade/periodo1/20240208111750.png)
-    ![](../../assets/faculdade/periodo1/20240208111816.png)
-    ![](../../assets/faculdade/periodo1/20240208111832.png)
+    ![](../../assets/faculdade/periodo1/20240208111750.webp)
+    ![](../../assets/faculdade/periodo1/20240208111816.webp)
+    ![](../../assets/faculdade/periodo1/20240208111832.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240214163823.png)
-    ![](../../assets/faculdade/periodo1/20240214163910.png)
+    ![](../../assets/faculdade/periodo1/20240214163823.webp)
+    ![](../../assets/faculdade/periodo1/20240214163910.webp)
 
 ??? example "Exemplo: gráfico das transformações lineares"
-    ![](../../assets/faculdade/periodo1/20240214164011.png)
-    ![](../../assets/faculdade/periodo1/20240214164035.png)
+    ![](../../assets/faculdade/periodo1/20240214164011.webp)
+    ![](../../assets/faculdade/periodo1/20240214164035.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240214164628.png)
+    ![](../../assets/faculdade/periodo1/20240214164628.webp)
 
 ### Núcleo e imagem de uma transformação linear
 
 O **núcleo** de $T$ (notação $\ker(T)$ ou $\text{Nu}(T)$) é o conjunto de todos os vetores de $V$ que $T$ leva ao vetor nulo de $W$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240214164811.png)
+    ![](../../assets/faculdade/periodo1/20240214164811.webp)
 
 $\ker(T)$ é um subconjunto **e** um subespaço vetorial de $V$.
 
 ??? note "Prova"
-    ![](../../assets/faculdade/periodo1/20240214165606.png)
-    ![](../../assets/faculdade/periodo1/20240214165615.png)
+    ![](../../assets/faculdade/periodo1/20240214165606.webp)
+    ![](../../assets/faculdade/periodo1/20240214165615.webp)
 
 A **imagem** de $T$ (notação $\text{Im}(T)$) é o conjunto de todos os vetores de $W$ que são imagem de algum vetor de $V$ por $T$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240214164722.png)
+    ![](../../assets/faculdade/periodo1/20240214164722.webp)
 
 $\text{Im}(T)$ é um subconjunto e um subespaço vetorial de $W$.
 
 ??? note "Prova"
-    ![](../../assets/faculdade/periodo1/20240214165629.png)
-    ![](../../assets/faculdade/periodo1/20240214165659.png)
+    ![](../../assets/faculdade/periodo1/20240214165629.webp)
+    ![](../../assets/faculdade/periodo1/20240214165659.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240214164929.png)
+    ![](../../assets/faculdade/periodo1/20240214164929.webp)
 
 !!! example "Exemplos completos"
-    ![](../../assets/faculdade/periodo1/20240214170647.png)
+    ![](../../assets/faculdade/periodo1/20240214170647.webp)
 
     **(A)**
 
     Base de $\text{Nu}(T)$:
 
-    ![](../../assets/faculdade/periodo1/20240214171439.png)
-    ![](../../assets/faculdade/periodo1/20240214171535.png)
-    ![](../../assets/faculdade/periodo1/20240214171557.png)
+    ![](../../assets/faculdade/periodo1/20240214171439.webp)
+    ![](../../assets/faculdade/periodo1/20240214171535.webp)
+    ![](../../assets/faculdade/periodo1/20240214171557.webp)
 
     Base de $\text{Im}(T)$:
 
-    ![](../../assets/faculdade/periodo1/20240214171705.png)
-    ![](../../assets/faculdade/periodo1/20240214171713.png)
-    ![](../../assets/faculdade/periodo1/20240214171930.png)
+    ![](../../assets/faculdade/periodo1/20240214171705.webp)
+    ![](../../assets/faculdade/periodo1/20240214171713.webp)
+    ![](../../assets/faculdade/periodo1/20240214171930.webp)
 
     **(B)**
 
-    ![](../../assets/faculdade/periodo1/20240214172134.png)
-    ![](../../assets/faculdade/periodo1/20240214172144.png)
-    ![](../../assets/faculdade/periodo1/20240214172155.png)
+    ![](../../assets/faculdade/periodo1/20240214172134.webp)
+    ![](../../assets/faculdade/periodo1/20240214172144.webp)
+    ![](../../assets/faculdade/periodo1/20240214172155.webp)
 
-    ![](../../assets/faculdade/periodo1/20240214172415.png)
-    ![](../../assets/faculdade/periodo1/20240214172435.png)
-    ![](../../assets/faculdade/periodo1/20240214172455.png)
+    ![](../../assets/faculdade/periodo1/20240214172415.webp)
+    ![](../../assets/faculdade/periodo1/20240214172435.webp)
+    ![](../../assets/faculdade/periodo1/20240214172455.webp)
 
-    ![](../../assets/faculdade/periodo1/20240216122333.png)
+    ![](../../assets/faculdade/periodo1/20240216122333.webp)
 
     **Base e dimensão de $\text{Nu}(T)$:**
 
-    ![](../../assets/faculdade/periodo1/20240216123627.png)
-    ![](../../assets/faculdade/periodo1/20240216123640.png)
+    ![](../../assets/faculdade/periodo1/20240216123627.webp)
+    ![](../../assets/faculdade/periodo1/20240216123640.webp)
 
     **Base e dimensão de $\text{Im}(T)$:**
 
-    ![](../../assets/faculdade/periodo1/20240216123706.png)
-    ![](../../assets/faculdade/periodo1/20240216123723.png)
+    ![](../../assets/faculdade/periodo1/20240216123706.webp)
+    ![](../../assets/faculdade/periodo1/20240216123723.webp)
 
     **Conjunto-solução:**
 
-    ![](../../assets/faculdade/periodo1/20240216123821.png)
-    ![](../../assets/faculdade/periodo1/20240216123828.png)
+    ![](../../assets/faculdade/periodo1/20240216123821.webp)
+    ![](../../assets/faculdade/periodo1/20240216123828.webp)
 
 ### Tipos de transformação linear
 
 **Injetiva.** $T$ é injetiva se $T(a)=T(b) \Rightarrow a=b$ (equivalentemente, $a\neq b \Rightarrow T(a)\neq T(b)$).
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240216123854.png)
-    ![](../../assets/faculdade/periodo1/20240216123906.png)
-    ![](../../assets/faculdade/periodo1/20240216123934.png)
+    ![](../../assets/faculdade/periodo1/20240216123854.webp)
+    ![](../../assets/faculdade/periodo1/20240216123906.webp)
+    ![](../../assets/faculdade/periodo1/20240216123934.webp)
 
 **Teorema.** $T$ é injetiva se e somente se $\ker(T) = \{0\}$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240216123950.png)
+    ![](../../assets/faculdade/periodo1/20240216123950.webp)
 
 ??? note "Prova"
     **Supondo que $T$ é injetiva:**
 
-    ![](../../assets/faculdade/periodo1/20240216124029.png)
-    ![](../../assets/faculdade/periodo1/20240216124042.png)
+    ![](../../assets/faculdade/periodo1/20240216124029.webp)
+    ![](../../assets/faculdade/periodo1/20240216124042.webp)
 
     **Supondo que $\ker(T)=\{0\}$:**
 
-    ![](../../assets/faculdade/periodo1/20240216124235.png)
+    ![](../../assets/faculdade/periodo1/20240216124235.webp)
 
 **Sobrejetiva.** Dada $T: V\to W$, para $T$ ser sobrejetiva é necessário que $T(V)=W$, ou seja, que a dimensão da imagem seja igual à dimensão do contradomínio.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240216124312.png)
+    ![](../../assets/faculdade/periodo1/20240216124312.webp)
 
 **Bijetiva.** Simultaneamente injetiva e sobrejetiva.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240216124336.png)
+    ![](../../assets/faculdade/periodo1/20240216124336.webp)
 
 !!! example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240216124403.png)
-    ![](../../assets/faculdade/periodo1/20240216124409.png)
+    ![](../../assets/faculdade/periodo1/20240216124403.webp)
+    ![](../../assets/faculdade/periodo1/20240216124409.webp)
 
-    **(1)** ![](../../assets/faculdade/periodo1/20240216124422.png) ![](../../assets/faculdade/periodo1/20240216124449.png)
+    **(1)** ![](../../assets/faculdade/periodo1/20240216124422.webp) ![](../../assets/faculdade/periodo1/20240216124449.webp)
 
-    **(2)** ![](../../assets/faculdade/periodo1/20240216124508.png) ![](../../assets/faculdade/periodo1/20240216124523.png)
+    **(2)** ![](../../assets/faculdade/periodo1/20240216124508.webp) ![](../../assets/faculdade/periodo1/20240216124523.webp)
 
-    **(3)** ![](../../assets/faculdade/periodo1/20240216124544.png)
+    **(3)** ![](../../assets/faculdade/periodo1/20240216124544.webp)
 
-    **(4)** ![](../../assets/faculdade/periodo1/20240216124556.png) ![](../../assets/faculdade/periodo1/20240216124611.png)
+    **(4)** ![](../../assets/faculdade/periodo1/20240216124556.webp) ![](../../assets/faculdade/periodo1/20240216124611.webp)
 
 **Teorema (teorema do núcleo e da imagem).**
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240216124700.png)
-    ![](../../assets/faculdade/periodo1/20240216124708.png)
+    ![](../../assets/faculdade/periodo1/20240216124700.webp)
+    ![](../../assets/faculdade/periodo1/20240216124708.webp)
 
 ### Composta de transformações lineares
 
 A composta $S\circ T$ de duas transformações lineares também é uma transformação linear.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240221224346.png)
-    ![](../../assets/faculdade/periodo1/20240221224437.png)
+    ![](../../assets/faculdade/periodo1/20240221224346.webp)
+    ![](../../assets/faculdade/periodo1/20240221224437.webp)
 
 **Mostrando que $S\circ R$ é transformação linear:**
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240221224531.png)
-    ![](../../assets/faculdade/periodo1/20240221224539.png)
+    ![](../../assets/faculdade/periodo1/20240221224531.webp)
+    ![](../../assets/faculdade/periodo1/20240221224539.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240221224604.png)
-    ![](../../assets/faculdade/periodo1/20240221224920.png)
-    ![](../../assets/faculdade/periodo1/20240221225106.png)
+    ![](../../assets/faculdade/periodo1/20240221224604.webp)
+    ![](../../assets/faculdade/periodo1/20240221224920.webp)
+    ![](../../assets/faculdade/periodo1/20240221225106.webp)
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240221230822.png)
+    ![](../../assets/faculdade/periodo1/20240221230822.webp)
 
 - $\text{Im}(S\circ T) \subseteq \text{Im}(S)$
 - $\ker(T) \subseteq \ker(S\circ T)$
@@ -1750,145 +1750,145 @@ A composta $S\circ T$ de duas transformações lineares também é uma transform
 ### Teorema (sobre a composta)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240221231027.png)
-    ![](../../assets/faculdade/periodo1/20240221231050.png)
-    ![](../../assets/faculdade/periodo1/20240221231257.png)
+    ![](../../assets/faculdade/periodo1/20240221231027.webp)
+    ![](../../assets/faculdade/periodo1/20240221231050.webp)
+    ![](../../assets/faculdade/periodo1/20240221231257.webp)
 
 !!! example "Exemplos completos"
-    ![](../../assets/faculdade/periodo1/20240221231709.png)
+    ![](../../assets/faculdade/periodo1/20240221231709.webp)
 
     Escolhendo a base e vendo o que a transformação faz nela:
 
-    ![](../../assets/faculdade/periodo1/20240221231742.png)
+    ![](../../assets/faculdade/periodo1/20240221231742.webp)
 
-    **Base da Imagem:** ![](../../assets/faculdade/periodo1/20240221231942.png)
+    **Base da Imagem:** ![](../../assets/faculdade/periodo1/20240221231942.webp)
 
-    **Base do Núcleo:** ![](../../assets/faculdade/periodo1/20240221231956.png) ![](../../assets/faculdade/periodo1/20240221231835.png)
+    **Base do Núcleo:** ![](../../assets/faculdade/periodo1/20240221231956.webp) ![](../../assets/faculdade/periodo1/20240221231835.webp)
 
-    ![](../../assets/faculdade/periodo1/20240221232036.png)
-    ![](../../assets/faculdade/periodo1/20240221232436.png)
-    ![](../../assets/faculdade/periodo1/20240221232446.png)
-    ![](../../assets/faculdade/periodo1/20240221232454.png)
+    ![](../../assets/faculdade/periodo1/20240221232036.webp)
+    ![](../../assets/faculdade/periodo1/20240221232436.webp)
+    ![](../../assets/faculdade/periodo1/20240221232446.webp)
+    ![](../../assets/faculdade/periodo1/20240221232454.webp)
 
-    ![](../../assets/faculdade/periodo1/20240221235213.png)
+    ![](../../assets/faculdade/periodo1/20240221235213.webp)
 
     Manipulando os vetores dados na questão:
 
-    ![](../../assets/faculdade/periodo1/20240221235235.png)
-    ![](../../assets/faculdade/periodo1/20240221235322.png)
-    ![](../../assets/faculdade/periodo1/20240222000551.png)
+    ![](../../assets/faculdade/periodo1/20240221235235.webp)
+    ![](../../assets/faculdade/periodo1/20240221235322.webp)
+    ![](../../assets/faculdade/periodo1/20240222000551.webp)
 
     Achando as bases de $\text{Im}(T)$ e $\text{Nu}(T)$:
 
-    ![](../../assets/faculdade/periodo1/20240221235619.png)
-    ![](../../assets/faculdade/periodo1/20240221235626.png)
+    ![](../../assets/faculdade/periodo1/20240221235619.webp)
+    ![](../../assets/faculdade/periodo1/20240221235626.webp)
 
     Base de $\text{Im}(T)$: $\{(1,0),(0,1)\}$. Base de $\text{Nu}(T)$: $\{(2,-3,1)\}$.
 
 ### Teorema (existência e construção de transformações lineares)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240221235803.png)
-    ![](../../assets/faculdade/periodo1/20240221235815.png)
-    ![](../../assets/faculdade/periodo1/20240221235831.png)
-    ![](../../assets/faculdade/periodo1/20240221235904.png)
-    ![](../../assets/faculdade/periodo1/20240221235916.png)
+    ![](../../assets/faculdade/periodo1/20240221235803.webp)
+    ![](../../assets/faculdade/periodo1/20240221235815.webp)
+    ![](../../assets/faculdade/periodo1/20240221235831.webp)
+    ![](../../assets/faculdade/periodo1/20240221235904.webp)
+    ![](../../assets/faculdade/periodo1/20240221235916.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240223151816.png)
-    ![](../../assets/faculdade/periodo1/20240223151834.png)
-    ![](../../assets/faculdade/periodo1/20240223152820.png)
+    ![](../../assets/faculdade/periodo1/20240223151816.webp)
+    ![](../../assets/faculdade/periodo1/20240223151834.webp)
+    ![](../../assets/faculdade/periodo1/20240223152820.webp)
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240223151703.png)
+    ![](../../assets/faculdade/periodo1/20240223151703.webp)
 
-    **(1)** ![](../../assets/faculdade/periodo1/20240223151713.png) ![](../../assets/faculdade/periodo1/20240223151727.png)
+    **(1)** ![](../../assets/faculdade/periodo1/20240223151713.webp) ![](../../assets/faculdade/periodo1/20240223151727.webp)
 
-    **(2)** ![](../../assets/faculdade/periodo1/20240223152014.png) ![](../../assets/faculdade/periodo1/20240223152037.png)
+    **(2)** ![](../../assets/faculdade/periodo1/20240223152014.webp) ![](../../assets/faculdade/periodo1/20240223152037.webp)
 
-    **(3)** $\mathbb{R}^3 \to \mathbb{R}^3$: ![](../../assets/faculdade/periodo1/20240223152055.png)
+    **(3)** $\mathbb{R}^3 \to \mathbb{R}^3$: ![](../../assets/faculdade/periodo1/20240223152055.webp)
 
-    ![](../../assets/faculdade/periodo1/20240223152932.png)
-    ![](../../assets/faculdade/periodo1/20240223152939.png)
-    ![](../../assets/faculdade/periodo1/20240223152948.png)
+    ![](../../assets/faculdade/periodo1/20240223152932.webp)
+    ![](../../assets/faculdade/periodo1/20240223152939.webp)
+    ![](../../assets/faculdade/periodo1/20240223152948.webp)
 
     **Encontrando a transformação linear:** $(-2,3,1)$ é base de $\text{Nu}(T)$, logo se relaciona com $\text{Im}(T)=(0,0,0,0)$. Como temos apenas esse vetor na base do núcleo, escolhemos outros dois vetores quaisquer (de preferência da base canônica, de modo a "cancelar" as coordenadas do vetor da base) para completar a dimensão do domínio:
 
-    ![](../../assets/faculdade/periodo1/20240223153037.png)
-    ![](../../assets/faculdade/periodo1/20240223153207.png)
-    ![](../../assets/faculdade/periodo1/20240223153215.png)
+    ![](../../assets/faculdade/periodo1/20240223153037.webp)
+    ![](../../assets/faculdade/periodo1/20240223153207.webp)
+    ![](../../assets/faculdade/periodo1/20240223153215.webp)
 
-    ![](../../assets/faculdade/periodo1/20240223153228.png)
-    ![](../../assets/faculdade/periodo1/20240223153252.png)
-    ![](../../assets/faculdade/periodo1/20240223153317.png)
-    ![](../../assets/faculdade/periodo1/20240223153326.png)
+    ![](../../assets/faculdade/periodo1/20240223153228.webp)
+    ![](../../assets/faculdade/periodo1/20240223153252.webp)
+    ![](../../assets/faculdade/periodo1/20240223153317.webp)
+    ![](../../assets/faculdade/periodo1/20240223153326.webp)
 
 ### Inversa de transformações lineares
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240223153350.png)
-    ![](../../assets/faculdade/periodo1/20240223153416.png)
+    ![](../../assets/faculdade/periodo1/20240223153350.webp)
+    ![](../../assets/faculdade/periodo1/20240223153416.webp)
 
 **Representação da transformação linear inversa:**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240223153454.png)
+    ![](../../assets/faculdade/periodo1/20240223153454.webp)
 
 !!! example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240223153507.png)
-    ![](../../assets/faculdade/periodo1/20240223153515.png)
-    ![](../../assets/faculdade/periodo1/20240223153547.png)
-    ![](../../assets/faculdade/periodo1/20240223153555.png)
+    ![](../../assets/faculdade/periodo1/20240223153507.webp)
+    ![](../../assets/faculdade/periodo1/20240223153515.webp)
+    ![](../../assets/faculdade/periodo1/20240223153547.webp)
+    ![](../../assets/faculdade/periodo1/20240223153555.webp)
 
     **Conferindo o resultado:**
 
-    ![](../../assets/faculdade/periodo1/20240223153605.png)
+    ![](../../assets/faculdade/periodo1/20240223153605.webp)
 
 ### Matriz de uma transformação linear
 
 Toda transformação linear $T: V\to W$ entre espaços de dimensão finita pode ser representada por uma **matriz**, em relação a bases fixadas de $V$ e $W$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240223175940.png)
-    ![](../../assets/faculdade/periodo1/20240223175948.png)
-    ![](../../assets/faculdade/periodo1/20240223175955.png)
-    ![](../../assets/faculdade/periodo1/20240223180032.png)
-    ![](../../assets/faculdade/periodo1/20240223180040.png)
-    ![](../../assets/faculdade/periodo1/20240223180049.png)
+    ![](../../assets/faculdade/periodo1/20240223175940.webp)
+    ![](../../assets/faculdade/periodo1/20240223175948.webp)
+    ![](../../assets/faculdade/periodo1/20240223175955.webp)
+    ![](../../assets/faculdade/periodo1/20240223180032.webp)
+    ![](../../assets/faculdade/periodo1/20240223180040.webp)
+    ![](../../assets/faculdade/periodo1/20240223180049.webp)
 
 !!! note
     O tamanho da matriz é dado pelo número de linhas igual à dimensão do contradomínio, e o número de colunas igual à dimensão do domínio.
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240228181209.png)
-    ![](../../assets/faculdade/periodo1/20240228181220.png)
-    ![](../../assets/faculdade/periodo1/20240228182951.png)
-    ![](../../assets/faculdade/periodo1/20240228183008.png)
-    ![](../../assets/faculdade/periodo1/20240228183023.png)
-    ![](../../assets/faculdade/periodo1/20240228183033.png)
+    ![](../../assets/faculdade/periodo1/20240228181209.webp)
+    ![](../../assets/faculdade/periodo1/20240228181220.webp)
+    ![](../../assets/faculdade/periodo1/20240228182951.webp)
+    ![](../../assets/faculdade/periodo1/20240228183008.webp)
+    ![](../../assets/faculdade/periodo1/20240228183023.webp)
+    ![](../../assets/faculdade/periodo1/20240228183033.webp)
 
-    ![](../../assets/faculdade/periodo1/20240228181227.png)
-    ![](../../assets/faculdade/periodo1/20240228183557.png)
+    ![](../../assets/faculdade/periodo1/20240228181227.webp)
+    ![](../../assets/faculdade/periodo1/20240228183557.webp)
 
-    ![](../../assets/faculdade/periodo1/20240228181241.png)
-    ![](../../assets/faculdade/periodo1/20240228184216.png)
+    ![](../../assets/faculdade/periodo1/20240228181241.webp)
+    ![](../../assets/faculdade/periodo1/20240228184216.webp)
 
-    ![](../../assets/faculdade/periodo1/20240228181247.png)
-    ![](../../assets/faculdade/periodo1/20240228184822.png) — é igual aos "argumentos" da transformação linear.
+    ![](../../assets/faculdade/periodo1/20240228181247.webp)
+    ![](../../assets/faculdade/periodo1/20240228184822.webp) — é igual aos "argumentos" da transformação linear.
 
-    ![](../../assets/faculdade/periodo1/20240228184925.png)
-    ![](../../assets/faculdade/periodo1/20240228191044.png)
-    ![](../../assets/faculdade/periodo1/20240228191055.png)
-    ![](../../assets/faculdade/periodo1/20240228191114.png)
-    ![](../../assets/faculdade/periodo1/20240228191130.png) (ao invés de $-8$, é $8$)
+    ![](../../assets/faculdade/periodo1/20240228184925.webp)
+    ![](../../assets/faculdade/periodo1/20240228191044.webp)
+    ![](../../assets/faculdade/periodo1/20240228191055.webp)
+    ![](../../assets/faculdade/periodo1/20240228191114.webp)
+    ![](../../assets/faculdade/periodo1/20240228191130.webp) (ao invés de $-8$, é $8$)
 
 ### Matriz de composta de transformação linear
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240228191517.png)
-    ![](../../assets/faculdade/periodo1/20240228191533.png)
-    ![](../../assets/faculdade/periodo1/20240228191725.png)
-    ![](../../assets/faculdade/periodo1/20240228191737.png)
+    ![](../../assets/faculdade/periodo1/20240228191517.webp)
+    ![](../../assets/faculdade/periodo1/20240228191533.webp)
+    ![](../../assets/faculdade/periodo1/20240228191725.webp)
+    ![](../../assets/faculdade/periodo1/20240228191737.webp)
 
 !!! tip "Como encontrar núcleo e imagem a partir da matriz"
     Para achar o **núcleo** de $T\circ S$: tome a matriz de $T\circ S$, multiplique por um vetor-coluna genérico de coordenadas (por exemplo, se o domínio de $T\circ S$ é o $\mathbb{R}^2$, multiplique por $(x,y)^T$) e igual a $0$; escalonando esse sistema homogêneo, encontramos a base do núcleo.
@@ -1896,28 +1896,28 @@ Toda transformação linear $T: V\to W$ entre espaços de dimensão finita pode 
     Para achar a **imagem** de $T\circ S$: tome a matriz **transposta** de $T\circ S$ (cada linha se torna um vetor gerador) e escalone; os vetores resultantes não nulos formam a base da imagem.
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240301172235.png)
-    ![](../../assets/faculdade/periodo1/20240301174056.png)
-    ![](../../assets/faculdade/periodo1/20240301174109.png)
-    ![](../../assets/faculdade/periodo1/20240301174120.png)
+    ![](../../assets/faculdade/periodo1/20240301172235.webp)
+    ![](../../assets/faculdade/periodo1/20240301174056.webp)
+    ![](../../assets/faculdade/periodo1/20240301174109.webp)
+    ![](../../assets/faculdade/periodo1/20240301174120.webp)
 
     (a base da imagem seria formada pelos vetores que são LI entre si.)
 
-    ![](../../assets/faculdade/periodo1/20240301174138.png)
-    ![](../../assets/faculdade/periodo1/20240301174150.png)
-    ![](../../assets/faculdade/periodo1/20240301174919.png)
+    ![](../../assets/faculdade/periodo1/20240301174138.webp)
+    ![](../../assets/faculdade/periodo1/20240301174150.webp)
+    ![](../../assets/faculdade/periodo1/20240301174919.webp)
 
 ### Matriz da inversa de uma transformação linear
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240301175023.png)
-    ![](../../assets/faculdade/periodo1/20240301175034.png)
-    ![](../../assets/faculdade/periodo1/20240301175042.png)
+    ![](../../assets/faculdade/periodo1/20240301175023.webp)
+    ![](../../assets/faculdade/periodo1/20240301175034.webp)
+    ![](../../assets/faculdade/periodo1/20240301175042.webp)
 
 **Transformação identidade.**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240301175125.png)
+    ![](../../assets/faculdade/periodo1/20240301175125.webp)
 
 Se multiplicarmos a matriz de uma transformação pela matriz de sua inversa, obtemos a matriz identidade.
 
@@ -1925,94 +1925,94 @@ Se multiplicarmos a matriz de uma transformação pela matriz de sua inversa, ob
     Matriz identidade $\neq$ transformação identidade. A **transformação identidade** é a matriz de mudança de base de $\alpha$ para $\alpha$ dentro do mesmo subespaço (que, coincidentemente, é representada pela matriz identidade quando a base de saída e de chegada são iguais).
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240301175056.png)
-    ![](../../assets/faculdade/periodo1/20240301175109.png)
+    ![](../../assets/faculdade/periodo1/20240301175056.webp)
+    ![](../../assets/faculdade/periodo1/20240301175109.webp)
 
 !!! note
     A transformação linear possui inversa se o determinante de sua matriz (quadrada) for diferente de $0$.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240301180059.png)
-    ![](../../assets/faculdade/periodo1/20240301180120.png)
+    ![](../../assets/faculdade/periodo1/20240301180059.webp)
+    ![](../../assets/faculdade/periodo1/20240301180120.webp)
 
 ### Operador linear
 
 Um **operador linear** é uma transformação linear de um espaço vetorial **para ele mesmo** ($T: V\to V$).
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240301180239.png)
+    ![](../../assets/faculdade/periodo1/20240301180239.webp)
 
 $T\circ T^{-1}$ é um exemplo de operador linear.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240301184710.png)
+    ![](../../assets/faculdade/periodo1/20240301184710.webp)
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240301180503.png)
-    ![](../../assets/faculdade/periodo1/20240301180557.png)
-    ![](../../assets/faculdade/periodo1/20240301180945.png)
-    ![](../../assets/faculdade/periodo1/20240301180958.png)
+    ![](../../assets/faculdade/periodo1/20240301180503.webp)
+    ![](../../assets/faculdade/periodo1/20240301180557.webp)
+    ![](../../assets/faculdade/periodo1/20240301180945.webp)
+    ![](../../assets/faculdade/periodo1/20240301180958.webp)
 
 **Tipos de operadores lineares geométricos** (transformações clássicas do plano/espaço):
 
 === "Expansão ou contração"
-    ![](../../assets/faculdade/periodo1/20240326153056.png)
-    ![](../../assets/faculdade/periodo1/20240326153137.png)
+    ![](../../assets/faculdade/periodo1/20240326153056.webp)
+    ![](../../assets/faculdade/periodo1/20240326153137.webp)
 
 === "Reflexão"
-    **No eixo $x$:** ![](../../assets/faculdade/periodo1/20240326153338.png)
+    **No eixo $x$:** ![](../../assets/faculdade/periodo1/20240326153338.webp)
 
-    **Na origem:** ![](../../assets/faculdade/periodo1/20240326153353.png)
+    **Na origem:** ![](../../assets/faculdade/periodo1/20240326153353.webp)
 
 === "Rotação"
-    ![](../../assets/faculdade/periodo1/20240326154007.png)
+    ![](../../assets/faculdade/periodo1/20240326154007.webp)
 
 === "Cisalhamento"
-    ![](../../assets/faculdade/periodo1/20240326155847.png)
+    ![](../../assets/faculdade/periodo1/20240326155847.webp)
 
 === "Translação"
-    ![](../../assets/faculdade/periodo1/20240326155906.png)
+    ![](../../assets/faculdade/periodo1/20240326155906.webp)
 
 ## Autovalores e autovetores
 
 Dado um operador linear $T: V\to V$, um vetor não nulo $v\in V$ é um **autovetor** de $T$ se $T(v) = \lambda v$ para algum escalar $\lambda$ — isto é, $T$ apenas **estica ou encolhe** $v$ (sem mudar sua direção). O escalar $\lambda$ correspondente é o **autovalor** associado a $v$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240315123650.png)
+    ![](../../assets/faculdade/periodo1/20240315123650.webp)
 
 O par $(v,\lambda)$ é chamado de **autopar** do operador $T$.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240315124519.png)
-    ![](../../assets/faculdade/periodo1/20240315124540.png)
-    ![](../../assets/faculdade/periodo1/20240315124558.png)
-    ![](../../assets/faculdade/periodo1/20240315124658.png)
-    ![](../../assets/faculdade/periodo1/20240315124746.png)
-    ![](../../assets/faculdade/periodo1/20240315124847.png)
-    ![](../../assets/faculdade/periodo1/20240315125225.png)
+    ![](../../assets/faculdade/periodo1/20240315124519.webp)
+    ![](../../assets/faculdade/periodo1/20240315124540.webp)
+    ![](../../assets/faculdade/periodo1/20240315124558.webp)
+    ![](../../assets/faculdade/periodo1/20240315124658.webp)
+    ![](../../assets/faculdade/periodo1/20240315124746.webp)
+    ![](../../assets/faculdade/periodo1/20240315124847.webp)
+    ![](../../assets/faculdade/periodo1/20240315125225.webp)
 
 ### Encontrando autovetores via forma matricial
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240315125434.png)
+    ![](../../assets/faculdade/periodo1/20240315125434.webp)
 
 **Teorema.**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240315125520.png)
+    ![](../../assets/faculdade/periodo1/20240315125520.webp)
 
 ??? note "Prova"
     **Ida:**
 
-    ![](../../assets/faculdade/periodo1/20240315125533.png)
-    ![](../../assets/faculdade/periodo1/20240315125541.png)
+    ![](../../assets/faculdade/periodo1/20240315125533.webp)
+    ![](../../assets/faculdade/periodo1/20240315125541.webp)
 
     **Volta:**
 
-    ![](../../assets/faculdade/periodo1/20240315125558.png)
-    ![](../../assets/faculdade/periodo1/20240315133943.png)
-    ![](../../assets/faculdade/periodo1/20240315134021.png)
-    ![](../../assets/faculdade/periodo1/20240315140132.png)
+    ![](../../assets/faculdade/periodo1/20240315125558.webp)
+    ![](../../assets/faculdade/periodo1/20240315133943.webp)
+    ![](../../assets/faculdade/periodo1/20240315134021.webp)
+    ![](../../assets/faculdade/periodo1/20240315140132.webp)
 
     (aqui, $(A-\lambda I)$ corresponde a $M$, e $v$ corresponde a $X$.)
 
@@ -2021,26 +2021,26 @@ O par $(v,\lambda)$ é chamado de **autopar** do operador $T$.
 A forma mais prática de encontrar autovalores e autovetores é escrever um polinômio em função de $\lambda$: $p(\lambda) = \det(A-\lambda I)$, chamado **polinômio característico** de $A$. As raízes de $p(\lambda)$ são exatamente os autovalores de $A$.
 
 !!! example "Exemplos"
-    ![](../../assets/faculdade/periodo1/20240315154031.png)
-    ![](../../assets/faculdade/periodo1/20240315154041.png)
-    ![](../../assets/faculdade/periodo1/20240315161652.png)
+    ![](../../assets/faculdade/periodo1/20240315154031.webp)
+    ![](../../assets/faculdade/periodo1/20240315154041.webp)
+    ![](../../assets/faculdade/periodo1/20240315161652.webp)
 
     $(1-\lambda)(1-\lambda)-2=0$ é o polinômio característico de $A$.
 
-    ![](../../assets/faculdade/periodo1/20240315154104.png)
-    ![](../../assets/faculdade/periodo1/20240315165001.png)
+    ![](../../assets/faculdade/periodo1/20240315154104.webp)
+    ![](../../assets/faculdade/periodo1/20240315165001.webp)
 
     $(1-\lambda)^4=0$ é o polinômio característico de $A$.
 
 ### Diagonalização de operadores
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240315175138.png)
+    ![](../../assets/faculdade/periodo1/20240315175138.webp)
 
 **Teorema.** Autovetores associados a autovalores **distintos** são linearmente independentes.
 
 ??? note "Prova"
-    ![](../../assets/faculdade/periodo1/20240315175348.png)
+    ![](../../assets/faculdade/periodo1/20240315175348.webp)
 
 **Consequências:**
 
@@ -2049,60 +2049,60 @@ A forma mais prática de encontrar autovalores e autovetores é escrever um poli
 - Os elementos na diagonal dessa matriz são exatamente os autovalores correspondentes aos autovetores da base $\beta$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240315181150.png)
+    ![](../../assets/faculdade/periodo1/20240315181150.webp)
 
 !!! example "Exemplo completo de diagonalização"
-    ![](../../assets/faculdade/periodo1/20240315140235.png)
-    ![](../../assets/faculdade/periodo1/20240315140452.png)
-    ![](../../assets/faculdade/periodo1/20240315141239.png)
-    ![](../../assets/faculdade/periodo1/20240315141247.png)
-    ![](../../assets/faculdade/periodo1/20240315141300.png)
+    ![](../../assets/faculdade/periodo1/20240315140235.webp)
+    ![](../../assets/faculdade/periodo1/20240315140452.webp)
+    ![](../../assets/faculdade/periodo1/20240315141239.webp)
+    ![](../../assets/faculdade/periodo1/20240315141247.webp)
+    ![](../../assets/faculdade/periodo1/20240315141300.webp)
 
-    **Para $\lambda=0$:** ![](../../assets/faculdade/periodo1/20240315141324.png)
+    **Para $\lambda=0$:** ![](../../assets/faculdade/periodo1/20240315141324.webp)
 
     **Para $\lambda=\sqrt{21}$:**
 
-    ![](../../assets/faculdade/periodo1/20240315141757.png)
-    ![](../../assets/faculdade/periodo1/20240315141809.png)
-    ![](../../assets/faculdade/periodo1/20240315141821.png)
+    ![](../../assets/faculdade/periodo1/20240315141757.webp)
+    ![](../../assets/faculdade/periodo1/20240315141809.webp)
+    ![](../../assets/faculdade/periodo1/20240315141821.webp)
 
     **Para $\lambda=-\sqrt{21}$:**
 
-    ![](../../assets/faculdade/periodo1/20240315141934.png)
-    ![](../../assets/faculdade/periodo1/20240315141943.png)
+    ![](../../assets/faculdade/periodo1/20240315141934.webp)
+    ![](../../assets/faculdade/periodo1/20240315141943.webp)
 
-    ![](../../assets/faculdade/periodo1/20240315142032.png)
-    ![](../../assets/faculdade/periodo1/20240315142334.png)
+    ![](../../assets/faculdade/periodo1/20240315142032.webp)
+    ![](../../assets/faculdade/periodo1/20240315142334.webp)
 
     Por ser uma base composta por autovetores, $T$ de $\alpha$ em $\alpha$ resulta nos autovalores correspondentes, na ordem em que os autovetores foram escritos na base, dispostos na diagonal da matriz: $(-1,-1,1)$ representa os autovetores de $\lambda=0$, etc. Portanto, o operador $T$ é **diagonalizável**.
 
-    ![](../../assets/faculdade/periodo1/20240315142500.png)
-    ![](../../assets/faculdade/periodo1/20240315143132.png)
-    ![](../../assets/faculdade/periodo1/20240315143140.png)
+    ![](../../assets/faculdade/periodo1/20240315142500.webp)
+    ![](../../assets/faculdade/periodo1/20240315143132.webp)
+    ![](../../assets/faculdade/periodo1/20240315143140.webp)
 
-    Pode ser escrito como: ![](../../assets/faculdade/periodo1/20240315143210.png)
+    Pode ser escrito como: ![](../../assets/faculdade/periodo1/20240315143210.webp)
 
-    ![](../../assets/faculdade/periodo1/20240315143228.png)
+    ![](../../assets/faculdade/periodo1/20240315143228.webp)
 
 ### Polinômio minimal
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240315183542.png)
-    ![](../../assets/faculdade/periodo1/20240315183610.png)
-    ![](../../assets/faculdade/periodo1/20240315184459.png)
-    ![](../../assets/faculdade/periodo1/20240315184507.png)
+    ![](../../assets/faculdade/periodo1/20240315183542.webp)
+    ![](../../assets/faculdade/periodo1/20240315183610.webp)
+    ![](../../assets/faculdade/periodo1/20240315184459.webp)
+    ![](../../assets/faculdade/periodo1/20240315184507.webp)
 
 **Como achar o polinômio minimal de $T$:**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240315190645.png)
+    ![](../../assets/faculdade/periodo1/20240315190645.webp)
 
 Com isso, provamos que toda matriz se anula em seu próprio polinômio característico (Teorema de Cayley-Hamilton). Quando encontramos um polinômio $p$ tal que $p(A)=0$, dizemos que $A$ é diagonalizável se esse polinômio tiver apenas raízes simples.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240315190702.png)
-    ![](../../assets/faculdade/periodo1/20240315190712.png)
-    ![](../../assets/faculdade/periodo1/20240315191652.png)
+    ![](../../assets/faculdade/periodo1/20240315190702.webp)
+    ![](../../assets/faculdade/periodo1/20240315190712.webp)
+    ![](../../assets/faculdade/periodo1/20240315191652.webp)
 
 **Multiplicidades:**
 
@@ -2116,23 +2116,23 @@ Com isso, provamos que toda matriz se anula em seu próprio polinômio caracter�
 !!! tip "Relação entre as multiplicidades"
     A multiplicidade geométrica de cada autovalor de $T$ é sempre **menor ou igual** à sua multiplicidade algébrica, e nunca menor que $1$. $T$ é diagonalizável se e somente se, para **todo** autovalor, a multiplicidade geométrica é igual à multiplicidade algébrica.
 
-    ![](../../assets/faculdade/periodo1/20240317125603.png)
+    ![](../../assets/faculdade/periodo1/20240317125603.webp)
 
-    ![](../../assets/faculdade/periodo1/20240315191700.png)
+    ![](../../assets/faculdade/periodo1/20240315191700.webp)
 
     Como a multiplicidade algébrica de $\lambda=3$ e $\lambda=-1$ é $2$, e a dimensão geométrica de ambos também é $2$, na matriz de $T$ de $\beta$ em $\beta$, $3$ e $-1$ aparecem duas vezes cada na diagonal. Como a multiplicidade algébrica de cada $\lambda$ é igual à sua multiplicidade geométrica, $T$ de $\beta$ em $\beta$ é diagonal.
 
 Com isso, basta conhecer a multiplicidade algébrica e geométrica de cada autovalor para determinar se o operador é diagonalizável, sem necessariamente percorrer todos os polinômios minimais possíveis.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240317123113.png)
+    ![](../../assets/faculdade/periodo1/20240317123113.webp)
 
 ## Produto interno
 
 Seja $V$ um espaço vetorial real. Um **produto interno** sobre $V$ é uma função $V\times V \to \mathbb{R}$ que associa a cada par de vetores $v,u\in V$ um número real, denotado $\langle v,u\rangle$, satisfazendo:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240318022609.png)
+    ![](../../assets/faculdade/periodo1/20240318022609.webp)
 
 (em resumo: simetria, linearidade em cada argumento, e positividade — $\langle v,v\rangle \ge 0$, com igualdade só para $v=0$.)
 
@@ -2145,19 +2145,19 @@ $$\langle u,v\rangle = u_1v_1+u_2v_2+\dots+u_nv_n$$
 define o **produto interno euclidiano** do $\mathbb{R}^n$ — exatamente o produto escalar que já conhecíamos, generalizado e visto sob a ótica mais abstrata de "produto interno".
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240318025430.png)
+    ![](../../assets/faculdade/periodo1/20240318025430.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240318024057.png)
+    ![](../../assets/faculdade/periodo1/20240318024057.webp)
 
 !!! note "Outros produtos internos possíveis"
     **Produto interno "estrela" (com pesos):**
 
-    ![](../../assets/faculdade/periodo1/20240318025533.png)
+    ![](../../assets/faculdade/periodo1/20240318025533.webp)
 
     **Produto interno com integral** (para espaços de funções):
 
-    ![](../../assets/faculdade/periodo1/20240318044446.png)
+    ![](../../assets/faculdade/periodo1/20240318044446.webp)
 
 ### Ortogonalidade
 
@@ -2166,36 +2166,36 @@ Seja $V$ um espaço vetorial com produto interno $\langle\cdot,\cdot\rangle$. Di
 **Propriedades:**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240318024603.png)
+    ![](../../assets/faculdade/periodo1/20240318024603.webp)
 
 **Teorema.**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240318024657.png)
+    ![](../../assets/faculdade/periodo1/20240318024657.webp)
 
 ??? note "Prova"
-    ![](../../assets/faculdade/periodo1/20240318024734.png)
+    ![](../../assets/faculdade/periodo1/20240318024734.webp)
 
 Uma base $\{v_1,\dots,v_n\}$ é dita **base ortogonal** se $\langle v_i,v_j\rangle=0$ para todo $i\neq j$ — isto é, os vetores da base são dois a dois ortogonais.
 
 **Projeção ortogonal (em termos de produto interno).** Generaliza a projeção vista anteriormente, substituindo o produto escalar pelo produto interno abstrato:
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240318050259.png)
-    ![](../../assets/faculdade/periodo1/20240318050316.png)
-    ![](../../assets/faculdade/periodo1/20240318050344.png)
-    ![](../../assets/faculdade/periodo1/20240318050352.png)
+    ![](../../assets/faculdade/periodo1/20240318050259.webp)
+    ![](../../assets/faculdade/periodo1/20240318050316.webp)
+    ![](../../assets/faculdade/periodo1/20240318050344.webp)
+    ![](../../assets/faculdade/periodo1/20240318050352.webp)
 
 ### Coeficientes de Fourier
 
 Os coeficientes de Fourier generalizam o conceito de "coordenadas em relação a uma base" para bases ortogonais, usando projeções via produto interno.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240318041005.png)
-    ![](../../assets/faculdade/periodo1/20240318041019.png)
+    ![](../../assets/faculdade/periodo1/20240318041005.webp)
+    ![](../../assets/faculdade/periodo1/20240318041019.webp)
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240318041153.png)
+    ![](../../assets/faculdade/periodo1/20240318041153.webp)
 
 ### Norma (via produto interno)
 
@@ -2206,26 +2206,26 @@ $$\|v\| = \sqrt{\langle v,v\rangle} = \sqrt{u_1^2+\dots+u_n^2}$$
 Se $\|v\|=1$ (equivalentemente, $\langle v,v\rangle=1$), dizemos que $v$ é **unitário** (normalizado). Todo vetor não nulo pode ser normalizado:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240318040733.png)
+    ![](../../assets/faculdade/periodo1/20240318040733.webp)
 
 onde $u$ é $v$ normalizado.
 
 **Propriedades:**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240318042415.png)
+    ![](../../assets/faculdade/periodo1/20240318042415.webp)
 
 **Distância (via norma):**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240318044729.png)
+    ![](../../assets/faculdade/periodo1/20240318044729.webp)
 
 ### Cosseno (via produto interno)
 
 Generalizando a fórmula do cosseno vista com produto escalar:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240318042458.png)
+    ![](../../assets/faculdade/periodo1/20240318042458.webp)
 
 $$\cos(\theta) = \frac{\langle u,v\rangle}{\|u\|\|v\|}$$
 
@@ -2234,46 +2234,46 @@ $$\cos(\theta) = \frac{\langle u,v\rangle}{\|u\|\|v\|}$$
 Uma base é **ortonormal** se é ortogonal **e** cada vetor é unitário (norma $1$).
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240318044938.png)
-    ![](../../assets/faculdade/periodo1/20240318044947.png)
+    ![](../../assets/faculdade/periodo1/20240318044938.webp)
+    ![](../../assets/faculdade/periodo1/20240318044947.webp)
 
 ### Processo de ortogonalização de Gram-Schmidt
 
 O processo de Gram-Schmidt transforma qualquer base de um espaço com produto interno em uma **base ortogonal** (e, normalizando cada vetor resultante, em uma base ortonormal).
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240318050032.png)
-    ![](../../assets/faculdade/periodo1/20240318052218.png)
+    ![](../../assets/faculdade/periodo1/20240318050032.webp)
+    ![](../../assets/faculdade/periodo1/20240318052218.webp)
 
 !!! note "Generalizando para dimensões maiores que 2"
-    ![](../../assets/faculdade/periodo1/20240319154237.png)
+    ![](../../assets/faculdade/periodo1/20240319154237.webp)
 
     E assim por diante — cada novo vetor ortogonal é obtido subtraindo do vetor original suas projeções sobre todos os vetores ortogonais já encontrados. Para obter a base **ortonormal**, basta normalizar cada vetor no final.
 
 Ou seja: para obter uma base ortonormal a partir de uma base qualquer, aplicamos Gram-Schmidt para encontrar cada vetor ortogonal e, depois, normalizamos cada um deles.
 
 ??? example "Exemplo"
-    ![](../../assets/faculdade/periodo1/20240318052709.png)
+    ![](../../assets/faculdade/periodo1/20240318052709.webp)
 
 ### Complemento ortogonal
 
 O complemento ortogonal de um subespaço $S$, denotado $S^\perp$, é o conjunto de todos os vetores do espaço que são ortogonais a **todo** vetor de $S$.
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240318110722.png)
-    ![](../../assets/faculdade/periodo1/20240318110609.png)
+    ![](../../assets/faculdade/periodo1/20240318110722.webp)
+    ![](../../assets/faculdade/periodo1/20240318110609.webp)
 
 ### Matriz do produto interno
 
 Em relação a uma base $\alpha$ qualquer (não necessariamente ortonormal), o produto interno pode ser representado por uma matriz $G_\alpha$:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319162503.png)
+    ![](../../assets/faculdade/periodo1/20240319162503.webp)
 
 A matriz muda dependendo da base escolhida. Com isso, podemos definir o produto interno como:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319162824.png)
+    ![](../../assets/faculdade/periodo1/20240319162824.webp)
 
 $$u\cdot v = [u]_\alpha^T\, G_\alpha\, [v]_\alpha$$
 
@@ -2284,21 +2284,21 @@ onde $[u]_\alpha^T$ é o vetor $u$ na base $\alpha$ (transposto) e $[v]_\alpha$ 
     - Se a base é ortonormal, $G_\alpha$ é a **matriz identidade**.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319163541.png)
+    ![](../../assets/faculdade/periodo1/20240319163541.webp)
 
 Ou seja, a matriz do produto interno é sempre **simétrica**.
 
 **Teorema.**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319163652.png)
+    ![](../../assets/faculdade/periodo1/20240319163652.webp)
 
 ### Matriz de mudança de base (entre bases ortonormais)
 
 Sejam $\alpha$ e $\beta$ bases ortonormais. A matriz de mudança de base de $\alpha$ para $\beta$ satisfaz:
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319163859.png)
+    ![](../../assets/faculdade/periodo1/20240319163859.webp)
 
 Ou seja, a matriz de mudança de base entre duas bases ortonormais é **ortogonal**: sua inversa é igual à sua transposta.
 
@@ -2307,35 +2307,35 @@ Ou seja, a matriz de mudança de base entre duas bases ortonormais é **ortogona
 **Operador ortogonal.** Um operador $T$ é ortogonal se preserva a norma (e, consequentemente, o produto interno).
 
 ??? note "Fotos do quadro"
-    ![](../../assets/faculdade/periodo1/20240319164936.png)
-    ![](../../assets/faculdade/periodo1/20240319165357.png)
+    ![](../../assets/faculdade/periodo1/20240319164936.webp)
+    ![](../../assets/faculdade/periodo1/20240319165357.webp)
 
 ??? note
-    ![](../../assets/faculdade/periodo1/20240319165409.png)
+    ![](../../assets/faculdade/periodo1/20240319165409.webp)
 
 **Operador auto-adjunto.** Um operador $T$ é auto-adjunto se $\langle T(u),v\rangle = \langle u,T(v)\rangle$ para todos $u,v$.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319165009.png)
+    ![](../../assets/faculdade/periodo1/20240319165009.webp)
 
 **Teorema.**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319165111.png)
+    ![](../../assets/faculdade/periodo1/20240319165111.webp)
 
 **Teorema.** Autovetores associados a autovalores distintos de um operador auto-adjunto são ortogonais entre si.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319165557.png)
+    ![](../../assets/faculdade/periodo1/20240319165557.webp)
 
 (ou seja, $v_1$ e $v_2$ são ortogonais.)
 
 **Teorema espectral.** Se $A = [T]_\alpha^\alpha$ é simétrica ($A = A^T$), então $A$ é diagonalizável e existe uma base ortonormal formada por autovetores de $T$ — isto é, $A$ pode ser vista como a matriz de um operador auto-adjunto em relação a uma base ortonormal.
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319170010.png)
+    ![](../../assets/faculdade/periodo1/20240319170010.webp)
 
 **Teorema.**
 
 ??? note "Foto do quadro"
-    ![](../../assets/faculdade/periodo1/20240319170044.png)
+    ![](../../assets/faculdade/periodo1/20240319170044.webp)

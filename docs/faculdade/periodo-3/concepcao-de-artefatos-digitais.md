@@ -17,7 +17,7 @@ Os objetivos centrais de ensinar o raciocínio de design são:
 - Entregar ferramentas dentro de um contexto.
 
 ??? note "Foto do slide"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image.webp)
 
 O design pode ser entendido como uma forma de pensar natural do ser humano para resolver problemas, que foi sendo **explicitada e progressivamente enriquecida com técnicas** ao longo do tempo. Historicamente, a formulação do método "Design" surge de um raciocínio de equilíbrio entre:
 
@@ -50,7 +50,7 @@ O raciocínio científico parte da formulação de uma **pergunta-problema**, co
 **Método → Observação → Dados → Análise dos dados → Conclusão**
 
 ??? note "Foto do slide — etapas do método científico"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%201.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%201.webp)
 
 Depois de experimentar, é preciso passar por **validação, falseamento e a noção de verdade** — ou seja, utilizar métodos que permitam confirmar (ou refutar) o resultado obtido, garantindo que a conclusão seja sustentada por evidência e não apenas por intuição. Esse ciclo pode ser detalhado como:
 
@@ -60,7 +60,7 @@ Depois de experimentar, é preciso passar por **validação, falseamento e a no�
 - O protótipo evolui até ser **representado materialmente**, seja como **sistema computacional**, **serviço** ou **metodologia**.
 
 ??? note "Foto do slide — do raciocínio científico à materialização"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%202.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%202.webp)
 
 !!! note "Linha do tempo"
     O detalhamento do raciocínio científico ocorreu há mais de 1000 anos, enquanto o detalhamento do raciocínio de design é muito mais recente — ocorreu há pouco mais de um século. Isso explica por que o design, como disciplina formal, ainda está em consolidação em comparação ao método científico.
@@ -72,19 +72,19 @@ O raciocínio de design, ao entrar em contexto, lida com uma quantidade muito ma
 **Raciocínio de design → Entrar no contexto → (gerando) uma maior quantidade de variáveis → Explicitar o problema → Variáveis não observáveis → Conjunto de técnicas → Explicitar as variáveis → Representar a solução → Provocar: emoções, aceitações, rejeições**
 
 ??? note "Foto do slide — fluxo do raciocínio de design"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%203.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%203.webp)
 
 O raciocínio de design busca **projetar uma solução que ainda não existe**. Isso tem uma consequência epistemológica importante: ao pesquisar algo, o designer está, ao mesmo tempo, **intervindo** nesse algo — inserindo protótipos e ideias dentro do próprio contexto de pesquisa, de modo que a intervenção acaba alterando o próprio contexto que está sendo estudado.
 
 Isso dá origem aos chamados **paradigmas projetivos**: paradigmas que alteram a realidade na medida em que estudam a alteração que estão fazendo. Na prática, são métodos que permitem inferir informações sobre uma pessoa a partir de suas reações a estímulos ambíguos — ou seja, analisamos a informação à medida que realizamos intervenções para resolver o problema. Esse caráter projetivo forma um ciclo: o **problema existe no presente** → organizo minha reflexão/raciocínio → **calculo o futuro observando o presente** → chego a uma **solução situada no futuro** → que volta a ser confrontada com o problema no presente.
 
 ??? note "Foto do slide — ciclo projetivo (presente → futuro)"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%204.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%204.webp)
 
 Apesar dessa diferença fundamental de postura, o raciocínio de design pode (e costuma) **utilizar o raciocínio científico em diversas etapas** do processo — por exemplo, ao validar hipóteses sobre o comportamento de usuários. O raciocínio científico (métodos e técnicas das ciências humanas) fica "dentro" do raciocínio de design, cumprindo o papel de descrever o comportamento das pessoas: **conhecer o presente e analisar o contexto** → **identificar as variáveis** → **geração de ideias/prototipagem** → **verificação da solução em sua efetividade** → **solução proposta**.
 
 ??? note "Foto do slide — o raciocínio científico dentro do raciocínio de design"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%205.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%205.webp)
 
 ### Design Science Research
 
@@ -140,7 +140,7 @@ Depois de coletar os dados da análise de contexto, a síntese busca **encontrar
 O fluxo típico da geração de ideias é: **técnicas de geração de ideias → dinâmicas de grupo**, alimentadas pelos **dados coletados** (comportamento do usuário, tendências, estrutura da prática, dados de mercado, análise dos competidores — pontos fortes e fracos), até chegar a **ideias que ultrapassam o limite do conhecimento** atual.
 
 ??? note "Foto do slide — fluxo da geração de ideias"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%206.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%206.webp)
 
 A geração de ideias parte do conceito de **insight**: associar um estímulo com outra informação, gerando um terceiro elemento ainda não conhecido. A técnica mais conhecida para isso é o **brainstorming**.
 
@@ -152,7 +152,7 @@ A geração de ideias parte do conceito de **insight**: associar um estímulo co
 O objetivo da seleção de ideias é identificar: as ideias que se diferenciam, as que atendem à necessidade do usuário, e as que valem a pena ser transformadas apenas em protótipos.
 
 ??? note "Foto do slide — objetivo da seleção de ideias"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%207.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%207.webp)
 
 Depois de gerar um conjunto amplo de ideias, é preciso selecionar quais vão adiante, tipicamente avaliando critérios como desejabilidade, usabilidade e viabilidade.
 
@@ -171,17 +171,17 @@ Depois de gerar um conjunto amplo de ideias, é preciso selecionar quais vão ad
 A fase de ideação utiliza as técnicas de geração de ideias apresentadas acima, seguindo o fluxo: **criar o ambiente adequado para ousar → criar soluções não esperadas → avaliar quais atendem os requisitos do usuário → encontrar os diferenciais das soluções existentes**.
 
 ??? note "Foto do slide — fluxo da fase de ideação"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%208.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%208.webp)
 
 Depois da geração de ideias, aplicam-se as técnicas de seleção de ideias, considerando critérios como desejabilidade e usabilidade, para entender quais são as melhores ideias a serem desenvolvidas. O fluxo de seleção segue: **apresentação das ideias → critérios de seleção → votação → decisão coletiva**.
 
 ??? note "Foto do slide — fluxo da seleção coletiva de ideias"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%209.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%209.webp)
 
 Após a avaliação das ideias, é preciso começar a **pensar visualmente** essas ideias, utilizando sketching e raciocínio visual para dar-lhes uma primeira forma concreta. Essa "temporalidade do raciocínio de design" aplicada ao sketching relaciona três momentos: **passado** (construir com base nas observações), **presente** (realizar a construção agora) e **futuro** (representação da solução).
 
 ??? note "Foto do slide — temporalidade do sketching (passado/presente/futuro)"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%2010.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%2010.webp)
 
 ## Prototipação
 
@@ -196,7 +196,7 @@ Os protótipos são classificados em dois grandes grupos:
 A prototipagem é, em essência, um conjunto de habilidades para **criar a condição atual que antecipa o uso futuro** — ou seja, materializar as ideias para simular um uso que ainda não aconteceu, saindo do sketching inicial para algo manipulável, em um ciclo: **materialização da interface → observação da interface → observação dos dados → interpretação dos dados → novas versões → representar o produto ou a solução final**.
 
 ??? note "Foto do slide — ciclo de materialização do protótipo"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%2011.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%2011.webp)
 
 Essa fase está intimamente associada à fase de **avaliação**, já que os protótipos produzidos são avaliados constantemente ao longo do processo, e não apenas no final. Essa avaliação costuma passar por três dimensões, na ordem:
 
@@ -205,7 +205,7 @@ Essa fase está intimamente associada à fase de **avaliação**, já que os pro
 3. **Viabilidade** — alguém pagaria por isso?
 
 ??? note "Foto do slide — as três dimensões da inovação"
-    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%2012.png)
+    ![image.png](../../assets/faculdade/periodo3/concepcao-de-artefatos-digitais/image%2012.webp)
 
 Depois dessa avaliação, obtém-se o **feedback dos protótipos**, que permite a evolução deles em diferentes estruturas — refinando, descartando ou combinando ideias até chegar a uma solução validada.
 

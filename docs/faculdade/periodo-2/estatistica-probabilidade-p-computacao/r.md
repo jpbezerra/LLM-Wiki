@@ -12,7 +12,7 @@ R é a linguagem da ciência de dados: é livre, de código aberto, e conta com 
 A atribuição de valores a variáveis pode ser feita de três formas:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled.webp)
 
 ```r
 var = "Example"
@@ -66,20 +66,20 @@ var <- "Example" # também existe <<- (torna a variável global)
 Representa o conjunto de todos os números reais; números com ponto decimal são representados usando esse tipo, que utiliza o formato de ponto flutuante de precisão dupla (double) para representar valores numéricos. Mesmo que um número inteiro seja atribuído a uma variável, ele ainda é salvo como um valor numérico.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%201.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%201.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%202.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%202.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%203.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%203.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%204.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%204.webp)
 
 Quando o R armazena um número em uma variável, ele converte o valor para um "double", ou um tipo decimal com, no mínimo, duas casas decimais. Isso significa que um valor como "5" é armazenado como `5.00`, com tipo `double` e classe `numeric`; o fato de `y` não ser um inteiro pode ser confirmado com a função `is.integer()`.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%205.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%205.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%206.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%206.webp)
 
 ### Integer
 
@@ -178,13 +178,13 @@ Uma string é, essencialmente, um array de caracteres. Uma string vazia é repre
 Para obter o comprimento de uma string, usamos `str_length()`, do pacote `stringr`.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%207.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%207.webp)
 
 - Saída: `5`
 - Também podemos usar `nchar()`, que é uma função nativa (built-in):
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%208.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%208.webp)
 
     - Saída: `6`
 
@@ -193,47 +193,47 @@ Para obter o comprimento de uma string, usamos `str_length()`, do pacote `string
 Para obter uma parte de uma string (substring), podemos usar `substr()` ou `substring()`; a sintaxe de ambas as funções é `funcao(string, indice_inicial, indice_final)`.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%209.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%209.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2010.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2010.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2011.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2011.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2012.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2012.webp)
 
 Combinando `length()` com substring, podemos fazer *slicing* de strings:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2013.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2013.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2014.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2014.webp)
 
 **Conversão de caixa (case)**
 
 Usamos `toupper()` para obter a versão em maiúsculas, `tolower()` para minúsculas, e também podemos usar `casefold(..., upper = TRUE)` para obter maiúsculas (o valor de `upper` em `casefold()` é `FALSE` por padrão).
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2015.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2015.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2016.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2016.webp)
 
 **Concatenação**
 
 Podemos concatenar strings usando a função `paste()` (a melhor opção, na minha opinião), entre outras.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2017.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2017.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2018.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2018.webp)
 
 **Atualizando strings**
 
 Podemos atualizar uma string usando a função `gsub()` (sintaxe: `gsub(palavra_que_quero_trocar, palavra_para_substituir, minha_string)`).
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2019.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2019.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2020.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2020.webp)
 
 ### Vector
 
@@ -244,25 +244,25 @@ Um vetor é uma coleção ordenada de tipos básicos de dados com um comprimento
 Normalmente usamos a função `c()` para criar um vetor, cujos argumentos são os elementos que compõem o vetor. Outra função útil é `seq()`, que cria uma sequência de valores contínuos (sintaxe: `seq(primeiro_elemento, segundo_elemento, length.out)`). Por fim, podemos usar `:` para criar um vetor: basta colocar valores antes e depois do `:`, e ele retornará um vetor de valores contínuos.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2021.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2021.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2022.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2022.webp)
 
 Para obter o comprimento de um vetor, usamos a função `length()`:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2023.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2023.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2024.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2024.webp)
 
 **Acessando elementos**
 
 Para acessar os elementos do vetor, usamos o operador de indexação `[]`, lembrando que o vetor é baseado em 1 (1-based):
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2025.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2025.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2026.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2026.webp)
 
 Também podemos acessar múltiplos índices usando `c()` dentro do índice.
 
@@ -271,28 +271,28 @@ Também podemos acessar múltiplos índices usando `c()` dentro do índice.
 Podemos modificar um elemento específico, um subvetor ou o vetor inteiro:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2027.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2027.webp)
 
 - Na primeira modificação, mudamos o vetor de `(2, 7, 9, 8, 2)` para `(2, 9, 1, 7, 8, 2)`.
 - Na segunda modificação, alteramos os índices de 1 a 5, colocando `0` em todos eles — vetor antes: `(2, 9, 1, 7, 8, 2)`; vetor depois: `(0, 0, 0, 0, 0, 2)`.
 - Na última modificação, trocamos o vetor `X`, com 6 posições, por outro vetor com 3 posições — que correspondem ao terceiro, segundo e primeiro elementos originais, nessa ordem — vetor antes: `(0, 0, 0, 0, 0, 2)`; vetor depois: `(0, 0, 0)`.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2028.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2028.webp)
 
 **Deletando um vetor**
 
 Podemos simplesmente atribuir `NULL` ao vetor:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2029.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2029.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2030.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2030.webp)
 
 Outra forma:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2031.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2031.webp)
 
 - Deletando os elementos 3, 4 e 5, caso estejam no vetor.
 
@@ -301,7 +301,7 @@ Outra forma:
 Podemos usar a função `sort()` para ordenar os elementos de um vetor em ordem crescente ou decrescente — `sort()` tem o argumento `decreasing`, que é `FALSE` por padrão, mas que, se `TRUE`, ordena em ordem decrescente.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2032.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2032.webp)
 
 ### Matrices
 
@@ -312,7 +312,7 @@ Uma matriz é um array bidimensional.
 Para criar uma matriz, usamos a função `matrix()`:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2033.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2033.webp)
 
 !!! example
     ```r
@@ -404,7 +404,7 @@ cat('\014')
 Matriz diagonal — para criar uma matriz diagonal usamos a função `diag()`:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2034.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2034.webp)
 
 ```r
 my_matrix <- diag(c(4, 9, 8), 3, 3)
@@ -830,21 +830,21 @@ Uma lista é como um vetor, mas com elementos de dados heterogêneos — podemos
 Para criar uma lista usamos a função `list()`:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2035.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2035.webp)
 
 Nesse exemplo, criamos uma lista cujo primeiro índice contém um vetor de IDs, o segundo índice contém um vetor de nomes, e o terceiro índice contém o número de funcionários:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2036.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2036.webp)
 
 **Lista nominada**
 
 Os índices `[[1]]`, `[[2]]` e `[[3]]` são os índices da lista, e `[1]` é o índice interno de um vetor dentro de um desses índices; podemos nomear os índices `[[1]]`, `[[2]]` e `[[3]]` atribuindo nomes aos vetores dentro da função `list()`:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2037.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2037.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2038.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2038.webp)
 
 Agora temos o que se chama de lista nominada (*named list*).
 
@@ -853,9 +853,9 @@ Agora temos o que se chama de lista nominada (*named list*).
 Todos os componentes de uma lista podem ser nomeados, e podemos usar esses nomes para acessá-los usando o operador cifrão (`$`):
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2039.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2039.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2040.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2040.webp)
 
 Também podemos acessar os componentes usando o operador de dupla indexação `[[...]]`; para acessar um nível interno, precisamos acrescentar outro `[...]` junto ao operador de dupla indexação. Dentro desses colchetes podemos colocar o índice ou o nome atribuído a ele (caso a lista seja nominada).
 
@@ -930,22 +930,22 @@ print(empList[[1]][4])
 Modificamos da mesma forma que acessamos os componentes, mas atribuindo um valor a esse acesso:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2041.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2041.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2042.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2042.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2043.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2043.webp)
 
 **Concatenação de listas**
 
 Para concatenar listas, podemos usar a função `c()` passando listas como argumentos:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2044.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2044.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2045.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2045.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2046.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2046.webp)
 
 **Adicionando itens**
 
@@ -1209,7 +1209,7 @@ Arrays são estruturas de armazenamento de dados definidas por um número fixo d
 Para criar um array usamos a função `array()`:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2047.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2047.webp)
 
 Se quisermos criar um vetor usamos `c()`, e se quisermos criar uma matriz usamos `matrix()`. Também podemos criar uma matriz usando `array()`:
 
@@ -1667,16 +1667,16 @@ Usados para armazenar dados tabulares.
 
 !!! example
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2048.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2048.webp)
 
 **Criação**
 
 Para criar um data frame, usamos a função `data.frame()`:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2049.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2049.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2050.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2050.webp)
 
 ```r
 # Programa R para criar um data frame
@@ -1726,7 +1726,7 @@ Para ler uma entrada, podemos usar as funções `scan()` ou `readline()`.
 Sempre converte a entrada para string, então precisamos usar `as.data_type()` para converter. Se quisermos múltiplas entradas, podemos usar colchetes e colocar `readline()` dentro deles:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2051.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2051.webp)
 
 Dentro da função, podemos escrever um prompt, como a função `input()` do Python.
 
@@ -1735,35 +1735,35 @@ Dentro da função, podemos escrever um prompt, como a função `input()` do Pyt
 Recebe entradas continuamente; para terminar o processo de entrada, precisamos pressionar Enter duas vezes no console.
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2052.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2052.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2053.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2053.webp)
 
 Podemos especificar o tipo da entrada com o argumento `what`, seguido da função do tipo de dado:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2054.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2054.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2055.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2055.webp)
 
 Também podemos ler arquivos com esse método:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2056.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2056.webp)
 
 ## Output
 
 No R, temos a função `print()` para gerar saída, que pode imprimir uma string ou uma variável:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2057.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2057.webp)
 
 Podemos usar `paste()` dentro de `print()` para imprimir string e variável juntas (existe também `paste0()`, que basicamente não adiciona um espaço "entre" as vírgulas):
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2058.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2058.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2059.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2059.webp)
 
 **Argumentos de `print()`**
 
@@ -1771,45 +1771,45 @@ Podemos usar `paste()` dentro de `print()` para imprimir string e variável junt
 - `digits` — podemos definir o número mínimo de dígitos significativos.
 
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2060.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2060.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2061.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2061.webp)
 
 - `na.print` — indica o que será impresso caso o valor seja `NA`.
 
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2062.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2062.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2063.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2063.webp)
 
 Também podemos imprimir apenas escrevendo no console o nome da variável:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2064.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2064.webp)
 
 Outra função de saída é `sprintf()`, que é literalmente a função da biblioteca C, com especificadores de formato:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2065.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2065.webp)
 
 Outra forma de gerar saída é usando a função `cat()`, que é basicamente as funções `print()` + `paste()` juntas (converte os argumentos em strings de caracteres):
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2066.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2066.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2067.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2067.webp)
 
 Também existe `message()`, mas essa função não é usada para saída normal — é usada para mostrar mensagens de diagnóstico simples, que não são avisos nem erros no programa, mas que também podem ser usadas para saída comum:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2068.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2068.webp)
 
 Também podemos escrever um arquivo com a saída do programa usando `write()`, com a opção `table` para escrever o arquivo:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2069.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2069.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2070.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2070.webp)
 
 Para limpar o terminal no RStudio podemos usar `cat("\014")`.
 
@@ -1818,7 +1818,7 @@ Para limpar o terminal no RStudio podemos usar `cat("\014")`.
 Comentários podem ser feitos usando `#`; apenas comentários de uma linha são suportados nativamente. Mas podemos fazer comentários com mais de uma linha usando este truque:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2071.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2071.webp)
 
 - Saída: `[1] "This is fun!"`
 
@@ -1829,9 +1829,9 @@ Comentários podem ser feitos usando `#`; apenas comentários de uma linha são 
 `+` (soma), `-` (subtração), `*` (multiplicação), `/` (divisão), `^` (potência), `%%` (módulo/resto), `%/%` (quociente inteiro):
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2072.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2072.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2073.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2073.webp)
 
 ### Lógicos
 
@@ -1841,41 +1841,41 @@ Os operadores lógicos em R simulam operações de decisão elemento a elemento,
 - **Escalares**: `!` (Not), `&&` (And), `||` (Or).
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2074.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2074.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2075.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2075.webp)
 
 ### Relacionais
 
 `<` (menor que), `<=` (menor ou igual a), `>` (maior que), `>=` (maior ou igual a), `!=` (diferente de), `==` (igual a):
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2076.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2076.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2077.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2077.webp)
 
 ### Diversos (miscellaneous)
 
 **`%in%`** — verifica se um elemento pertence a uma lista, retornando um valor booleano:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2078.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2078.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2079.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2079.webp)
 
 **`%*%`** — operador para multiplicar uma matriz pela sua transposta:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2080.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2080.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2081.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2081.webp)
 
 ## Conditionals
 
 Existem `if`'s, `else if`'s e `else`'s, com estrutura similar à do C/C++:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2082.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2082.webp)
 
 !!! warning
     Os `else if`'s e `else`'s precisam vir estritamente logo após o fechamento das chaves; caso contrário, o código não roda.
@@ -1885,25 +1885,25 @@ Existem `if`'s, `else if`'s e `else`'s, com estrutura similar à do C/C++:
 É uma expressão condicional que tem uma lista de casos — se um deles for encontrado (match), algo acontece:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2083.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2083.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2084.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2084.webp)
 
 Os casos podem ser qualquer coisa, inclusive outras saídas:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2085.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2085.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2086.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2086.webp)
 
 - Se atribuirmos uma variável a uma instrução `switch`, e nenhum caso corresponder, ela retorna o valor `NULL`.
 
 Se quisermos um caso padrão (default), basta não atribuir nada a ele (deixar sem valor correspondente):
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2087.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2087.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2088.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2088.webp)
 
 ## Loops
 
@@ -1912,19 +1912,19 @@ Se quisermos um caso padrão (default), basta não atribuir nada a ele (deixar s
 É um loop executado um número finito de vezes, até que a condição de saída seja atingida; muito comum para iterar sobre elementos.
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2089.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2089.webp)
 
 Podemos iterar sobre uma variável:
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2090.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2090.webp)
 
 Podemos usar `for` para criar gráficos:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2091.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2091.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2092.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2092.webp)
 
 ### While
 
@@ -1955,18 +1955,18 @@ while (val <= 5 ) {
 É uma instrução de salto usada para terminar o loop em uma iteração específica:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2093.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2093.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2094.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2094.webp)
 
 ### Next
 
 É usado para pular quaisquer instruções restantes do loop e continuar a execução do programa — é uma instrução que pula a iteração atual, sem terminar o loop:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2095.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2095.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2096.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2096.webp)
 
 ### Repeat
 
@@ -2011,12 +2011,12 @@ São, simplesmente, loops dentro de loops.
 - **`NaN`** — "Not a Number".
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2097.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2097.webp)
 
 - **`Inf`** — palavra-chave para infinito negativo ou positivo; funções relacionadas: `is.finite()` e `is.infinite()`.
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2098.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2098.webp)
 
 - **`NA`** — "Not Available", usado para representar valores ausentes.
 
@@ -2027,22 +2027,22 @@ Funções aceitam argumentos e podem retornar valores.
 **Sintaxe para criar uma função**
 
 ??? note "Imagem de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2099.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%2099.webp)
 
 Os argumentos não precisam ter seu tipo de dado especificado; se quisermos especificar, precisamos verificar o tipo do argumento dentro da função, usando `is.data_type()`.
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20100.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20100.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20101.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20101.webp)
 
 Podemos ter argumentos com valores padrão (default) dentro da função:
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20102.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20102.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20103.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20103.webp)
 
 Outras funções podem ser passadas como argumentos, e uma função também pode ter zero argumentos.
 
@@ -2053,12 +2053,12 @@ Outras funções podem ser passadas como argumentos, e uma função também pode
 
     !!! example
         ??? note "Imagem de referência"
-            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20104.png)
+            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20104.webp)
 
         Essa função imprime quem é maior que quem; se os dois números forem iguais, imprime "equal".
 
         ??? note "Imagem de referência"
-            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20105.png)
+            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20105.webp)
 
 - **Replacement**.
 
@@ -2072,24 +2072,24 @@ São funções cujo `return` chama a própria função novamente.
 
 !!! example
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20106.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20106.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20107.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20107.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20108.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20108.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20109.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20109.webp)
 
 ### Algumas funções nativas (built-in)
 
 ??? note "Imagens de referência"
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20110.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20110.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20111.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20111.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20112.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20112.webp)
 
-    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20113.png)
+    ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20113.webp)
 
 ## Tópicos ainda a desenvolver no material original
 
@@ -2110,22 +2110,22 @@ São funções cujo `return` chama a própria função novamente.
 
     !!! example
         ??? note "Imagens de referência"
-            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20114.png)
+            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20114.webp)
 
-            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20115.png)
+            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20115.webp)
 
     É bom para realizar um estudo comparativo entre as diversas categorias de dados do conjunto de dados.
 
     **`hist()`**
 
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20116.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20116.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20117.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20117.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20118.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20118.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20119.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20119.webp)
 
     **`boxplot()`**, **`plot()`**
 
@@ -2134,29 +2134,29 @@ São funções cujo `return` chama a própria função novamente.
     Parâmetros:
 
     ??? note "Imagens de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20120.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20120.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20121.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20121.webp)
 
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20122.png)
-
-    !!! example
-        ??? note "Imagem de referência"
-            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20123.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20122.webp)
 
     !!! example
         ??? note "Imagem de referência"
-            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20124.png)
+            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20123.webp)
+
+    !!! example
+        ??? note "Imagem de referência"
+            ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20124.webp)
 
     Adicionando título, cor e rótulos:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20125.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20125.webp)
 
     Múltiplas linhas:
 
     ??? note "Imagem de referência"
-        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20126.png)
+        ![Untitled](../../../assets/faculdade/periodo2/estatistica-probabilidade-p-computacao/r/Untitled%20126.webp)
 
     Outras funções de visualização mencionadas, mas não detalhadas no material original: `heatmap()`, `map()`, `persp()`, `table()`, `pie()`.
 

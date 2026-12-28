@@ -1,6 +1,6 @@
 # Projeto Packet Tracer
 
-[**Projeto de Reestruturação da Rede dos Laboratórios do CIn-UFPE**](projeto-packet-tracer/untitled.md)
+[**Projeto de Reestruturação da Rede dos Laboratórios do CIn-UFPE**](projeto-packet-tracer/enunciado-do-projeto.md)
 
 ## Sobre este guia
 

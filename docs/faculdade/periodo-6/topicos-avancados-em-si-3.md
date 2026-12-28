@@ -47,7 +47,7 @@ Na física (2ª Lei da Termodinâmica), entropia é a tendência natural de sist
 Um estudo empírico (Capra, Francalanci & Merlo, *"The economics of community open source software projects: an empirical analysis of maintenance effort"*, Advances in Software Engineering, 2010) encontrou uma relação de potência entre entropia de tempo e esforço médio de manutenção: ēk = 1,669 · S̄k^0,410 (R² = 0,461, p ≤ 0,001) — quanto maior a entropia acumulada, maior o esforço de manutenção, de forma não linear.
 
 ??? note "Gráfico: Esforço vs. Tempo, com e sem manutenção preventiva"
-    ![image.png](../../assets/faculdade/periodo6/topicos-avancados-em-si-3/image.png)
+    ![image.png](../../assets/faculdade/periodo6/topicos-avancados-em-si-3/image.webp)
 
     Sem manutenção preventiva, a dívida técnica se acumula, a complexidade sobe e o esforço para adicionar uma nova feature cresce exponencialmente até que o projeto paralisa (*Project Stalls*), impossibilitando a criação de valor. Com manutenção preventiva regular (redução da entropia), o esforço se mantém estável e baixo ao longo do tempo.
 
