@@ -64,7 +64,7 @@ $$
 
     O erro também cresce com a distância. Errar 1 px na parede muda a conta de 2,00 m para 2,08 m ou 1,92 m. Errar 1 px no prédio leva a 14 m ou a 33 m.
 
-Se a câmera só **gira**, sem sair do lugar, não há paralaxe, e nenhuma quantidade de fotos revela a profundidade.
+Se a câmera só **gira**, sem sair do lugar, não há paralaxe, e nenhuma quantidade de fotos revela a profundidade. O MegaSaM mede essa incerteza e, quando ela é alta, se apoia em uma rede que estima profundidade a partir de uma imagem só.
 
 ## Quem se moveu de verdade
 
@@ -102,6 +102,13 @@ flowchart LR
   E --> D
   D --> F[Bundle adjustment]
 ```
+
+Duas peças seguram o processo:
+
+- **Verificação geométrica.** Casar por aparência gera erros, porque toda janela de um prédio se parece. O **RANSAC** sorteia poucos pares, calcula o movimento de câmera que eles implicam e conta quantos outros pares concordam. Repete e fica com o melhor. Os que discordam são descartados.
+- **Posicionar uma foto nova** a partir dos pontos 3D já conhecidos, problema chamado de *PnP*.
+
+O artigo do COLMAP mostra que a ordem importa. Um par inicial ruim pode condenar a reconstrução, e sem refinar com frequência ela "deriva" até não ter volta. Por isso o ajuste se repete a cada poucas fotos, e não só no fim.
 
 Funciona muito bem em cena parada, com textura e boa sobreposição. Falha com poucas fotos, parede lisa, reflexo ou gente andando. Cada etapa também herda os erros da anterior.
 
@@ -144,7 +151,7 @@ Por isso vídeo com movimento pede uma etapa a mais: descobrir **quais pontos es
 
 ## Fontes
 
-- Schönberger e Frahm, *Structure-from-Motion Revisited* (CVPR 2016), o artigo do COLMAP.
+- Schönberger e Frahm, [*Structure-from-Motion Revisited*](https://openaccess.thecvf.com/content_cvpr_2016/papers/Schonberger_Structure-From-Motion_Revisited_CVPR_2016_paper.pdf) (CVPR 2016), o artigo do COLMAP.
 - Li et al., [MegaSaM](https://arxiv.org/abs/2412.04463) (2024).
 - Wang et al., [DUSt3R](https://arxiv.org/abs/2312.14132) (2023), de onde vem a formulação por mapas de pontos.
 - Os números da cena foram calculados para esta página.

@@ -94,7 +94,7 @@ $$
     \tilde\epsilon = 0{,}20 + 7{,}5 \cdot 0{,}10 = 0{,}95
     $$
 
-Com $s$ maior, a imagem obedece mais e varia menos. Com valores altos demais, as cores saturam. O custo é rodar a rede duas vezes por passo.
+Com $s$ maior, a imagem obedece mais e varia menos. Com valores altos demais, as cores saturam. Não há um valor certo: no artigo, a medida que leva em conta a variedade (FID) foi melhor com orientação bem fraca, e a que premia imagens nítidas e reconhecíveis (IS), com orientação forte. O custo é rodar a rede duas vezes por passo.
 
 O artigo escreve $(1 + w)\,\epsilon_{com} - w\,\epsilon_{sem}$, que é a mesma fórmula com $s = 1 + w$.
 
@@ -125,7 +125,7 @@ $$
 
 A reta vale para cada par de imagem e ruído. O caminho que a rede percorre é uma média de muitas retas e ainda se curva um pouco, então um passo só não costuma bastar.
 
-O **Stable Diffusion 3** (Esser et al., 2024) usa essa formulação e treina mais nos instantes do meio, que são os mais difíceis. Também dá pesos próprios para texto e imagem, deixando a informação correr nos dois sentidos.
+O **Stable Diffusion 3** (Esser et al., 2024) usa essa formulação e treina mais nos instantes do meio, que são os mais difíceis. Também dá pesos próprios para texto e imagem, deixando a informação correr nos dois sentidos, e usa um bloco comprimido com 16 canais em vez de 4: comprime menos e reconstrói melhor. Entre as 61 variantes comparadas, só a linha reta **com** essa ênfase nos instantes do meio superou a difusão tradicional. A linha reta pura, não.
 
 !!! warning "Convenções trocadas"
     Aqui $t = 0$ é a imagem e $t = 1$ é o ruído, como no Stable Diffusion 3. O artigo do flow matching usa o contrário. Confira antes de copiar uma fórmula.

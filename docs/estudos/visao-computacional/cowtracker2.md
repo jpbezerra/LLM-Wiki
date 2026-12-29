@@ -220,7 +220,10 @@ O erro mediano é de **0,16 pixel**, contra 0,24 do CoWTracker com interpolaçã
 | **Por ponto, com warping** | **80,8** |
 | Por ponto, com warping, trocando VGGT-Ω por VGGT | 80,9 |
 
-A última linha importa: **para rastrear**, a base mais nova não fez diferença. O ganho vem da combinação de um token por ponto com warping.
+A última linha importa: **para rastrear**, trocar o VGGT pelo VGGT-Ω não fez diferença. Isso não quer dizer que a base não conte. No CoWTracker original, passar dos vetores convolucionais do CoTracker para os do VGGT levou a mesma medida de 62,9 para 78,0, um salto bem maior que os desta tabela.
+
+!!! note "Quanto disso é o warping?"
+    A versão com correlação usa a cabeça do CoTracker3, que muda mais de uma coisa ao mesmo tempo. Em fluxo óptico, o WAFT comparou os dois na **mesma resolução** e eles [empataram](movimento.md#o-que-os-experimentos-mostram). O que está bem sustentado é que warping mais resolução alta, com um token por ponto, funciona melhor que as alternativas testadas.
 
 ### Achar a câmera em vídeo com movimento
 
@@ -268,7 +271,7 @@ O rastreador ficou 3 vezes mais rápido, mas quase 90% do tempo está na base. U
 
 ## O que levar daqui
 
-- **Guardar a informação bruta abre portas.** A correlação resume cedo demais. O warping deixa a rede decidir o que é útil, inclusive para uma pergunta que ninguém tinha feito.
+- **Guardar a informação bruta abre portas.** O warping deixa a rede decidir o que é útil, inclusive para uma pergunta nova. Para quem só quer a posição, a vantagem principal pode ser o custo.
 - **Uma tarefa bem escolhida ensina outra.** Um modelo treinado para câmera e profundidade acabou servindo para dizer quem se move.
 - **Uma leitura simples é um bom teste.** Se uma camada linear resolve, a informação já estava lá.
 

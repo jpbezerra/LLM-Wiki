@@ -2,21 +2,29 @@
 
 Uma imagem é uma grade de números. Visão computacional é o que se faz para tirar dela respostas como "o que é isso", "onde está", "a que distância" e "para onde foi".
 
-As páginas têm duas partes. A primeira é uma trilha, da geometria básica até um artigo de dezembro de 2026. A segunda reúne tarefas que se leem em qualquer ordem.
+## Fundamentos
 
-## Trilha: do pixel ao movimento
+Leia nesta ordem. As três servem de base para o resto.
 
 1. [Geometria: da foto ao 3D](geometria.md): câmera, profundidade, paralaxe e bundle adjustment, com contas resolvidas.
 2. [Modelos que enxergam: ViT, DINO e VGGT](modelos-que-enxergam.md): como a imagem vira tokens, como se aprende sem rótulo e como uma rede passou a prever câmera e profundidade.
-3. [Movimento: do fluxo óptico ao warping](movimento.md): Lucas-Kanade, RAFT, CoTracker e WAFT, e o que cada um resolveu.
-4. [CoWTracker2 a fundo](cowtracker2.md): a arquitetura inteira, passo a passo, com o tamanho de cada tensor.
+3. [Movimento: fluxo óptico e rastreamento](movimento.md): comparar ou buscar, de 1981 a 2026, e o que os experimentos dizem.
 
 ## Tarefas
+
+Em qualquer ordem.
 
 - [Detecção de objetos e YOLO](deteccao-yolo.md): achar e nomear objetos com caixas.
 - [Segmentação: da U-Net ao SAM 3](segmentacao.md): achar o contorno exato.
 - [Modelos de difusão](difusao.md): gerar imagens a partir de ruído.
 - [NeRF e Gaussian splatting](gaussian-splatting.md): reconstruir uma cena para vê-la de ângulos novos.
+
+## Estudo de caso
+
+- [CoWTracker2 a fundo](cowtracker2.md): um rastreador de pontos de dezembro de 2026 que junta os três fundamentos. A arquitetura inteira, passo a passo, com o tamanho de cada tensor.
+
+!!! note "O recorte destas páginas"
+    Os fundamentos cobrem o caminho **3D e movimento**, que é o necessário para o estudo de caso. Ficam de fora, por enquanto, filtros e bordas, descritores clássicos como o SIFT, modelos que ligam imagem e texto, como o CLIP, e profundidade a partir de uma imagem só.
 
 ## Qual ferramenta para qual pergunta
 
@@ -35,7 +43,7 @@ As três perguntas do meio parecem iguais, mas não são. Rastrear um **objeto**
 
 ## Uma cena para todas as contas
 
-As páginas da trilha usam a mesma cena, com quatro pontos. A câmera anda 10 cm para a direita entre um quadro e outro.
+A geometria e o estudo de caso usam a mesma cena, com quatro pontos. A câmera anda 10 cm para a direita entre um quadro e outro.
 
 | Ponto | Distância | Está se movendo? |
 |---|---|---|

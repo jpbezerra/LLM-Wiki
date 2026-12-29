@@ -34,7 +34,17 @@ $$
 
     O azul é quase opaco e contribui pouco, porque está atrás dos outros. Sobram 0,02 para o fundo.
 
-O problema é o custo: cada pixel exige centenas de consultas à rede, e a maioria cai em espaço vazio.
+Dois truques foram necessários para ficar nítido:
+
+- **Codificação posicional.** Uma rede que recebe só $(x, y, z)$ aprende uma versão borrada da cena. A solução é dar a ela também senos e cossenos da posição, em frequências crescentes:
+
+$$
+\gamma(p) = \big(\sin 2^0\pi p,\ \cos 2^0\pi p,\ \dots,\ \sin 2^{L-1}\pi p,\ \cos 2^{L-1}\pi p\big)
+$$
+
+- **Amostragem em duas etapas.** Uma rede grosseira olha 64 pontos do raio e descobre onde há algo. A fina gasta mais 128 pontos ali.
+
+O problema é o custo. São mais de 200 consultas à rede por pixel, e treinar uma única cena levava de 1 a 2 dias em uma GPU.
 
 ## Gaussian splatting: a cena feita de manchas
 
@@ -96,6 +106,8 @@ Depois, as manchas são ordenadas por profundidade e somadas com a mesma fórmul
     - mancha **grande** cobrindo detalhe: **divide** em duas;
     - mancha quase transparente: **apaga**.
 
+A cada 3.000 iterações, a opacidade de todas é levada para perto de zero. As úteis voltam a crescer, e as que flutuavam no ar são apagadas.
+
 O sinal para clonar ou dividir é a posição da mancha continuar sendo empurrada com força pelo gradiente. É sinal de que ela não dá conta sozinha.
 
 ### O resultado
@@ -115,7 +127,7 @@ A qualidade é próxima, e o desenho é cerca de 2 mil vezes mais rápido. O pre
 - **2DGS** (Huang et al., 2024): achata as manchas em discos. Um elipsoide é visto de forma diferente de cada ângulo, o que deixa a superfície imprecisa. Um disco se cola à parede e permite extrair uma malha melhor.
 - **4DGS** (Wu et al., 2023): cenas em movimento. Mantém um conjunto só de gaussianas e aprende uma rede leve que diz como cada uma se desloca e deforma no tempo.
 
-## O elo com o resto da trilha
+## O elo com os fundamentos
 
 O splatting **precisa das câmeras prontas**, e a qualidade delas limita tudo. Se a pose está errada, as manchas borram para agradar fotos que se contradizem.
 
@@ -127,6 +139,7 @@ O splatting **precisa das câmeras prontas**, e a qualidade delas limita tudo. S
 
 - **Bom para**: passeio virtual, imóveis, patrimônio, efeitos visuais e simulação para robôs.
 - **Ruim para**: medir com precisão, imprimir em 3D ou trocar a iluminação, porque luz e cor estão misturadas em cada mancha.
+- **Defeito típico**: manchas que piscam ao mover a câmera, porque a ordem entre elas muda de repente.
 - **Atenção**: ele reconstrói o que foi fotografado. Atrás do sofá, onde ninguém filmou, aparecem manchas sem sentido.
 
 ## Fontes

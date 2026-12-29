@@ -96,6 +96,8 @@ A arquitetura quase não tem geometria embutida. São 1,2 bilhão de parâmetros
 !!! tip "Uma redundância que ajuda"
     Profundidade mais câmera já determinam o mapa de pontos, então prever os três parece desperdício. No treino, porém, pedir tudo junto melhora cada um. No uso, juntar profundidade e câmera dá pontos melhores que a saída direta de pontos.
 
+A geometria clássica não ficou inútil. Usar a saída do VGGT como ponto de partida para o bundle adjustment melhora o resultado: no RealEstate10K, a AUC a 30° vai de 85,3 para 93,5, e o tempo, de 0,2 para 1,8 segundo. A rede dá um bom chute, e a otimização dá o acabamento.
+
 ## VGGT-Ω: o que mudou
 
 A atenção global é cara. Com 100 quadros de $384 \times 640$:
@@ -146,9 +148,9 @@ O Transformer devolve um vetor a cada 16 pixels. Para prever algo por pixel, é 
 
 As camadas rasas trazem detalhe e as profundas trazem significado. É a mesma ideia da [U-Net](segmentacao.md).
 
-## Por que isso importa para rastrear
+## Usar o modelo sem usar a resposta
 
-Um modelo que aprendeu a prever câmera e profundidade carrega, nos seus vetores internos, o que distingue "a câmera andou" de "o objeto andou". Dá para jogar fora as respostas finais e aproveitar só esses vetores. É o que o CoWTracker2 faz.
+Um modelo que aprendeu a prever câmera e profundidade carrega, nos seus vetores internos, o que distingue "a câmera andou" de "o objeto andou". Dá para jogar fora as respostas finais e aproveitar só esses vetores. O próprio artigo do VGGT já fazia isso para melhorar um rastreador, e o [CoWTracker2](cowtracker2.md) leva a ideia adiante. A mesma lógica vale para o DINO, que serve de base para segmentar, estimar profundidade e casar pontos sem ser retreinado.
 
 ## Fontes
 
@@ -156,4 +158,4 @@ Um modelo que aprendeu a prever câmera e profundidade carrega, nos seus vetores
 - [DUSt3R](https://arxiv.org/abs/2312.14132), [VGGT](https://arxiv.org/abs/2503.11651), [VGGT-Ω](https://arxiv.org/abs/2605.15195) e [DPT](https://arxiv.org/abs/2103.13413).
 - A contagem de tokens vem do código do VGGT-Ω incluído no [repositório do CoWTracker2](https://github.com/facebookresearch/cowtracker2). Nele, 5 das 24 camadas entre quadros usam só registradores e câmera. O artigo arredonda para 25%.
 
-**Próxima:** [movimento](movimento.md).
+**Próxima:** [movimento: fluxo óptico e rastreamento](movimento.md).

@@ -1,6 +1,6 @@
-# MOVIMENTO: DO FLUXO ÓPTICO AO WARPING
+# MOVIMENTO: FLUXO ÓPTICO E RASTREAMENTO
 
-Para onde foi este ponto? A pergunta tem mais de 40 anos, e a resposta atual retoma uma ideia antiga que tinha sido deixada de lado.
+Para onde foi este ponto? A pergunta tem mais de 40 anos. Esta página mostra as duas famílias de resposta, **comparar** (correlação) e **buscar** (warping), e o que os experimentos dizem sobre cada uma.
 
 ## Dois problemas parecidos
 
@@ -23,14 +23,31 @@ $$
 
 $I_x$ e $I_y$ dizem como o brilho varia no espaço, e $I_t$ como varia no tempo. É **uma** equação com **duas** incógnitas. Olhando por um furinho uma linha que se move, só se percebe o movimento perpendicular a ela. Esse é o *problema da abertura*.
 
-**Lucas e Kanade (1981)** resolvem supondo que uma janelinha inteira anda junto. São muitas equações para as mesmas duas incógnitas, resolvidas por mínimos quadrados. Como a hipótese só vale para deslocamentos pequenos, o método repete:
+**Lucas e Kanade (1981)** resolvem supondo que uma janelinha inteira anda junto. São muitas equações para as mesmas duas incógnitas, resolvidas por mínimos quadrados. Em uma dimensão, com $G$ a primeira imagem, $F$ a segunda, $F'$ o gradiente de $F$ e $h$ o deslocamento, de modo que $F(x + h) \approx G(x)$:
+
+$$
+h \approx \frac{\sum F'\,(G - F)}{\sum F'^{\,2}}
+$$
+
+!!! example "Três pixels"
+    Gradientes $F' = (2;\ 1;\ 0)$ e diferenças $G - F = (3;\ 1{,}5;\ 0)$:
+
+    $$
+    h = \frac{2 \cdot 3 + 1 \cdot 1{,}5 + 0}{4 + 1 + 0} = 1{,}5
+    $$
+
+    O terceiro pixel, em região lisa, não ajuda em nada. Por isso parede branca é difícil de rastrear em qualquer método.
+
+Como a aproximação só vale para deslocamentos pequenos, o método repete:
 
 1. chuta o deslocamento;
 2. **busca a segunda imagem na posição chutada**;
 3. mede o que sobrou de diferença;
 4. corrige o chute e volta ao passo 2.
 
-O passo 2 é o ***warping***. Guarde o nome.
+O passo 2 é o ***warping***.
+
+Se o movimento é grande, o método pode parar no lugar errado. Os autores já davam a saída: começar com a imagem borrada e pequena, onde o deslocamento também fica pequeno, e refinar nas versões maiores. Quase todo método posterior usa alguma forma dessa **pirâmide**.
 
 ## A era da correlação: RAFT
 
@@ -105,13 +122,23 @@ A interpolação é diferenciável, o que permite treinar tudo junto.
 | Resolução prática | 1/8 | 1/2 |
 | Se o chute está longe | a janela pode alcançar | depende do contexto |
 
-A última linha é o ponto fraco do warping. Se o chute está longe do certo, o vetor buscado não diz para que lado ir. O WAFT compensa com um Transformer: a atenção leva informação de pontos bem resolvidos para os perdidos. Foi essa peça, que faltava nos anos 80, que tornou a ideia competitiva de novo.
+A última linha é, em tese, o ponto fraco do warping: se o chute está longe, o vetor buscado não diz para que lado ir. O WAFT compensa com um Transformer, em que a atenção leva informação de pontos bem resolvidos para os perdidos.
 
-Em memória de treino, a diferença é grande. O artigo mostra um método baseado em correlação que estoura a memória da GPU a 1/2 da resolução, enquanto o warping cabe.
+### O que os experimentos mostram
+
+A história não é "warping ganhou". Três resultados ajudam a separar as coisas:
+
+- **Em 2020, o warping perdia feio.** O próprio artigo do RAFT testou trocar a correlação por warping. No KITTI, os erros grandes subiram de 19,8% para 32,1% dos pixels.
+- **A rede que atualiza decide o jogo.** No WAFT, trocar o Transformer por uma rede convolucional leva o erro no Sintel de 1,18 para 7,23 pixels. É a explicação que os autores dão para o warping ter saído de moda por volta de 2017.
+- **Na mesma resolução, os dois empatam.** A 1/8, o WAFT com correlação e com warping dá resultados parecidos: 1,10 e 1,15 de erro no Sintel, 1,74% e 1,82% no Spring. A correlação gasta 2,2 vezes mais memória de treino (21,2 contra 9,5 GiB).
+
+A leitura mais segura é que o warping ganha sobretudo por ser **barato**, o que permite trabalhar em resolução maior. O vetor completo é uma vantagem possível, e o exemplo acima mostra por quê, mas nesse teste ela não apareceu na precisão do fluxo.
 
 ## CoWTracker: warping no vídeo inteiro
 
 O **CoWTracker** (Lai et al., CVPR 2026) levou o warping do WAFT ao rastreamento longo e juntou a atenção no tempo e entre pontos do CoTracker. Os vetores vêm do VGGT, em vez de uma rede treinada do zero.
+
+Contra o esperado, foi bem em movimento grande: na faixa de maior deslocamento do Sintel, errou cerca de 46% menos que o SEA-RAFT, que usa correlação. Os dois diferem também na base e nos dados, então o ganho não é só do warping.
 
 Ele é **denso**: rastreia todos os pixels de um quadro. Para caber na memória, cada token representa um bloco de $8 \times 8$ pixels. Se o bloco cai em uma borda, metade no carro e metade na rua, os 64 pixels dividem um token só para dois movimentos diferentes.
 
@@ -119,7 +146,7 @@ Ele é **denso**: rastreia todos os pixels de um quadro. Para caber na memória,
 
 | Ano | Método | O que trouxe | O que ficou faltando |
 |---|---|---|---|
-| 1981 | Lucas-Kanade | chutar, buscar e corrigir | só deslocamento pequeno |
+| 1981 | Lucas-Kanade | chutar, buscar e corrigir | exige um bom chute inicial |
 | 2020 | RAFT | correlação de todos com todos | caro, baixa resolução |
 | 2022 | TAP-Vid | definiu a tarefa e as métricas | dados reais são poucos |
 | 2023 | CoTracker | pontos rastreados em conjunto | ainda usa correlação |
@@ -127,6 +154,15 @@ Ele é **denso**: rastreia todos os pixels de um quadro. Para caber na memória,
 | 2025 | WAFT | warping sem correlação | só dois quadros |
 | 2026 | CoWTracker | warping no vídeo inteiro | um token para 64 pixels |
 | 2026 | [CoWTracker2](cowtracker2.md) | um token por ponto, e quem se moveu no mundo | próxima página |
+
+## Outros caminhos
+
+Correlação e warping não são as únicas respostas:
+
+- **Direto, sem iterar**: uma rede grande vê os dois quadros e devolve o fluxo de uma vez. É simples, mas em geral pede muito mais computação para a mesma precisão.
+- **Detectar e associar**: para seguir *objetos*, roda-se um [detector](deteccao-yolo.md) em cada quadro e ligam-se as caixas por posição e aparência. É o que mais se usa para contar carros e pessoas.
+- **Memória de máscaras**: o [SAM 2](segmentacao.md#sam-2-agora-em-video).
+- **Reconstruir a cena em 4D**: modelos recentes preveem de uma vez a geometria e como ela muda no tempo, e a trajetória sai como consequência.
 
 ## Como se mede
 
@@ -155,7 +191,7 @@ $$
 
 ## Fontes
 
-- Lucas e Kanade, *An Iterative Image Registration Technique* (IJCAI 1981).
+- Lucas e Kanade, [*An Iterative Image Registration Technique with an Application to Stereo Vision*](https://www.cs.princeton.edu/courses/archive/fall19/cos429/papers/lucas_kanade.pdf) (1981).
 - [RAFT](https://arxiv.org/abs/2003.12039), [TAP-Vid](https://arxiv.org/abs/2211.03726), [CoTracker](https://arxiv.org/abs/2307.07635), [CoTracker3](https://arxiv.org/abs/2410.11831), [WAFT](https://arxiv.org/abs/2506.21526) e [CoWTracker](https://arxiv.org/abs/2602.04877).
 
-**Próxima:** [CoWTracker2 a fundo](cowtracker2.md).
+**Para ver tudo isso junto em um modelo:** [CoWTracker2 a fundo](cowtracker2.md).

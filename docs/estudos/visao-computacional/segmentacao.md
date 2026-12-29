@@ -36,7 +36,7 @@ flowchart LR
 
 Sem os atalhos, a subida teria de adivinhar as bordas a partir de um resumo minúsculo. Com eles, recebe o detalhe de volta.
 
-O artigo tratava de células em microscópio, com poucas imagens anotadas. Dois truques fizeram diferença: deformar as imagens de treino para multiplicar os exemplos e dar **peso maior aos pixels entre células vizinhas**, para a rede aprender a separá-las.
+O artigo tratava de células em microscópio, com 20 a 35 imagens anotadas por tarefa. Dois truques fizeram diferença: deformar as imagens de treino para multiplicar os exemplos e dar **peso maior aos pixels entre células vizinhas**, para a rede aprender a separá-las.
 
 A U-Net foi muito além da medicina. É a rede dos primeiros [modelos de difusão](difusao.md), e o DPT usado no [CoWTracker2](cowtracker2.md) segue o mesmo princípio.
 
@@ -63,7 +63,7 @@ Como a parte cara roda uma vez, dá para clicar à vontade.
 
 **Um clique é ambíguo.** Clicar na camisa pode querer dizer a camisa, a pessoa ou o grupo. O SAM devolve **três máscaras** com uma nota para cada. No treino, só a melhor das três é corrigida, o que evita que o modelo aprenda uma média borrada.
 
-**Os dados vieram do próprio modelo**, em três fases: pessoas anotando com ajuda do SAM, depois só o que ele deixava passar e, por fim, tudo automático. O resultado foi mais de 1 bilhão de máscaras em 11 milhões de imagens.
+**Os dados vieram do próprio modelo**, em três fases: pessoas anotando com ajuda do SAM, depois só o que ele deixava passar e, por fim, tudo automático. O resultado foi 1,1 bilhão de máscaras em 11 milhões de imagens, 99,1% delas geradas sem ninguém tocar. Em uma amostra corrigida por profissionais, 94% tinham IoU acima de 0,90 com a versão corrigida.
 
 ## SAM 2: agora em vídeo
 
@@ -86,6 +86,8 @@ $$
 $$
 
 Assim, cada consulta cuida só de localizar, e a decisão global fica em outro lugar. Isso reduz o erro de achar algo parecido quando o objeto pedido nem está na cena.
+
+No teste principal dos autores, mais que dobrou a nota do melhor concorrente e chegou a **74% do desempenho humano** estimado. Termos muito especializados ainda pedem ajuste fino.
 
 ## SAM 2 ou rastreador de pontos?
 

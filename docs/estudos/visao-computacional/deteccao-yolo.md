@@ -63,18 +63,20 @@ Um objeto costuma acender várias previsões. A **supressão de não máximos** 
 3. apaga as da mesma classe com IoU alto em relação a ela;
 4. repete com as que sobraram.
 
+No YOLO original ela rendia só 2 a 3 pontos de mAP, porque a grade já evita boa parte das repetições. Nas versões seguintes, que geram milhares de caixas, virou peça central.
+
 Ela tem dois custos. O tempo varia com o número de caixas, o que atrapalha quem precisa de latência previsível. E há um limite para ajustar: se for baixo, apaga uma pessoa que está ao lado de outra. Se for alto, deixa repetidas.
 
 ## Sem NMS: DETR e YOLOv10
 
-O **DETR** (Carion et al., 2020) mudou a pergunta. Um Transformer recebe um número fixo de *consultas* aprendidas, e cada uma responde com um objeto ou com "nada". No treino, um **casamento um para um** liga cada objeto real a uma única previsão, pelo algoritmo húngaro. Quem repete é punido, então o próprio modelo aprende a não repetir.
+O **DETR** (Carion et al., 2020) mudou a pergunta. Um Transformer recebe um número fixo de *consultas* aprendidas, e cada uma responde com um objeto ou com "nada". No treino, um **casamento um para um** liga cada objeto real a uma única previsão, pelo algoritmo húngaro. Quem repete é punido, então o próprio modelo aprende a não repetir. Em relação a um Faster R-CNN do mesmo tamanho, foi melhor em objetos grandes (+7,8 de AP), pior em pequenos (−5,5) e pediu um treino bem mais longo.
 
 O **YOLOv10** (Wang et al., 2024) trouxe a ideia para a família YOLO, com duas cabeças no treino:
 
 - **um para muitos**: várias previsões por objeto, o que dá mais sinal para aprender;
 - **um para um**: uma previsão por objeto.
 
-As duas aprendem juntas. No uso, fica só a segunda, e o NMS deixa de ser necessário.
+As duas aprendem juntas. No uso, fica só a segunda, e o NMS deixa de ser necessário. No teste com o modelo pequeno, a precisão caiu 0,6 ponto (44,9 para 44,3 de AP) e a latência total foi de 7,07 para 2,44 ms.
 
 ## A família hoje
 
