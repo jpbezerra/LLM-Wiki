@@ -107,6 +107,10 @@ A leitura: esquecer ajuda quando há muito texto irrelevante e atrapalha quando 
 
 Os modelos grandes usam GDN na maior parte das camadas e atenção completa em algumas. O padrão comum é **3 para 1**. A memória fixa carrega o resumo e a atenção busca o detalhe exato.
 
+![Três modelos com blocos de GDN intercalados com atenção](imagens/nuformer-blocos-gdn-atencao.webp)
+
+*O padrão em três modelos reais do Nubank: três blocos de GDN para um de atenção, repetidos 7 e 6 vezes. O Mini, com 6 camadas, fica com uma atenção só. Fonte: [NuFormer 2.0](https://arxiv.org/abs/2612.30145), Nubank, 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada.*
+
 O Kimi Linear testou a proporção (perplexidade de validação, menor é melhor):
 
 | Linear : atenção | 0:1 | 1:1 | **3:1** | 7:1 | 15:1 |

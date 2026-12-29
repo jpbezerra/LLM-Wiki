@@ -25,6 +25,10 @@ Comparação das **escolhas** de cada empresa. Os conceitos estão em [Conceito 
 
 **2.x (2026).** Um decoder só para 40 alvos, contexto de 32 mil tokens e arquitetura híbrida. A fusão passou a poder ser treinada à parte, sobre embeddings guardados.
 
+![NuFormer 1.0 com um sistema por tarefa e 2.1 com um decoder compartilhado](imagens/nuformer-1-e-2.webp)
+
+*De um sistema por tarefa (a) para um decoder único, treinado uma vez, com uma fusão pequena por aplicação (b). Fonte: [NuFormer 2.0](https://arxiv.org/abs/2612.30145), Nubank, 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada.*
+
 - Cartão no Brasil: cerca de 3,4 pontos de AUC. É a **soma** de quatro etapas, cada uma contra um modelo diferente.
 - Transferência entre países: começar do modelo brasileiro rendeu 3 pontos em empréstimos no México. Só os pesos saíram do país.
 - O artigo não mostra efeito em perdas ou aprovação, e não encontrei análise de viés.
@@ -32,6 +36,10 @@ Comparação das **escolhas** de cada empresa. Os conceitos estão em [Conceito 
 ## Revolut: três encoders e uma falha bem contada
 
 O PRAGMA tem um encoder para o perfil, um para cada evento e um para o histórico, que junta os dois. Ler evento por evento separadamente evita que campos demais encham o contexto.
+
+![Arquitetura do PRAGMA com os encoders de evento, perfil e histórico](imagens/pragma-arquitetura.webp)
+
+*Cada evento é resumido num único vetor (`EVT`), e o perfil em outro (`USR`). Só esses resumos chegam ao encoder de histórico. Fonte: [PRAGMA](https://arxiv.org/abs/2604.08649), Revolut, 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada.*
 
 - Crédito: PR-AUC 130% maior que o modelo interno anterior, em termos relativos. O ROC-AUC subiu 12,4%. Os valores absolutos não são divulgados.
 - Crescer ajuda de forma desigual: de 10M para 1B, o PR-AUC de crédito subiu 35%, mas o de valor do cliente só 3%.

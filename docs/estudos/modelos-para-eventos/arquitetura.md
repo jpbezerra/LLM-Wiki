@@ -18,7 +18,15 @@ Um evento mistura categoria, número, texto e data. Tratar tudo como texto é ru
 !!! example "Um evento hipotético"
     `[cartão] [saída] [faixa 50–100] padaria do zé [há 12 dias]`
 
+![Um registro de pagamento separado em data, campos e valores, cada um com seu token](imagens/pragma-tokenizacao.webp)
+
+*Um pagamento virando tokens. O valor 14,99 vira a faixa `perc_24`, a descrição é quebrada em pedaços e a data vira tempo decorrido mais hora, dia da semana e dia do mês. Fonte: [PRAGMA](https://arxiv.org/abs/2604.08649), Revolut, 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada.*
+
 **Cota por fonte.** Quem faz 20 transferências por dia enche o contexto e expulsa o empréstimo do ano passado, que é raro e importante. Dar um limite de tokens a cada fonte resolve isso.
+
+![Seleção de eventos de birô, empréstimo e débito, codificados e juntados numa sequência só](imagens/nubank-eventos-em-tokens.webp)
+
+*A cota na prática: 22 compras no débito ficam de fora, e o atraso no birô e o refinanciamento entram. No final, o que se repete entre eventos vizinhos é escrito uma vez só. Fonte: [NuFormer 2.0](https://arxiv.org/abs/2612.30145), Nubank, 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada.*
 
 ## 2. Para que lado o modelo lê
 
@@ -48,7 +56,11 @@ Muita informação importante já está em tabela (renda, nota de crédito). Há
 |---|---|---|---|
 | **Precoce** (*early*) | só o boosting, sobre embeddings pré-treinados | a mais simples | embedding genérico |
 | **Tardia** (*late*) | ajusta o Transformer na tarefa, congela, e treina a parte final | barata de refazer | a sequência não aprende junto com a tabela |
-| **Conjunta** (*joint*) | tudo ao mesmo tempo | aprende a interação entre as duas | cara; não serve com árvores, que não passam gradiente |
+| **Conjunta** (*joint*) | sequência e parte final juntas | aprende a interação entre as duas | cara; não serve com árvores, que não passam gradiente |
+
+![Fusão conjunta e fusão tardia lado a lado](imagens/fusao-conjunta-e-tardia.webp)
+
+*As duas são quase iguais. A diferença está no quadro de cima: na conjunta, o Transformer ainda é ajustado (por adaptadores LoRA, no caso do Nubank); na tardia, ele está congelado e o embedding fica guardado. Fonte: [NuFormer 2.0](https://arxiv.org/abs/2612.30145), Nubank, 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada.*
 
 !!! tip "O melhor dos dois"
     No NuFormer 2.0, o Nubank pegou embeddings de um modelo já treinado de forma conjunta, guardou e treinou só a parte final. Passou de 97 horas em 64 GPUs para 5 horas em uma GPU pequena, sem queda de AUC no teste. A conta não inclui gerar os embeddings (cerca de 15 horas em 48 GPUs), então compensa quando eles são reaproveitados.
