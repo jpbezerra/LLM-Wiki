@@ -92,6 +92,10 @@ nav:
               - "JEV: MODELOS DE DECISÃO": estudos/agentes-de-ia/jev-modelos-decisao.md
               - "CAMADA DE CRITÉRIO: JULGAMENTO HUMANO PARA AGENTES": estudos/agentes-de-ia/camada-de-criterio.md
               - TRAVAS PARA PIPELINES DE ML (HUMANOS E AGENTES): estudos/agentes-de-ia/travas-pipelines-ml.md
+      - MODELOS DE FUNDAÇÃO PARA EVENTOS:
+          - estudos/modelos-para-eventos/index.md
+          - CONCEITO E ARQUITETURA: estudos/modelos-para-eventos/arquitetura.md
+          - "ESTUDOS DE CASO: NUBANK, REVOLUT E VISA": estudos/modelos-para-eventos/estudos-de-caso.md
       - COMPUTAÇÃO QUÂNTICA (IBM):
           - estudos/computacao-quantica-ibm/index.md
           - AULA 1 - SISTEMAS ÚNICOS: estudos/computacao-quantica-ibm/aula-1.md
