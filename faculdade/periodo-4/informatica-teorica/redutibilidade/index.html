@@ -1,0 +1,6543 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Base de conhecimento pessoal — faculdade e estudos">
+      
+      
+        <meta name="author" content="João Pedro Bezerra">
+      
+      
+      
+        <link rel="prev" href="../decidibilidade/">
+      
+      
+        <link rel="next" href="../complexidade-de-tempo/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Redutibilidade - LLM Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#redutibilidade" class="md-skip">
+          Pular para conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="../../../.." title="LLM Wiki" class="md-header__button md-logo" aria-label="LLM Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LLM Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Redutibilidade
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Modo escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Modo escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando busca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/jpbezerra/llm-wiki" title="Ir para repositório" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jpbezerra/llm-wiki
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Abas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Início
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../estudos/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Estudos
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Faculdade
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="LLM Wiki" class="md-nav__button md-logo" aria-label="LLM Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    LLM Wiki
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/jpbezerra/llm-wiki" title="Ir para repositório" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jpbezerra/llm-wiki
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Estudos
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Estudos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/numeros-complexos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NÚMEROS COMPLEXOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/agentes-de-ia/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AGENTES DE IA
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    AGENTES DE IA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_2" id="__nav_2_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HARNESS E CUSTO
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HARNESS E CUSTO
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/harness-e-pi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HARNESS E PI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/engenharia-de-harness-onze-sistemas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENGENHARIA DE HARNESS: ESTUDO DE ONZE SISTEMAS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/otimizacao-tokens-roteamento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OTIMIZAÇÃO DE TOKENS E ROTEAMENTO DE MODELOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/portal-spotify-shunt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PORTAL BY SPOTIFY: 90% MENOS TOKENS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_3" id="__nav_2_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CONTEXTO E MEMÓRIA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CONTEXTO E MEMÓRIA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/engenharia-de-contexto-anthropic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENGENHARIA DE CONTEXTO PARA AGENTES (ANTHROPIC)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/cookbook-ferramentas-contexto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    COOKBOOK: FERRAMENTAS DE CONTEXT ENGINEERING
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/memento-contexto-aprendido/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEMENTO: LLMS QUE GERENCIAM O PRÓPRIO CONTEXTO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/dreaming-memoria-agentes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DREAMING E MEMÓRIA DE AGENTES (LAMIS MUKTA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_4" id="__nav_2_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QUALIDADE E DECISÃO
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    QUALIDADE E DECISÃO
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/fine-tuning-agentico-meta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FINE-TUNING AGÊNTICO: A ABORDAGEM DA META
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/jev-modelos-decisao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    JEV: MODELOS DE DECISÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/camada-de-criterio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAMADA DE CRITÉRIO: JULGAMENTO HUMANO PARA AGENTES
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/travas-pipelines-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TRAVAS PARA PIPELINES DE ML (HUMANOS E AGENTES)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/modelos-para-eventos/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MODELOS DE FUNDAÇÃO PARA EVENTOS
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MODELOS DE FUNDAÇÃO PARA EVENTOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/modelos-para-eventos/arquitetura/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CONCEITO E ARQUITETURA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/modelos-para-eventos/estudos-de-caso/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTUDOS DE CASO: NUBANK, REVOLUT E VISA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/visao-computacional/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VISÃO COMPUTACIONAL
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VISÃO COMPUTACIONAL
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5_2" id="__nav_2_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FUNDAMENTOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    FUNDAMENTOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/geometria/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GEOMETRIA: DA FOTO AO 3D
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/visao-classica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VISÃO CLÁSSICA: BORDAS, SIFT E RANSAC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/modelos-que-enxergam/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MODELOS QUE ENXERGAM: VIT, DINO E VGGT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/imagem-e-texto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IMAGEM E TEXTO: DO CLIP AOS MODELOS QUE CONVERSAM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/movimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOVIMENTO: FLUXO ÓPTICO E RASTREAMENTO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5_3" id="__nav_2_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TAREFAS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    TAREFAS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/deteccao-yolo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DETECÇÃO DE OBJETOS E YOLO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/rastreamento-de-objetos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RASTREAMENTO DE OBJETOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/segmentacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SEGMENTAÇÃO: DA U-NET AO SAM 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/profundidade-monocular/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PROFUNDIDADE COM UMA FOTO SÓ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/ocr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OCR: LER TEXTO EM IMAGENS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/difusao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MODELOS DE DIFUSÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/gaussian-splatting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NERF E GAUSSIAN SPLATTING
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/cowtracker2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTUDO DE CASO: COWTRACKER2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/computacao-quantica-ibm/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    COMPUTAÇÃO QUÂNTICA (IBM)
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    COMPUTAÇÃO QUÂNTICA (IBM)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/computacao-quantica-ibm/aula-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AULA 1 - SISTEMAS ÚNICOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/computacao-quantica-ibm/aula-1-qiskit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AULA 1 - IMPLEMENTAÇÃO EM QISKIT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/llm-do-zero/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LLM DO ZERO
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    LLM DO ZERO
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/micrograd-autograd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MICROGRAD E AUTOGRAD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/microgpt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MICROGPT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/makemore/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MAKEMORE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/tokenizacao-bpe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TOKENIZAÇÃO E BPE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/transformer-gpt-nanogpt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TRANSFORMER E GPT (NANOGPT)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/atencao-linear-gated-deltanet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ATENÇÃO LINEAR E GATED DELTANET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/llm-c-kernels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LLM.C: GPT EM C/CUDA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/nanochat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NANOCHAT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/autoresearch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AUTORESEARCH
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/maratona-sbc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PROGRAMAÇÃO COMPETITIVA (REFERÊNCIAS)
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PROGRAMAÇÃO COMPETITIVA (REFERÊNCIAS)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/kmp-automato/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    KMP COMO AUTÔMATO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/offload-cognitivo-programacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OFFLOAD COGNITIVO E PROGRAMAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/editores-telemetria-maratona/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EDITORES DE CÓDIGO NA MARATONA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/divisao-e-conquista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    D&C OPTIMIZATION
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/ufpel-reconstrucao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UFPEL: RECONSTRUINDO UMA CULTURA COMPETITIVA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/raiz-quadrada-batches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RAIZ QUADRADA E BATCHES
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/push-relabel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PUSH-RELABEL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/radix-heap-dijkstra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RADIX HEAP E DIJKSTRA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/medianas-crystal-peak/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEDIANAS: CRYSTAL PEAK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/otimizacao-de-joins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OTIMIZAÇÃO DE JOINS (BANCOS DE DADOS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/bend2-tipos-dependentes-provas-formais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BEND2: TIPOS DEPENDENTES E PROVAS FORMAIS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Faculdade
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Faculdade
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-1/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 1
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-1/calculo-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CÁLCULO 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-1/matematica-discreta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MATEMÁTICA DISCRETA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-1/algebra-vetorial-linear-p-computacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ÁLGEBRA VETORIAL LINEAR P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-2/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 2
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3_2" id="__nav_3_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ALGORITMOS E ESTRUTURAS DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ALGORITMOS E ESTRUTURAS DE DADOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/algoritmos-e-estruturas-de-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ALGORITMOS E ESTRUTURAS DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/algoritmos-e-estruturas-de-dados/c/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3_3" id="__nav_3_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTATÍSTICA PROBABILIDADE P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ESTATÍSTICA PROBABILIDADE P/ COMPUTAÇÃO
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/estatistica-probabilidade-p-computacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTATÍSTICA E PROBABILIDADE P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/estatistica-probabilidade-p-computacao/assuncoes-da-regressao-linear/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assunções da regressão linear
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/estatistica-probabilidade-p-computacao/r/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    R
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/fisica-p-computacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FÍSICA P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/logica-p-computacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LÓGICA P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3_6" id="__nav_3_3_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SISTEMAS DIGITAIS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    SISTEMAS DIGITAIS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/sistemas-digitais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SISTEMAS DIGITAIS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/sistemas-digitais/assembly/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assembly
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-3/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 3
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4_2" id="__nav_3_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arquitetura de Computadores e Sistemas Operacionais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/introducao-e-desempenho/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introdução, abstração e desempenho
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/arquitetura-de-um-processador/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arquitetura de um processador
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/hierarquia-da-memoria/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hierarquia da memória
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/processadores-paralelos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Processadores paralelos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/introducao-aos-sistemas-operacionais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introdução aos sistemas operacionais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/processos-e-threads/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Processos e threads
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/sincronizacao-e-ipc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sincronização e comunicação entre processos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/gerencia-de-processador/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gerência de processador
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4_3" id="__nav_3_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CONCEPÇÃO DE ARTEFATOS DIGITAIS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CONCEPÇÃO DE ARTEFATOS DIGITAIS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/concepcao-de-artefatos-digitais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepção de Artefatos Digitais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/concepcao-de-artefatos-digitais/grupo-7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grupo 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/desenvolvimento-de-software/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DESENVOLVIMENTO DE SOFTWARE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/estruturas-de-dados-orientadas-a-objetos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTRUTURAS DE DADOS ORIENTADAS À OBJETOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 4
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_5" id="__nav_3_5_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../banco-de-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BANCO DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../compiladores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    COMPILADORES
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_5_4" id="__nav_3_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INFORMÁTICA TEÓRICA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_5_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    INFORMÁTICA TEÓRICA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INFORMÁTICA TEÓRICA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../linguagens-regulares/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linguagens regulares
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../linguagens-livres-do-contexto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linguagens livres do contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tese-de-church-turing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A tese de Church-Turing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decidibilidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decidibilidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Redutibilidade
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Redutibilidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#problemas-indecidiveis-sobre-maquinas-de-turing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problemas indecidíveis sobre máquinas de Turing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reducao-via-historias-de-computacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redução via histórias de computação
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#automato-linearmente-limitado-all" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autômato linearmente limitado (ALL)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-problema-da-correspondencia-de-post-pcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O problema da correspondência de Post (PCP)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#redutibilidade-por-mapeamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redutibilidade por mapeamento
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../complexidade-de-tempo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Complexidade de tempo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracao-e-evolucao-de-sistemas-de-informacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-5/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 5
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_6" id="__nav_3_6_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 5
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6_2" id="__nav_3_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APRENDIZAGEM DE MÁQUINA E CIÊNCIA DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    APRENDIZAGEM DE MÁQUINA E CIÊNCIA DE DADOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APRENDIZAGEM DE MÁQUINA E CIÊNCIA DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/historia-da-ia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    História da IA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/fundamentos-de-machine-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fundamentos de Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/preparacao-dos-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preparação dos dados e tunagem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/modelos-supervisionados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelos supervisionados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/modelos-nao-supervisionados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelos não supervisionados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/deep-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/modelos-de-linguagem-e-nlp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelos de linguagem e NLP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/explicabilidade-de-modelos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explicabilidade de modelos (xAI)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/busca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Busca e busca adversarial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/decisoes-sequenciais-e-rl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decisões sequenciais e aprendizagem por reforço
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/projeto-aprendizagem-de-maquina/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projeto Aprendizagem de Máquina
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6_3" id="__nav_3_6_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INTRODUÇÃO À SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_6_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    INTRODUÇÃO À SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INTRODUÇÃO À SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6_3_2" id="__nav_3_6_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projeto Packet Tracer
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_3_6_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Projeto Packet Tracer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projeto Packet Tracer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/enunciado-do-projeto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Enunciado do Projeto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e1-design-fisico-e-topologia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E1 - Design Físico e Topologia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e2-design-de-enderecamento-vlsm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E2 - Design de Endereçamento VLSM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e3-design-de-segmentacao-vlans-e-dhcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E3 - Design de Segmentação (VLANs e DHCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e4-roteamento-inter-vlan-e-conectividade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E4 - Roteamento Inter-VLAN e Conectividade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e5-apresentacao-final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E5 - Apresentação Final
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/referencias-bibliograficas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Referências Bibliográficas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/metodologia-e-expressao-tecnico-cientifica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    METODOLOGIA E EXPRESSÃO TÉCNICO-CIENTÍFICA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-5/paradigmas-de-linguagens-computacionais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PARADIGMAS DE LINGUAGENS COMPUTACIONAIS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-6/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 6
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_7" id="__nav_3_7_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 6
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-6/empreendimentos-em-informatica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EMPREENDIMENTOS EM INFORMÁTICA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-6/engenharia-de-requisitos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENGENHARIA DE REQUISITOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-6/informatica-e-sociedade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INFORMÁTICA E SOCIEDADE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-6/topicos-avancados-em-si-3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TÓPICOS AVANÇADOS EM SI 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-7/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 7
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_8" id="__nav_3_8_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 7
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/analise-e-especificacao-avancada-de-requisitos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ANÁLISE E ESPECIFICAÇÃO AVANÇADA DE REQUISITOS DE SISTEMAS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/data-warehousing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DATA WAREHOUSING
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/fundamentos-de-testes-de-software/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FUNDAMENTOS DE TESTES DE SOFTWARE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/redes-neurais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REDES NEURAIS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/tecnologia-diversidade-equidade-e-inclusao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/sistemas-de-apoio-a-decisao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SISTEMAS DE APOIO A DECISÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#problemas-indecidiveis-sobre-maquinas-de-turing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problemas indecidíveis sobre máquinas de Turing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reducao-via-historias-de-computacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redução via histórias de computação
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#automato-linearmente-limitado-all" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autômato linearmente limitado (ALL)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-problema-da-correspondencia-de-post-pcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O problema da correspondência de Post (PCP)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#redutibilidade-por-mapeamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redutibilidade por mapeamento
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/jpbezerra/llm-wiki/edit/main/docs/faculdade/periodo-4/informatica-teorica/redutibilidade.md" title="Editar esta página" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="redutibilidade">REDUTIBILIDADE<a class="headerlink" href="#redutibilidade" title="Permanent link">&para;</a></h1>
+<p>A <strong>redutibilidade</strong> é o principal método para provar que problemas são computacionalmente insolúveis. Uma <strong>redução</strong> é uma forma de converter um problema em outro, de modo que uma solução para o segundo possa ser usada para resolver o primeiro. A redutibilidade sempre envolve dois problemas, <span class="arithmatex">\(A\)</span> e <span class="arithmatex">\(B\)</span>: se <span class="arithmatex">\(A\)</span> se reduz a <span class="arithmatex">\(B\)</span>, então uma solução para <span class="arithmatex">\(B\)</span> nos dá uma solução para <span class="arithmatex">\(A\)</span> — mas a redutibilidade, por si só, nada diz sobre a solubilidade de <span class="arithmatex">\(A\)</span> ou <span class="arithmatex">\(B\)</span> <em>isoladamente</em>, apenas sobre a solubilidade de <span class="arithmatex">\(A\)</span> <em>na presença</em> de uma solução para <span class="arithmatex">\(B\)</span>.</p>
+<p>Essa ideia tem papel central tanto na classificação de problemas por decidibilidade quanto, mais adiante, em teoria da complexidade.</p>
+<h2 id="problemas-indecidiveis-sobre-maquinas-de-turing">Problemas indecidíveis sobre máquinas de Turing<a class="headerlink" href="#problemas-indecidiveis-sobre-maquinas-de-turing" title="Permanent link">&para;</a></h2>
+<p><strong>O problema da parada "geral" (PARA).</strong> Sabendo que <span class="arithmatex">\(A_{MT}\)</span> é indecidível, consideremos o problema relacionado de determinar se uma MT <em>para</em> (aceitando <strong>ou</strong> rejeitando) sobre uma entrada dada:</p>
+<div class="arithmatex">\[PARA_{MT} = \{\langle M, w \rangle \mid M \text{ é uma MT e } M \text{ para sobre } w\}\]</div>
+<p><strong>Teorema.</strong> <span class="arithmatex">\(PARA_{MT}\)</span> é indecidível.</p>
+<p><em>Ideia.</em> Por contradição: supondo que <span class="arithmatex">\(PARA_{MT}\)</span> fosse decidível, mostramos que <span class="arithmatex">\(A_{MT}\)</span> também seria — contradizendo o que já sabemos. A estratégia é <strong>reduzir <span class="arithmatex">\(A_{MT}\)</span> a <span class="arithmatex">\(PARA_{MT}\)</span></strong>.</p>
+<p>Imagine ser você mesmo a MT <span class="arithmatex">\(S\)</span> que precisa decidir <span class="arithmatex">\(A_{MT}\)</span>, recebendo <span class="arithmatex">\(\langle M, w\rangle\)</span>: tentar simular <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> diretamente não funciona, porque se <span class="arithmatex">\(M\)</span> entra em loop sobre <span class="arithmatex">\(w\)</span>, você (um decisor) nunca pode entrar em loop. A saída é usar a suposição de que existe a MT <span class="arithmatex">\(R\)</span> que decide <span class="arithmatex">\(PARA_{MT}\)</span>: com <span class="arithmatex">\(R\)</span> você primeiro testa se <span class="arithmatex">\(M\)</span> <em>para</em> sobre <span class="arithmatex">\(w\)</span>; se <span class="arithmatex">\(R\)</span> diz que não para, rejeite direto (sem risco de loop); se <span class="arithmatex">\(R\)</span> diz que para, aí sim a simulação de <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> é segura, pois sabe-se de antemão que ela vai terminar.</p>
+<details class="note">
+<summary>Imagem de referência</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20138.webp" /></p>
+</details>
+<p><em>Prova.</em> Supondo que a MT <span class="arithmatex">\(R\)</span> decida <span class="arithmatex">\(PARA_{MT}\)</span>, construímos <span class="arithmatex">\(S\)</span> para decidir <span class="arithmatex">\(A_{MT}\)</span>:</p>
+<blockquote>
+<p><span class="arithmatex">\(S\)</span> = "Sobre a entrada <span class="arithmatex">\(\langle M, w \rangle\)</span>, uma codificação de uma MT <span class="arithmatex">\(M\)</span> e uma cadeia <span class="arithmatex">\(w\)</span>: (1) Rode a MT <span class="arithmatex">\(R\)</span> sobre a entrada <span class="arithmatex">\(\langle M, w \rangle\)</span>. (2) Se <span class="arithmatex">\(R\)</span> rejeita, <em>rejeite</em>. (3) Se <span class="arithmatex">\(R\)</span> aceita, simule <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> até que ela pare. (4) Se <span class="arithmatex">\(M\)</span> aceitou, <em>aceite</em>; se <span class="arithmatex">\(M\)</span> rejeitou, <em>rejeite</em>."</p>
+</blockquote>
+<details class="note">
+<summary>Imagem de referência</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20139.webp" /></p>
+</details>
+<p>— claramente, se <span class="arithmatex">\(R\)</span> decide <span class="arithmatex">\(PARA_{MT}\)</span>, então <span class="arithmatex">\(S\)</span> decide <span class="arithmatex">\(A_{MT}\)</span>. Mas, como <span class="arithmatex">\(A_{MT}\)</span> é indecidível, <span class="arithmatex">\(PARA_{MT}\)</span> também deve ser.</p>
+<p><strong>O problema da vacuidade para MTs.</strong> Seja <span class="arithmatex">\(V_{MT} = \{\langle M \rangle \mid M\)</span> é uma MT e <span class="arithmatex">\(L(M) = \emptyset\}\)</span>.</p>
+<p><strong>Teorema.</strong> <span class="arithmatex">\(V_{MT}\)</span> é indecidível.</p>
+<p><em>Ideia.</em> Novamente por contradição, reduzindo <span class="arithmatex">\(A_{MT}\)</span> a <span class="arithmatex">\(V_{MT}\)</span>. Dado <span class="arithmatex">\(R\)</span> que decidiria <span class="arithmatex">\(V_{MT}\)</span>, uma ideia ingênua seria rodar <span class="arithmatex">\(R\)</span> sobre <span class="arithmatex">\(\langle M \rangle\)</span> diretamente — mas isso só diria se <span class="arithmatex">\(L(M)\)</span> é vazia (ou seja, se <span class="arithmatex">\(M\)</span> aceita <em>alguma</em> cadeia), não se <span class="arithmatex">\(M\)</span> aceita a cadeia específica <span class="arithmatex">\(w\)</span>. Em vez disso, modificamos <span class="arithmatex">\(\langle M \rangle\)</span> para obter uma máquina <span class="arithmatex">\(M_1\)</span> que rejeita todas as cadeias <em>exceto</em> <span class="arithmatex">\(w\)</span>, mas que, sobre <span class="arithmatex">\(w\)</span>, se comporta como a <span class="arithmatex">\(M\)</span> original. Assim, <span class="arithmatex">\(L(M_1) \neq \emptyset\)</span> se e somente se <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span>.</p>
+<p><em>Prova.</em> Constrói-se <span class="arithmatex">\(M_1\)</span>:</p>
+<blockquote>
+<p><span class="arithmatex">\(M_1\)</span> = "Sobre a entrada <span class="arithmatex">\(x\)</span>: (1) Se <span class="arithmatex">\(x \neq w\)</span>, <em>rejeite</em>. (2) Se <span class="arithmatex">\(x = w\)</span>, rode <span class="arithmatex">\(M\)</span> sobre a entrada <span class="arithmatex">\(w\)</span> e <em>aceite</em> se <span class="arithmatex">\(M\)</span> aceita."</p>
+</blockquote>
+<p><span class="arithmatex">\(M_1\)</span> incorpora <span class="arithmatex">\(w\)</span> em sua própria descrição e, dada qualquer entrada <span class="arithmatex">\(x\)</span>, primeiro verifica caractere por caractere se <span class="arithmatex">\(x = w\)</span> (rejeitando se não for) antes de simular <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>. Juntando tudo:</p>
+<blockquote>
+<p><span class="arithmatex">\(S\)</span> = "Sobre a entrada <span class="arithmatex">\(\langle M, w \rangle\)</span>, uma codificação de uma MT <span class="arithmatex">\(M\)</span> e uma cadeia <span class="arithmatex">\(w\)</span>: (1) Use a descrição de <span class="arithmatex">\(M\)</span> e <span class="arithmatex">\(w\)</span> para construir a MT <span class="arithmatex">\(M_1\)</span> descrita acima. (2) Rode <span class="arithmatex">\(R\)</span> sobre a entrada <span class="arithmatex">\(\langle M_1 \rangle\)</span>. (3) Se <span class="arithmatex">\(R\)</span> aceita, <em>rejeite</em>; se <span class="arithmatex">\(R\)</span> rejeita, <em>aceite</em>."</p>
+</blockquote>
+<details class="note">
+<summary>Imagens de referência (fotos do livro-texto)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20140.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20141.webp" /></p>
+</details>
+<p>— <span class="arithmatex">\(S\)</span> precisa computar a descrição de <span class="arithmatex">\(M_1\)</span> a partir das descrições de <span class="arithmatex">\(M\)</span> e <span class="arithmatex">\(w\)</span>, o que é simples (basta adicionar a <span class="arithmatex">\(M\)</span> os novos estados que implementam o teste <span class="arithmatex">\(x = w\)</span>). Se <span class="arithmatex">\(R\)</span> fosse um decisor para <span class="arithmatex">\(V_{MT}\)</span>, <span class="arithmatex">\(S\)</span> seria um decisor para <span class="arithmatex">\(A_{MT}\)</span> — impossível. Logo, <span class="arithmatex">\(V_{MT}\)</span> é indecidível.</p>
+<p><strong>O problema da regularidade.</strong> Seja <span class="arithmatex">\(REGULAR_{MT} = \{\langle M \rangle \mid M\)</span> é uma MT e <span class="arithmatex">\(L(M)\)</span> é uma linguagem regular<span class="arithmatex">\(\}\)</span> — equivalente a perguntar se <span class="arithmatex">\(M\)</span> tem um autômato finito equivalente.</p>
+<p><strong>Teorema.</strong> <span class="arithmatex">\(REGULAR_{MT}\)</span> é indecidível.</p>
+<p><em>Ideia.</em> Reduz-se <span class="arithmatex">\(A_{MT}\)</span> a <span class="arithmatex">\(REGULAR_{MT}\)</span> (na direção oposta da anterior): supondo <span class="arithmatex">\(R\)</span> decide <span class="arithmatex">\(REGULAR_{MT}\)</span>, construímos <span class="arithmatex">\(S\)</span> que decide <span class="arithmatex">\(A_{MT}\)</span> modificando <span class="arithmatex">\(M\)</span> e <span class="arithmatex">\(w\)</span> para obter uma nova máquina <span class="arithmatex">\(M_2\)</span> que reconhece uma linguagem <strong>não regular</strong> (como <span class="arithmatex">\(\{0^n1^n \mid n \geq 0\}\)</span>) se <span class="arithmatex">\(M\)</span> <em>não</em> aceita <span class="arithmatex">\(w\)</span>, e a linguagem regular <span class="arithmatex">\(\Sigma^*\)</span> se <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span> — tornando a regularidade de <span class="arithmatex">\(M_2\)</span> equivalente a <span class="arithmatex">\(M\)</span> aceitar <span class="arithmatex">\(w\)</span>.</p>
+<p><em>Prova.</em></p>
+<blockquote>
+<p><span class="arithmatex">\(S\)</span> = "Sobre a entrada <span class="arithmatex">\(\langle M, w \rangle\)</span>, onde <span class="arithmatex">\(M\)</span> é uma MT e <span class="arithmatex">\(w\)</span> é uma cadeia: (1) Construa a seguinte MT <span class="arithmatex">\(M_2\)</span>: <span class="arithmatex">\(M_2\)</span> = 'Sobre a entrada <span class="arithmatex">\(x\)</span>: (1) Se <span class="arithmatex">\(x\)</span> tem a forma <span class="arithmatex">\(0^n1^n\)</span>, <em>aceite</em>. (2) Se <span class="arithmatex">\(x\)</span> não tem essa forma, rode <span class="arithmatex">\(M\)</span> sobre a entrada <span class="arithmatex">\(w\)</span> e <em>aceite</em> se <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span>.' (2) Rode <span class="arithmatex">\(R\)</span> sobre a entrada <span class="arithmatex">\(\langle M_2 \rangle\)</span>. (3) Se <span class="arithmatex">\(R\)</span> aceita, <em>aceite</em>; se <span class="arithmatex">\(R\)</span> rejeita, <em>rejeite</em>."</p>
+</blockquote>
+<details class="note">
+<summary>Imagem de referência</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20142.webp" /></p>
+</details>
+<p>Se <span class="arithmatex">\(R\)</span> fosse decisor para <span class="arithmatex">\(REGULAR_{MT}\)</span>, <span class="arithmatex">\(S\)</span> seria decisor para <span class="arithmatex">\(A_{MT}\)</span> — contradição.</p>
+<p><strong>O problema da equivalência entre MTs.</strong> Seja <span class="arithmatex">\(EQ_{MT} = \{\langle M_1, M_2 \rangle \mid M_1, M_2\)</span> são MTs e <span class="arithmatex">\(L(M_1) = L(M_2)\}\)</span>.</p>
+<p><strong>Teorema.</strong> <span class="arithmatex">\(EQ_{MT}\)</span> é indecidível.</p>
+<p><em>Ideia.</em> Pode-se reduzir tanto a partir de <span class="arithmatex">\(A_{MT}\)</span> quanto a partir de <span class="arithmatex">\(V_{MT}\)</span> (usando <span class="arithmatex">\(M_2\)</span> como uma máquina fixa que nunca aceita nada, reduzindo o problema de equivalência ao de vacuidade). <span class="arithmatex">\(V_{MT}\)</span> é o problema de determinar se a linguagem de uma MT é vazia; <span class="arithmatex">\(EQ_{MT}\)</span>, se as linguagens de duas MTs são iguais. Se uma das linguagens acontecer de ser <span class="arithmatex">\(\emptyset\)</span>, o problema de determinar se a linguagem da outra máquina é vazia é exatamente o problema <span class="arithmatex">\(V_{MT}\)</span> — ou seja, <span class="arithmatex">\(V_{MT}\)</span> é, em certo sentido, um caso especial de <span class="arithmatex">\(EQ_{MT}\)</span> no qual uma das máquinas é fixada para reconhecer a linguagem vazia. Essa observação torna a redução fácil de fazer.</p>
+<details class="note">
+<summary>Imagem de referência</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20143.webp" /></p>
+</details>
+<p><em>Prova.</em> Supomos que a MT <span class="arithmatex">\(R\)</span> decide <span class="arithmatex">\(EQ_{MT}\)</span> e construímos a MT <span class="arithmatex">\(S\)</span> para decidir <span class="arithmatex">\(V_{MT}\)</span>:</p>
+<blockquote>
+<p><span class="arithmatex">\(S\)</span> = "Sobre a entrada <span class="arithmatex">\(\langle M \rangle\)</span>, onde <span class="arithmatex">\(M\)</span> é uma MT: (1) Rode <span class="arithmatex">\(R\)</span> sobre a entrada <span class="arithmatex">\(\langle M, M_1 \rangle\)</span>, onde <span class="arithmatex">\(M_1\)</span> é uma MT que rejeita todas as entradas. (2) Se <span class="arithmatex">\(R\)</span> aceita, <em>aceite</em>; se <span class="arithmatex">\(R\)</span> rejeita, <em>rejeite</em>."</p>
+</blockquote>
+<p>Se <span class="arithmatex">\(R\)</span> decide <span class="arithmatex">\(EQ_{MT}\)</span>, <span class="arithmatex">\(S\)</span> decide <span class="arithmatex">\(V_{MT}\)</span>. Mas <span class="arithmatex">\(V_{MT}\)</span> é indecidível, portanto <span class="arithmatex">\(EQ_{MT}\)</span> também tem de ser.</p>
+<details class="note">
+<summary>Imagem de referência</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20144.webp" /></p>
+</details>
+<h2 id="reducao-via-historias-de-computacao">Redução via histórias de computação<a class="headerlink" href="#reducao-via-historias-de-computacao" title="Permanent link">&para;</a></h2>
+<p>Uma <strong>história de computação de aceitação</strong> para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> é a sequência de configurações <span class="arithmatex">\(C_1, \ldots, C_l\)</span> tal que <span class="arithmatex">\(C_1\)</span> é a configuração inicial de <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>, <span class="arithmatex">\(C_l\)</span> é uma configuração de aceitação, e cada <span class="arithmatex">\(C_i\)</span> origina legitimamente <span class="arithmatex">\(C_{i+1}\)</span> segundo as regras de <span class="arithmatex">\(M\)</span>. Uma <strong>história de rejeição</strong> é definida de forma análoga, exceto que <span class="arithmatex">\(C_l\)</span> é de rejeição. Essa é uma técnica importante para reduzir <span class="arithmatex">\(A_{MT}\)</span> a certas linguagens — especialmente útil quando o problema a ser mostrado indecidível envolve testar a <em>existência</em> de algo.</p>
+<p>Histórias de computação são sempre sequências <strong>finitas</strong>: se <span class="arithmatex">\(M\)</span> não para sobre <span class="arithmatex">\(w\)</span>, nenhuma história (de aceitação ou rejeição) existe para esse par. Máquinas determinísticas têm no máximo uma história de computação sobre qualquer entrada dada; máquinas não-determinísticas podem ter várias, correspondendo aos diferentes ramos possíveis.</p>
+<h2 id="automato-linearmente-limitado-all">Autômato linearmente limitado (ALL)<a class="headerlink" href="#automato-linearmente-limitado-all" title="Permanent link">&para;</a></h2>
+<p>Um <strong>autômato linearmente limitado</strong> é uma variante restrita de MT em que a cabeça de leitura/escrita não pode se mover para fora da porção da fita que contém a entrada (se tentar, permanece onde está — como já ocorre na extremidade esquerda de uma MT comum). É, portanto, uma MT com uma quantidade de memória <strong>limitada</strong>: só pode resolver problemas cuja necessidade de memória caiba dentro do espaço ocupado pela entrada. Usar um alfabeto de fita maior que o de entrada permite aumentar a memória disponível por, no máximo, um fator constante — ou seja, para uma entrada de comprimento <span class="arithmatex">\(n\)</span>, a memória disponível é <strong>linear em <span class="arithmatex">\(n\)</span></strong> (o controle de estado acessa apenas a porção da fita ocupada pela entrada, por exemplo <code>ababa</code>, sem poder avançar além dela).</p>
+<p>Toda LLC pode ser decidida por um ALL. Além disso, se <span class="arithmatex">\(M\)</span> é um ALL com <span class="arithmatex">\(q\)</span> estados e <span class="arithmatex">\(g\)</span> símbolos no alfabeto de fita, existem <strong>exatamente</strong> <span class="arithmatex">\(qng^n\)</span> configurações distintas para uma fita de comprimento <span class="arithmatex">\(n\)</span> — um fato crucial, pois limita o espaço de busca a um tamanho finito e computável.</p>
+<p><em>Prova (da contagem <span class="arithmatex">\(qng^n\)</span>).</em> Lembre-se de que uma configuração de <span class="arithmatex">\(M\)</span> é como uma fotografia instantânea no meio de sua computação, constituída do estado do controle, posição da cabeça e conteúdo da fita. Aqui, <span class="arithmatex">\(M\)</span> tem <span class="arithmatex">\(q\)</span> estados. O comprimento de sua fita é <span class="arithmatex">\(n\)</span>, portanto a cabeça pode estar em uma das <span class="arithmatex">\(n\)</span> posições e <span class="arithmatex">\(g^n\)</span> cadeias possíveis de símbolos de fita aparecem sobre a fita. O produto dessas três quantidades é o número total de configurações diferentes de <span class="arithmatex">\(M\)</span> com uma fita de comprimento <span class="arithmatex">\(n\)</span>.</p>
+<p><strong>O problema da aceitação para ALLs.</strong> Seja <span class="arithmatex">\(A_{ALL} = \{\langle M, w \rangle \mid M\)</span> é um ALL que aceita <span class="arithmatex">\(w\}\)</span>.</p>
+<p><strong>Teorema.</strong> <span class="arithmatex">\(A_{ALL}\)</span> é decidível.</p>
+<p><em>Ideia da prova.</em> Para decidir se o ALL <span class="arithmatex">\(M\)</span> aceita a entrada <span class="arithmatex">\(w\)</span>, simulamos <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>. Durante a simulação, se <span class="arithmatex">\(M\)</span> pára e aceita ou rejeita, aceitamos ou rejeitamos em conformidade com <span class="arithmatex">\(M\)</span>. A dificuldade ocorre se <span class="arithmatex">\(M\)</span> entra em <em>loop</em> sobre <span class="arithmatex">\(w\)</span> — precisamos ser capazes de detectar a entrada em <em>loop</em> de modo que possamos parar e rejeitar.</p>
+<p>A ideia para detectar quando <span class="arithmatex">\(M\)</span> está em <em>loop</em> é que, à medida que <span class="arithmatex">\(M\)</span> computa sobre <span class="arithmatex">\(w\)</span>, ela vai de configuração a configuração. Se <span class="arithmatex">\(M\)</span> em algum momento repetir uma configuração, ela irá repetir essa configuração continuamente e, consequentemente, estará em <em>loop</em>. Pelo fato de <span class="arithmatex">\(M\)</span> ser um ALL, a quantidade de fita disponível para ela é limitada. <span class="arithmatex">\(M\)</span> pode estar em apenas um número limitado de configurações sobre essa quantidade de fita (<span class="arithmatex">\(qng^n\)</span>, pela contagem acima). Consequentemente, apenas uma quantidade limitada de tempo estará disponível para <span class="arithmatex">\(M\)</span> antes que ela vá entrar em alguma configuração na qual ela já tenha entrado previamente. É possível detectar que <span class="arithmatex">\(M\)</span> está em <em>loop</em> simulando <span class="arithmatex">\(M\)</span> pelo número de passos <span class="arithmatex">\(qng^n\)</span>: se <span class="arithmatex">\(M\)</span> não tiver parado até então, ela tem que estar em <em>loop</em>.</p>
+<p><em>Prova.</em> O algoritmo que decide <span class="arithmatex">\(A_{ALL}\)</span> é como segue.</p>
+<p><span class="arithmatex">\(L\)</span> = "Sobre a entrada <span class="arithmatex">\(\langle M, w \rangle\)</span>, onde <span class="arithmatex">\(M\)</span> é um ALL e <span class="arithmatex">\(w\)</span> é uma cadeia:</p>
+<ol>
+<li>Simule <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> por <span class="arithmatex">\(qng^n\)</span> passos ou até que ela pare.</li>
+<li>Se <span class="arithmatex">\(M\)</span> parou, <em>aceite</em> se ela aceitou e <em>rejeite</em> se ela rejeitou. Se ela não parou, <em>rejeite</em>."</li>
+</ol>
+<p>Se <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> não parou dentro de <span class="arithmatex">\(qng^n\)</span> passos, ela tem de estar repetindo uma configuração (pela contagem acima) e, consequentemente, estar em <em>loop</em>. É por isso que o algoritmo rejeita nessa instância.</p>
+<details class="note">
+<summary>Fotos do livro-texto (diagrama do ALL, contagem de configurações e prova de <span class="arithmatex">\(A_{ALL}\)</span> decidível)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20145.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20146.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20147.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20148.webp" /></p>
+</details>
+<p><strong>O problema da vacuidade para ALLs.</strong> Seja <span class="arithmatex">\(V_{ALL} = \{\langle M \rangle \mid M\)</span> é um ALL e <span class="arithmatex">\(L(M) = \emptyset\}\)</span>.</p>
+<p><strong>Teorema.</strong> <span class="arithmatex">\(V_{ALL}\)</span> é indecidível.</p>
+<p><em>Ideia da prova.</em> Essa prova é por redução a partir de <span class="arithmatex">\(A_{MT}\)</span>. Mostramos que, se <span class="arithmatex">\(V_{ALL}\)</span> fosse decidível, <span class="arithmatex">\(A_{MT}\)</span> também seria. Suponha que <span class="arithmatex">\(V_{ALL}\)</span> seja decidível — como podemos usar essa suposição para decidir <span class="arithmatex">\(A_{MT}\)</span>?</p>
+<p>Para uma MT <span class="arithmatex">\(M\)</span> e uma entrada <span class="arithmatex">\(w\)</span>, podemos determinar se <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span> construindo um certo ALL <span class="arithmatex">\(B\)</span> e então testando se <span class="arithmatex">\(L(B)\)</span> é vazia. A linguagem que <span class="arithmatex">\(B\)</span> reconhece compreende todas as histórias de computação de aceitação para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>. Se <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span>, essa linguagem contém uma cadeia e, portanto, é não vazia. Se <span class="arithmatex">\(M\)</span> não aceita <span class="arithmatex">\(w\)</span>, essa linguagem é vazia. Se pudermos determinar se a linguagem de <span class="arithmatex">\(B\)</span> é vazia, claramente podemos determinar se <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span>.</p>
+<p>Construímos <span class="arithmatex">\(B\)</span> para aceitar sua entrada <span class="arithmatex">\(x\)</span> se <span class="arithmatex">\(x\)</span> for uma história de computação de aceitação para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> — representada como uma única cadeia, com as configurações <span class="arithmatex">\(C_1, C_2, \ldots, C_l\)</span> separadas pelo símbolo <code>#</code>:</p>
+<div class="arithmatex">\[\#\underbrace{\phantom{xxx}}_{C_1}\#\underbrace{\phantom{xxx}}_{C_2}\#\underbrace{\phantom{xxx}}_{C_3}\#\cdots\#\underbrace{\phantom{xxx}}_{C_l}\#\]</div>
+<p>O ALL <span class="arithmatex">\(B\)</span> funciona assim: ao receber <span class="arithmatex">\(x\)</span>, espera-se que <span class="arithmatex">\(B\)</span> aceite se <span class="arithmatex">\(x\)</span> for uma computação de aceitação para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>. Primeiro, <span class="arithmatex">\(B\)</span> quebra <span class="arithmatex">\(x\)</span>, conforme os delimitadores <code>#</code>, em cadeias <span class="arithmatex">\(C_1, C_2, \ldots, C_l\)</span>. Então, <span class="arithmatex">\(B\)</span> determina se as <span class="arithmatex">\(C_i\)</span> satisfazem as três condições de uma história de computação de aceitação:</p>
+<ol>
+<li><span class="arithmatex">\(C_1\)</span> é a configuração inicial para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> — a cadeia <span class="arithmatex">\(q_0w_1w_2\cdots w_n\)</span>, que <span class="arithmatex">\(B\)</span> tem diretamente embutida.</li>
+<li>Cada <span class="arithmatex">\(C_{i+1}\)</span> segue legitimamente de <span class="arithmatex">\(C_i\)</span> — <span class="arithmatex">\(B\)</span> verifica que <span class="arithmatex">\(C_i\)</span> e <span class="arithmatex">\(C_{i+1}\)</span> são idênticas, exceto pelas posições sob e adjacentes à cabeça em <span class="arithmatex">\(C_i\)</span>, que devem ser atualizadas conforme a função de transição de <span class="arithmatex">\(M\)</span> (zigue-zagueando entre as posições correspondentes, marcando a posição corrente com pontos na fita).</li>
+<li><span class="arithmatex">\(C_l\)</span> é uma configuração de aceitação para <span class="arithmatex">\(M\)</span> — contém o estado <span class="arithmatex">\(q_{aceita}\)</span>, que <span class="arithmatex">\(B\)</span> busca em <span class="arithmatex">\(C_l\)</span>.</li>
+</ol>
+<p>Se as três condições forem satisfeitas, <span class="arithmatex">\(B\)</span> aceita sua entrada. <strong>Atenção:</strong> o ALL <span class="arithmatex">\(B\)</span> <em>não</em> é construído para realmente rodá-lo sobre alguma entrada — uma confusão comum. Construímos <span class="arithmatex">\(B\)</span> apenas para alimentar sua descrição no suposto decisor para <span class="arithmatex">\(V_{ALL}\)</span>. Uma vez que esse decisor retorne sua resposta, invertemos a resposta para obter a resposta de se <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span>. Por conseguinte, decidimos <span class="arithmatex">\(A_{MT}\)</span> — uma contradição.</p>
+<p><em>Prova.</em> Suponha que a MT <span class="arithmatex">\(R\)</span> decida <span class="arithmatex">\(V_{ALL}\)</span>. Construa a MT <span class="arithmatex">\(S\)</span> que decide <span class="arithmatex">\(A_{MT}\)</span> da seguinte forma.</p>
+<p><span class="arithmatex">\(S\)</span> = "Sobre a entrada <span class="arithmatex">\(\langle M, w \rangle\)</span>, onde <span class="arithmatex">\(M\)</span> é uma MT e <span class="arithmatex">\(w\)</span> uma cadeia:</p>
+<ol>
+<li>Construa o ALL <span class="arithmatex">\(B\)</span> a partir de <span class="arithmatex">\(M\)</span> e <span class="arithmatex">\(w\)</span>, conforme descrito na ideia da prova.</li>
+<li>Rode <span class="arithmatex">\(R\)</span> sobre a entrada <span class="arithmatex">\(\langle B \rangle\)</span>.</li>
+<li>Se <span class="arithmatex">\(R\)</span> rejeita, <em>aceite</em>; se <span class="arithmatex">\(R\)</span> aceita, <em>rejeite</em>."</li>
+</ol>
+<p>Se <span class="arithmatex">\(R\)</span> aceita <span class="arithmatex">\(\langle B \rangle\)</span>, então <span class="arithmatex">\(L(B) = \emptyset\)</span>. Por conseguinte, <span class="arithmatex">\(M\)</span> não tem nenhuma história de computação de aceitação sobre <span class="arithmatex">\(w\)</span> e <span class="arithmatex">\(M\)</span> não aceita <span class="arithmatex">\(w\)</span>. Consequentemente, <span class="arithmatex">\(S\)</span> rejeita <span class="arithmatex">\(\langle M, w \rangle\)</span>. Similarmente, se <span class="arithmatex">\(R\)</span> rejeita <span class="arithmatex">\(\langle B \rangle\)</span>, a linguagem de <span class="arithmatex">\(B\)</span> é não vazia. A única cadeia que <span class="arithmatex">\(B\)</span> pode aceitar é uma história de computação de aceitação para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>. Portanto, <span class="arithmatex">\(M\)</span> deve aceitar <span class="arithmatex">\(w\)</span> — e <span class="arithmatex">\(S\)</span> aceita <span class="arithmatex">\(\langle M, w \rangle\)</span>.</p>
+<div class="arithmatex">\[\begin{array}{c}\boxed{B}\\\downarrow\\\cdots\ \#\ x\ q_3\ a\ b\ \#\ x\ x\ q_5\ b\ \#\ \cdots\\\underbrace{\phantom{xxxxxxx}}_{C_i}\ \ \underbrace{\phantom{xxxxxxx}}_{C_{i+1}}\end{array}\]</div>
+<p><strong>O problema de totalidade para GLCs.</strong> Seja <span class="arithmatex">\(TODAS_{GLC} = \{\langle G \rangle \mid G\)</span> é uma GLC e <span class="arithmatex">\(L(G) = \Sigma^*\}\)</span>.</p>
+<p><strong>Teorema.</strong> <span class="arithmatex">\(TODAS_{GLC}\)</span> é indecidível.</p>
+<p><em>Prova.</em> Essa prova é por contradição. Supomos que <span class="arithmatex">\(TODAS_{GLC}\)</span> seja decidível e usamos essa suposição para mostrar que <span class="arithmatex">\(A_{MT}\)</span> é decidível. Essa prova é similar à do teorema de <span class="arithmatex">\(V_{ALL}\)</span>, mas com um pequeno truque adicional: ela também é uma redução a partir de <span class="arithmatex">\(A_{MT}\)</span> via histórias de computação, mas é preciso modificar um pouco a representação das histórias de computação por uma razão técnica.</p>
+<p>Descrevemos como usar um procedimento de decisão para <span class="arithmatex">\(TODAS_{GLC}\)</span> para decidir <span class="arithmatex">\(A_{MT}\)</span>. Para uma MT <span class="arithmatex">\(M\)</span> e uma entrada <span class="arithmatex">\(w\)</span>, construímos uma GLC <span class="arithmatex">\(G\)</span> que gera <strong>todas</strong> as cadeias se e somente se <span class="arithmatex">\(M\)</span> <strong>não</strong> aceita <span class="arithmatex">\(w\)</span>. Portanto, se <span class="arithmatex">\(M\)</span> de fato aceita <span class="arithmatex">\(w\)</span>, <span class="arithmatex">\(G\)</span> <em>não</em> gera uma certa cadeia específica — adivinhe — a história de computação de aceitação para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>. Ou seja, <span class="arithmatex">\(G\)</span> é projetada para gerar todas as cadeias que <em>não</em> são histórias de computação de aceitação para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>.</p>
+<p>Para fazer a GLC <span class="arithmatex">\(G\)</span> gerar todas as cadeias que falham em ser uma história de computação de aceitação para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>: uma história de computação de aceitação aparece como <span class="arithmatex">\(\#C_1\#C_2\#\cdots\#C_l\#\)</span>, onde <span class="arithmatex">\(C_i\)</span> é a configuração de <span class="arithmatex">\(M\)</span> sobre o <span class="arithmatex">\(i\)</span>-ésimo passo da computação sobre <span class="arithmatex">\(w\)</span>. Então, <span class="arithmatex">\(G\)</span> gera todas as cadeias que:</p>
+<ol>
+<li><strong>não</strong> começam com <span class="arithmatex">\(C_1\)</span>,</li>
+<li><strong>não</strong> terminam com uma configuração de aceitação, ou</li>
+<li>onde alguma <span class="arithmatex">\(C_i\)</span> <strong>não</strong> origina apropriadamente <span class="arithmatex">\(C_{i+1}\)</span> sob as regras de <span class="arithmatex">\(M\)</span>.</li>
+</ol>
+<p>Se <span class="arithmatex">\(M\)</span> não aceita <span class="arithmatex">\(w\)</span>, nenhuma história de computação de aceitação existe, portanto <em>todas</em> as cadeias falham de alguma maneira ou de outra — consequentemente, <span class="arithmatex">\(G\)</span> geraria todas as cadeias, como desejado.</p>
+<p>Agora, à real construção de <span class="arithmatex">\(G\)</span>: em vez de construir <span class="arithmatex">\(G\)</span> diretamente, construímos um AP <span class="arithmatex">\(D\)</span> (sabemos que é possível converter um AP em uma GLC equivalente, e é mais fácil projetar um AP que uma GLC diretamente). <span class="arithmatex">\(D\)</span> inicia não-deterministicamente ramificando para adivinhar qual das três condições precedentes verificar:</p>
+<ul>
+<li>Um ramo verifica se o início da cadeia de entrada é <span class="arithmatex">\(C_1\)</span> (aceita se <strong>não</strong> for).</li>
+<li>Outro ramo verifica se a cadeia de entrada termina com uma configuração contendo o estado de aceitação <span class="arithmatex">\(q_{aceita}\)</span> (aceita se <strong>não</strong> for o caso).</li>
+<li>O terceiro ramo deve aceitar se alguma <span class="arithmatex">\(C_i\)</span> <strong>não</strong> origina apropriadamente <span class="arithmatex">\(C_{i+1}\)</span>: varre a entrada até decidir não-deterministicamente que chegou em <span class="arithmatex">\(C_i\)</span>, empilha <span class="arithmatex">\(C_i\)</span> até o símbolo <code>#</code> final, e então desempilha para comparar com <span class="arithmatex">\(C_{i+1}\)</span> — elas devem casar, exceto pela posição da cabeça, onde a diferença é ditada pela função de transição de <span class="arithmatex">\(M\)</span>. <span class="arithmatex">\(D\)</span> aceita se há descasamento ou atualização inapropriada.</li>
+</ul>
+<p><strong>O truque da prova:</strong> quando <span class="arithmatex">\(D\)</span> desempilha <span class="arithmatex">\(C_i\)</span>, ela está na ordem reversa — inadequada para comparação direta com <span class="arithmatex">\(C_{i+1}\)</span>. Para resolver, escrevemos a história de computação de aceitação de forma diferente: as configurações aparecem alternadamente, em ordem reversa — posições ímpares escritas na ordem normal, posições pares escritas de trás para frente:</p>
+<div class="arithmatex">\[\#\overrightarrow{C_1}\#\overleftarrow{C_2^R}\#\overrightarrow{C_3}\#\overleftarrow{C_4^R}\#\cdots\#\overrightarrow{C_l}\#\]</div>
+<p>Nessa forma modificada, o AP é capaz de empilhar uma configuração de modo que, quando ela for desempilhada, a ordem está adequada para comparação com a próxima. Projetamos <span class="arithmatex">\(D\)</span> para aceitar qualquer cadeia que não seja uma história de computação de aceitação na forma modificada.</p>
+<details class="note">
+<summary>Fotos do livro-texto (provas completas de <span class="arithmatex">\(V_{ALL}\)</span> indecidível e <span class="arithmatex">\(TODAS_{GLC}\)</span> indecidível)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20149.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20150.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20151.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20152.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20153.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20154.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20155.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20156.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20157.webp" /></p>
+</details>
+<h2 id="o-problema-da-correspondencia-de-post-pcp">O problema da correspondência de Post (PCP)<a class="headerlink" href="#o-problema-da-correspondencia-de-post-pcp" title="Permanent link">&para;</a></h2>
+<p>O <strong>PCP</strong> pede para determinar se uma coleção de "dominós" com cadeias em cima e em baixo admite um <strong>emparelhamento</strong>: uma ordem em que, concatenando as cadeias de cima na ordem escolhida, obtemos exatamente a mesma cadeia que concatenando as de baixo na mesma ordem.</p>
+<p>Por exemplo, a coleção de dominós</p>
+<div class="arithmatex">\[\left[\frac{a}{ab}\right]\left[\frac{b}{ca}\right]\left[\frac{ca}{a}\right]\left[\frac{a}{ab}\right]\left[\frac{abc}{c}\right]\]</div>
+<p>admite o emparelhamento <span class="arithmatex">\(1, 2, 4, 1, 5\)</span> (repetições são permitidas), pois concatenando as cadeias de cima nessa ordem obtemos a mesma cadeia que concatenando as de baixo:</p>
+<div class="arithmatex">\[\begin{array}{c|c|c|c|c}a&amp;b&amp;ca&amp;a&amp;abc\\\hline a&amp;b&amp;ca&amp;a&amp;abc\end{array} \implies \texttt{abcaaabc} = \texttt{abcaaabc}\]</div>
+<p>Formalmente, uma instância do PCP é uma coleção <span class="arithmatex">\(P\)</span> de dominós:</p>
+<div class="arithmatex">\[P = \left\{\left[\frac{t_1}{b_1}\right], \left[\frac{t_2}{b_2}\right], \ldots, \left[\frac{t_k}{b_k}\right]\right\}\]</div>
+<p>Um <strong>emparelhamento</strong> é uma sequência de índices <span class="arithmatex">\(i_1, i_2, \ldots, i_l\)</span> tal que <span class="arithmatex">\(t_{i_1}t_{i_2}\ldots t_{i_l} = b_{i_1}b_{i_2}\ldots b_{i_l}\)</span>. O problema é determinar se <span class="arithmatex">\(P\)</span> tem um emparelhamento:</p>
+<div class="arithmatex">\[PCP = \{\langle P \rangle \mid P \text{ é uma instância do PCP com um emparelhamento}\}\]</div>
+<details class="note">
+<summary>Fotos do livro-texto (exemplo de dominós, emparelhamento e definição formal de instância)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20158.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20159.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20160.webp" /></p>
+</details>
+<p><strong>Teorema.</strong> <span class="arithmatex">\(PCP\)</span> é indecidível.</p>
+<p><em>Ideia.</em> A técnica principal, de novo, é reduzir <span class="arithmatex">\(A_{MT}\)</span> a <span class="arithmatex">\(PCP\)</span> via <strong>histórias de computação de aceitação</strong>. Dada qualquer MT <span class="arithmatex">\(M\)</span> e entrada <span class="arithmatex">\(w\)</span>, construímos uma instância <span class="arithmatex">\(P\)</span> do PCP tal que um emparelhamento de <span class="arithmatex">\(P\)</span> corresponde exatamente a uma história de computação de aceitação de <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> — se pudermos decidir se <span class="arithmatex">\(P\)</span> tem emparelhamento, podemos decidir se <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span>. A ideia construtiva é escolher os dominós de <span class="arithmatex">\(P\)</span> de modo que montar um emparelhamento <strong>force</strong> a ocorrência de uma simulação de <span class="arithmatex">\(M\)</span>: cada dominó conecta uma posição (ou posições) de uma configuração à posição correspondente na configuração seguinte.</p>
+<p>Para simplificar a construção, assume-se (sem perda de generalidade, ajustando <span class="arithmatex">\(M\)</span>) que ela nunca tenta mover a cabeça para além da extremidade esquerda; se <span class="arithmatex">\(w = \varepsilon\)</span>, usa-se <span class="arithmatex">\(\sqcup\)</span> no lugar de <span class="arithmatex">\(w\)</span>. Também é preciso que o emparelhamento comece obrigatoriamente com o primeiro dominó da lista — essa versão restrita é chamada de <strong>Problema de Correspondência de Post Modificado (PCPM)</strong>:</p>
+<div class="arithmatex">\[PCPM = \{\langle P \rangle \mid P \text{ é uma instância do PCP com um emparelhamento começando pelo primeiro dominó}\}\]</div>
+<p><em>Prova.</em> Supomos que <span class="arithmatex">\(R\)</span> decide o PCP e construímos <span class="arithmatex">\(S\)</span> que decide <span class="arithmatex">\(A_{MT}\)</span>. Seja <span class="arithmatex">\(M = (Q, \Sigma, \Gamma, \delta, q_0, q_{aceita}, q_{rejeita})\)</span>. <span class="arithmatex">\(S\)</span> constrói uma instância <span class="arithmatex">\(P\)</span> do PCP que tem emparelhamento se e somente se <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span> — construindo primeiro uma instância <span class="arithmatex">\(P'\)</span> do PCPM:</p>
+<ol>
+<li><strong>Dominó inicial.</strong> Ponha <span class="arithmatex">\(\left[\frac{\#}{\#q_0w_1w_2\cdots w_n\#}\right]\)</span> em <span class="arithmatex">\(P'\)</span> como o primeiro dominó <span class="arithmatex">\(\left[\frac{t_1}{b_1}\right]\)</span>. Como <span class="arithmatex">\(P'\)</span> é uma instância do PCPM, o emparelhamento tem de começar com esse dominó. Portanto, a cadeia de baixo começa corretamente com <span class="arithmatex">\(C_1 = q_0w_1w_2\cdots w_n\)</span>, a primeira configuração na história de computação de aceitação para <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> (a cadeia inferior começa com <span class="arithmatex">\(\#q_0w_1w_2\cdots w_n\#\)</span> enquanto a superior é composta apenas de <span class="arithmatex">\(\#\)</span>). Para obter um emparelhamento, precisamos estender a cadeia superior para casar com a inferior — os dominós adicionais a seguir (partes 2, 3, 4) fazem com que a próxima configuração de <span class="arithmatex">\(M\)</span> apareça na extensão da cadeia inferior, forçando a simulação de um único passo de <span class="arithmatex">\(M\)</span>. A parte 2 lida com movimentos da cabeça para a direita; a parte 3, com movimentos para a esquerda; e a parte 4, com as células da fita não adjacentes à cabeça.</li>
+<li><strong>Movimento para a direita.</strong> Para todo <span class="arithmatex">\(a, b \in \Gamma\)</span> e todo <span class="arithmatex">\(q, r \in Q\)</span> onde <span class="arithmatex">\(q \neq q_{rejeita}\)</span>: se <span class="arithmatex">\(\delta(q,a) = (r,b,D)\)</span>, ponha <span class="arithmatex">\(\left[\frac{qa}{br}\right]\)</span> em <span class="arithmatex">\(P'\)</span>.</li>
+<li><strong>Movimento para a esquerda.</strong> Para todo <span class="arithmatex">\(a, b, c \in \Gamma\)</span> e todo <span class="arithmatex">\(q, r \in Q\)</span> onde <span class="arithmatex">\(q \neq q_{rejeita}\)</span>: se <span class="arithmatex">\(\delta(q,a) = (r,b,E)\)</span>, ponha <span class="arithmatex">\(\left[\frac{cqa}{rcb}\right]\)</span> em <span class="arithmatex">\(P'\)</span>.</li>
+<li><strong>Células não afetadas.</strong> Para todo <span class="arithmatex">\(a \in \Gamma\)</span>, ponha <span class="arithmatex">\(\left[\frac{a}{a}\right]\)</span> em <span class="arithmatex">\(P'\)</span>.</li>
+<li><strong>Copiando o delimitador <code>#</code>.</strong> Ponha <span class="arithmatex">\(\left[\frac{\#}{\#}\right]\)</span> e <span class="arithmatex">\(\left[\frac{\#}{\sqcup\#}\right]\)</span> em <span class="arithmatex">\(P'\)</span>: o primeiro permite copiar o símbolo <code>#</code> que marca a separação das configurações; o segundo possibilita adicionar um símbolo em branco <span class="arithmatex">\(\sqcup\)</span> no final da configuração, simulando a quantidade infinita de brancos à direita que são suprimidos quando escrevemos a configuração.</li>
+<li><strong>Finalizando após a aceitação.</strong> Para todo <span class="arithmatex">\(a \in \Gamma\)</span>, ponha <span class="arithmatex">\(\left[\frac{a\,q_{aceita}}{q_{aceita}}\right]\)</span> e <span class="arithmatex">\(\left[\frac{q_{aceita}\,a}{q_{aceita}}\right]\)</span> em <span class="arithmatex">\(P'\)</span>. Esse passo tem o efeito de adicionar "pseudopassos" da MT depois que ela parou, onde a cabeça "come" os símbolos adjacentes até que não reste mais nenhum.</li>
+<li><strong>Dominó final.</strong> Finalmente, adicionamos o dominó <span class="arithmatex">\(\left[\frac{q_{aceita}\#\#}{\#}\right]\)</span>, que completa o emparelhamento assim que a configuração de aceitação tiver "consumido" toda a fita ao redor.</li>
+</ol>
+<p><strong>Exemplo hipotético.</strong> Seja <span class="arithmatex">\(\Gamma = \{0,1,2,\sqcup\}\)</span>, <span class="arithmatex">\(w = 0100\)</span> e estado inicial <span class="arithmatex">\(q_0\)</span>. No estado <span class="arithmatex">\(q_0\)</span>, ao ler <span class="arithmatex">\(0\)</span>: <span class="arithmatex">\(\delta(q_0,0) = (q_7,2,D)\)</span> (escreve 2, move p/ direita). A parte 1 coloca o dominó <span class="arithmatex">\(\left[\frac{\#}{\#q_00100\#}\right] = \left[\frac{t_1}{b_1}\right]\)</span>, e o emparelhamento começa com <code># | # q0 0 1 0 0 #</code>. A parte 2 coloca o dominó <span class="arithmatex">\(\left[\frac{q_00}{2q_7}\right]\)</span>, e as partes 4/5 fornecem <span class="arithmatex">\(\left[\frac{0}{0}\right], \left[\frac{1}{1}\right], \left[\frac{2}{2}\right], \left[\frac{\sqcup}{\sqcup}\right]\)</span>, estendendo o emparelhamento para <code>#q0 0 1 0 0 # / # q0 0 1 0 0 #2 q7 1 0 0 #</code>.</p>
+<p>Suponha agora que, no estado <span class="arithmatex">\(q_7\)</span>, ao ler <span class="arithmatex">\(1\)</span>: <span class="arithmatex">\(\delta(q_7,1) = (q_5,0,D)\)</span> — dominó <span class="arithmatex">\(\left[\frac{q_71}{0q_5}\right]\)</span>, estendendo para <code>...# 2 q7 1 0 0 # / ...# 2 q7 1 0 0 #2 0 q5 0 0 #</code>. Em seguida, suponha que no estado <span class="arithmatex">\(q_5\)</span>, ao ler <span class="arithmatex">\(0\)</span>, <span class="arithmatex">\(M\)</span> vá para <span class="arithmatex">\(q_9\)</span>, escreva <span class="arithmatex">\(2\)</span> e mova a cabeça para a <strong>esquerda</strong>: <span class="arithmatex">\(\delta(q_5,0) = (q_9,2,E)\)</span>. Pela parte 3, os dominós são <span class="arithmatex">\(\left[\frac{0q_50}{q_902}\right], \left[\frac{1q_50}{q_912}\right], \left[\frac{2q_50}{q_922}\right], \left[\frac{\sqcup q_50}{q_9\sqcup2}\right]\)</span> — o primeiro é o relevante aqui (símbolo à esquerda da cabeça é <code>0</code>), estendendo para <code>...#2 0 q5 0 0 # / ...#2 0 q5 0 0 #2 q9 0 2 0 #</code>.</p>
+<p>Note que, à medida que construímos um emparelhamento, somos forçados a simular <span class="arithmatex">\(M\)</span> sobre a entrada <span class="arithmatex">\(w\)</span>. Esse processo continua até que <span class="arithmatex">\(M\)</span> atinja um estado de parada. Se um estado de aceitação ocorrer, queremos fazer que a parte superior do emparelhamento parcial "acompanhe" a parte inferior, de modo que o emparelhamento fique completo — o que as partes 6 e 7 realizam: se o emparelhamento parcial até o ponto em que a máquina para em um estado de aceitação for <code>...#2 1 qaceita 0 2 # / ...</code>, os dominós da parte 6 permitem que o emparelhamento continue "comendo" os símbolos adjacentes a <span class="arithmatex">\(q_{aceita}\)</span> até sobrar apenas <code># qaceita #</code>, e então o dominó da parte 7 completa o emparelhamento com <code>qaceita## / #</code>.</p>
+<p>Com isso, <span class="arithmatex">\(P'\)</span> é construído de forma que seu emparelhamento simula exatamente a computação de <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span>. A diferença entre PCPM e PCP é só a exigência do primeiro dominó — se vista apenas como instância do PCP (sem essa exigência), <span class="arithmatex">\(P'\)</span> pode ter um emparelhamento trivial, independente de <span class="arithmatex">\(M\)</span> parar sobre <span class="arithmatex">\(w\)</span> ou não.</p>
+<p><strong>Convertendo PCPM em PCP.</strong> A ideia é embutir a exigência "começar pelo primeiro dominó" diretamente na estrutura dos dominós, tornando-a automática. Seja <span class="arithmatex">\(u = u_1u_2\cdots u_n\)</span> uma cadeia qualquer de comprimento <span class="arithmatex">\(n\)</span>. Definimos <span class="arithmatex">\(\star u\)</span>, <span class="arithmatex">\(u\star\)</span> e <span class="arithmatex">\(\star u \star\)</span> como as três cadeias:</p>
+<div class="arithmatex">\[\star u = {*}u_1{*}u_2{*}u_3{*}\cdots{*}u_n, \qquad u\star = u_1{*}u_2{*}u_3{*}\cdots{*}u_n{*}, \qquad \star u \star = {*}u_1{*}u_2{*}u_3{*}\cdots{*}u_n{*}\]</div>
+<p>onde <span class="arithmatex">\(\star u\)</span> insere um <span class="arithmatex">\(*\)</span> antes de cada caractere, <span class="arithmatex">\(u\star\)</span> insere depois, e <span class="arithmatex">\(\star u \star\)</span> insere antes e depois. Dada a coleção <span class="arithmatex">\(P'\)</span>:</p>
+<div class="arithmatex">\[\left\{\left[\frac{t_1}{b_1}\right], \left[\frac{t_2}{b_2}\right], \left[\frac{t_3}{b_3}\right], \ldots, \left[\frac{t_k}{b_k}\right]\right\}\]</div>
+<p>construímos <span class="arithmatex">\(P\)</span> como:</p>
+<div class="arithmatex">\[\left\{\left[\frac{\star t_1}{\star b_1 \star}\right], \left[\frac{\star t_1}{b_1 \star}\right], \left[\frac{\star t_2}{b_2 \star}\right], \left[\frac{\star t_3}{b_3 \star}\right], \ldots, \left[\frac{\star t_k}{b_k \star}\right], \left[\frac{\star \diamond}{\diamond}\right]\right\}\]</div>
+<p>Nessa nova instância <span class="arithmatex">\(P\)</span> (vista como PCP comum, sem a exigência especial), a <em>única</em> cadeia capaz de iniciar um emparelhamento é o dominó <span class="arithmatex">\(\left[\frac{\star t_1}{\star b_1 \star}\right]\)</span>, pois é o único cujos topo e base começam com o mesmo símbolo. Os <span class="arithmatex">\(\star\)</span>'s adicionais se intercalam com os símbolos originais (que passam a ocupar as posições pares do emparelhamento) sem afetar a existência de soluções; o dominó extra <span class="arithmatex">\(\left[\frac{\star \diamond}{\diamond}\right]\)</span> permite que o topo adicione o <span class="arithmatex">\(\star\)</span> final que falta ao término do emparelhamento.</p>
+<p>Assim, para qualquer MT <span class="arithmatex">\(M\)</span> e entrada <span class="arithmatex">\(w\)</span>, construímos uma instância <span class="arithmatex">\(P'\)</span> do PCPM cuja solução existe se e somente se corresponde a uma história de computação de aceitação de <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(w\)</span> — ou seja, <strong><span class="arithmatex">\(A_{MT}\)</span> se reduz a PCPM</strong>, o que prova que <strong>PCPM é indecidível</strong>. E como qualquer instância do PCPM pode ser convertida em uma instância equivalente do PCP (PCPM se reduz a PCP), concluímos, por transitividade, que <strong>o PCP é indecidível</strong>.</p>
+<details class="note">
+<summary>Fotos do livro-texto (prova completa da indecidibilidade do PCP via PCPM, partes 1-7, exemplo hipotético e conversão PCPM→PCP)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20161.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20162.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20163.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20164.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20165.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20166.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20167.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20168.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20169.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20170.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20171.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20172.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20173.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20174.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20175.webp" /></p>
+</details>
+<h2 id="redutibilidade-por-mapeamento">Redutibilidade por mapeamento<a class="headerlink" href="#redutibilidade-por-mapeamento" title="Permanent link">&para;</a></h2>
+<p>A noção de "reduzir um problema a outro" pode ser formalizada de várias maneiras, dependendo da aplicação. A mais simples e amplamente usada é a <strong>redutibilidade por mapeamento</strong>, que depende primeiro do conceito de <strong>função computável</strong>.</p>
+<p><strong>Função computável.</strong> Uma função <span class="arithmatex">\(f: \Sigma^* \rightarrow \Sigma^*\)</span> é computável se alguma MT <span class="arithmatex">\(M\)</span>, sobre toda entrada <span class="arithmatex">\(w\)</span>, para com exatamente <span class="arithmatex">\(f(w)\)</span> escrito em sua fita. Todas as operações aritméticas usuais sobre inteiros são computáveis (por exemplo, uma máquina que recebe <span class="arithmatex">\(\langle m, n \rangle\)</span> e retorna <span class="arithmatex">\(m + n\)</span>). Funções computáveis também podem transformar descrições de máquinas: por exemplo, uma função <span class="arithmatex">\(f\)</span> que recebe <span class="arithmatex">\(w = \langle M \rangle\)</span> e retorna a descrição <span class="arithmatex">\(\langle M' \rangle\)</span> de uma máquina equivalente a <span class="arithmatex">\(M\)</span> que nunca tenta mover a cabeça além da extremidade esquerda — bastando adicionar alguns estados de controle a <span class="arithmatex">\(M\)</span> (e retornando <span class="arithmatex">\(\varepsilon\)</span> se <span class="arithmatex">\(w\)</span> não codificar legitimamente uma MT).</p>
+<p><strong>Definição formal.</strong> A linguagem <span class="arithmatex">\(A\)</span> é <strong>redutível por mapeamento</strong> à linguagem <span class="arithmatex">\(B\)</span>, escrito <span class="arithmatex">\(A \leq_m B\)</span>, se existe uma função computável <span class="arithmatex">\(f: \Sigma^* \rightarrow \Sigma^*\)</span> tal que, para toda <span class="arithmatex">\(w\)</span>: <span class="arithmatex">\(w \in A \iff f(w) \in B\)</span>. A função <span class="arithmatex">\(f\)</span> é chamada <strong>redução</strong> de <span class="arithmatex">\(A\)</span> para <span class="arithmatex">\(B\)</span>: um ponto de <span class="arithmatex">\(A\)</span> é mapeado por <span class="arithmatex">\(f\)</span> a um ponto de <span class="arithmatex">\(B\)</span>, e um ponto fora de <span class="arithmatex">\(A\)</span> é mapeado a um ponto fora de <span class="arithmatex">\(B\)</span>.</p>
+<details class="note">
+<summary>Diagrama da redutibilidade por mapeamento (foto do livro-texto)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20176.webp" /></p>
+</details>
+<p>A utilidade prática: se um problema <span class="arithmatex">\(A\)</span> é redutível por mapeamento a um problema <span class="arithmatex">\(B\)</span> já resolvido, obtemos automaticamente uma solução para <span class="arithmatex">\(A\)</span>.</p>
+<p><strong>Teorema.</strong> Se <span class="arithmatex">\(A \leq_m B\)</span> e <span class="arithmatex">\(B\)</span> é decidível, então <span class="arithmatex">\(A\)</span> é decidível.</p>
+<p><em>Prova.</em> Seja <span class="arithmatex">\(M\)</span> o decisor para <span class="arithmatex">\(B\)</span> e <span class="arithmatex">\(f\)</span> a redução de <span class="arithmatex">\(A\)</span> para <span class="arithmatex">\(B\)</span>. Descrevemos um decisor <span class="arithmatex">\(N\)</span> para <span class="arithmatex">\(A\)</span>:</p>
+<p><span class="arithmatex">\(N\)</span> = "Sobre a entrada <span class="arithmatex">\(w\)</span>:</p>
+<ol>
+<li>Compute <span class="arithmatex">\(f(w)\)</span>.</li>
+<li>Rode <span class="arithmatex">\(M\)</span> sobre a entrada <span class="arithmatex">\(f(w)\)</span> e dê como saída o que <span class="arithmatex">\(M\)</span> der como saída."</li>
+</ol>
+<p>Sobre entrada <span class="arithmatex">\(w\)</span>, <span class="arithmatex">\(N\)</span> computa <span class="arithmatex">\(f(w)\)</span> e roda <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(f(w)\)</span>, retornando o que <span class="arithmatex">\(M\)</span> retornar. Como <span class="arithmatex">\(f\)</span> é redução de <span class="arithmatex">\(A\)</span> para <span class="arithmatex">\(B\)</span>, <span class="arithmatex">\(w \in A \iff f(w) \in B\)</span>; então <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(f(w)\)</span> exatamente quando <span class="arithmatex">\(w \in A\)</span>, e <span class="arithmatex">\(N\)</span> funciona como desejado.</p>
+<p><strong>Corolário (contrapositiva).</strong> Se <span class="arithmatex">\(A \leq_m B\)</span> e <span class="arithmatex">\(A\)</span> é indecidível, então <span class="arithmatex">\(B\)</span> é indecidível.</p>
+<p>Isso dá uma forma mais limpa e direta de reconstruir todas as provas de indecidibilidade vistas antes — basta exibir a redução <span class="arithmatex">\(f\)</span> explicitamente, em vez de construir uma máquina <span class="arithmatex">\(S\)</span> "por contradição":</p>
+<ul>
+<li>
+<p><strong><span class="arithmatex">\(PARA_{MT}\)</span> é indecidível</strong> via <span class="arithmatex">\(A_{MT} \leq_m PARA_{MT}\)</span>: é preciso apresentar uma função computável <span class="arithmatex">\(f\)</span> que toma entradas da forma <span class="arithmatex">\(\langle M, w \rangle\)</span> e retorna saídas da forma <span class="arithmatex">\(\langle M', w' \rangle\)</span>, onde <span class="arithmatex">\(\langle M, w \rangle \in A_{MT}\)</span> se e somente se <span class="arithmatex">\(\langle M', w' \rangle \in PARA_{MT}\)</span>:</p>
+<div class="arithmatex">\[F = \text{&quot;Sobre a entrada } \langle M,w \rangle\text{:}\]</div>
+<ol>
+<li>Construa a seguinte máquina <span class="arithmatex">\(M'\)</span>. <span class="arithmatex">\(M'\)</span> = "Sobre a entrada <span class="arithmatex">\(x\)</span>: (1) Rode <span class="arithmatex">\(M\)</span> sobre <span class="arithmatex">\(x\)</span>. (2) Se <span class="arithmatex">\(M\)</span> aceita, <em>aceite</em>. (3) Se <span class="arithmatex">\(M\)</span> rejeita, entre em <em>loop</em>."</li>
+<li>Dê como saída <span class="arithmatex">\(\langle M', w \rangle\)</span>."</li>
+</ol>
+<p>(Uma questão menor: se <span class="arithmatex">\(F\)</span> determina que sua entrada não está na forma correta, e portanto que a entrada não está em <span class="arithmatex">\(A_{MT}\)</span>, a MT dá como saída uma cadeia que não está em <span class="arithmatex">\(PARA_{MT}\)</span> — qualquer cadeia que não esteja em <span class="arithmatex">\(PARA_{MT}\)</span> serve; em geral, entradas inapropriadamente formadas são supostas mapearem para cadeias fora de <span class="arithmatex">\(B\)</span>.)
+- <strong>PCP é indecidível</strong> via <span class="arithmatex">\(A_{MT} \leq_m PCP\)</span>: a prova do PCP contém duas reduções por mapeamento em cadeia — primeiro mostra que <span class="arithmatex">\(A_{MT} \leq_m PCPM\)</span> e depois que <span class="arithmatex">\(PCPM \leq_m PCP\)</span>. Como a redutibilidade por mapeamento é transitiva, essas duas reduções juntas implicam que <span class="arithmatex">\(A_{MT} \leq_m PCP\)</span>.
+- <strong><span class="arithmatex">\(V_{MT}\)</span> é indecidível</strong> via <span class="arithmatex">\(A_{MT} \leq_m \overline{V_{MT}}\)</span> (mas <strong>não</strong> via <span class="arithmatex">\(A_{MT} \leq_m V_{MT}\)</span>!): a prova original mostra que <span class="arithmatex">\(V_{MT}\)</span> é indecidível reduzindo <span class="arithmatex">\(A_{MT}\)</span> a ele de forma <em>informal</em>. Convertendo para uma redução por mapeamento formal: podemos construir uma função <span class="arithmatex">\(f\)</span> que toma <span class="arithmatex">\(\langle M, w \rangle\)</span> e produz <span class="arithmatex">\(\langle M_1 \rangle\)</span>, onde <span class="arithmatex">\(M_1\)</span> é a MT descrita naquela prova. Mas <span class="arithmatex">\(M\)</span> aceita <span class="arithmatex">\(w\)</span> se e somente se <span class="arithmatex">\(L(M_1)\)</span> <strong>não</strong> for vazia — portanto <span class="arithmatex">\(f\)</span> é uma redução por mapeamento de <span class="arithmatex">\(A_{MT}\)</span> para <span class="arithmatex">\(\overline{V_{MT}}\)</span> (o complemento de <span class="arithmatex">\(V_{MT}\)</span>), não de <span class="arithmatex">\(A_{MT}\)</span> para <span class="arithmatex">\(V_{MT}\)</span>. Ela ainda mostra que <span class="arithmatex">\(V_{MT}\)</span> é indecidível, porque a decidibilidade não é afetada por complementação; todavia, não existe redução por mapeamento de <span class="arithmatex">\(A_{MT}\)</span> para <span class="arithmatex">\(V_{MT}\)</span> diretamente.</p>
+</li>
+</ul>
+<p>O mesmo esquema se aplica à Turing-reconhecibilidade (e essa sensibilidade da redutibilidade por mapeamento à complementação é justamente o que a torna útil para provar <strong>não</strong>-reconhecibilidade):</p>
+<p><strong>Teorema.</strong> Se <span class="arithmatex">\(A \leq_m B\)</span> e <span class="arithmatex">\(B\)</span> é Turing-reconhecível, então <span class="arithmatex">\(A\)</span> é Turing-reconhecível (a prova é idêntica à do teorema para decidibilidade, exceto que <span class="arithmatex">\(M\)</span> e <span class="arithmatex">\(N\)</span> são reconhecedores em vez de decisores).</p>
+<p><strong>Corolário.</strong> Se <span class="arithmatex">\(A \leq_m B\)</span> e <span class="arithmatex">\(B\)</span> não é Turing-reconhecível, então <span class="arithmatex">\(A\)</span> não é Turing-reconhecível.</p>
+<p><strong>Exemplo culminante:</strong> <span class="arithmatex">\(EQ_{MT}\)</span> <strong>não é nem Turing-reconhecível nem co-Turing-reconhecível</strong> — um resultado ainda mais forte que simples indecidibilidade, provado reduzindo, de ambos os lados, a partir de <span class="arithmatex">\(A_{MT}\)</span> e de <span class="arithmatex">\(A_{MT}^c\)</span>.</p>
+<details class="note">
+<summary>Fotos do livro-texto (reduções por mapeamento de <span class="arithmatex">\(PARA_{MT}\)</span>, PCP, <span class="arithmatex">\(V_{MT}\)</span>, Turing-reconhecibilidade e <span class="arithmatex">\(EQ_{MT}\)</span>)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20177.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20178.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20179.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20180.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20181.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20182.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20183.webp" />
+<img alt="image.png" src="../../../../assets/faculdade/periodo4/informatica-teorica/image%20184.webp" /></p>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Voltar para o topo
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Rodapé" >
+        
+          
+          <a href="../decidibilidade/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: Decidibilidade">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                Decidibilidade
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../complexidade-de-tempo/" class="md-footer__link md-footer__link--next" aria-label="Próximo: Complexidade de tempo">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Próximo
+              </span>
+              <div class="md-ellipsis">
+                Complexidade de tempo
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy", "content.action.edit", "toc.follow"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "mais 1 nesta p\u00e1gina", "search.result.more.other": "# mais nesta p\u00e1gina", "search.result.none": "Nenhum documento encontrado", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="../../../../javascripts/mathjax.js"></script>
+      
+    
+  </body>
+</html>

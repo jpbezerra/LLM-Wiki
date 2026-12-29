@@ -1,0 +1,7376 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Base de conhecimento pessoal — faculdade e estudos">
+      
+      
+        <meta name="author" content="João Pedro Bezerra">
+      
+      
+      
+        <link rel="prev" href="../modelos-nao-supervisionados/">
+      
+      
+        <link rel="next" href="../modelos-de-linguagem-e-nlp/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Deep Learning - LLM Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#deep-learning" class="md-skip">
+          Pular para conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="../../../.." title="LLM Wiki" class="md-header__button md-logo" aria-label="LLM Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LLM Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Deep Learning
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Modo escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Modo escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando busca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/jpbezerra/llm-wiki" title="Ir para repositório" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jpbezerra/llm-wiki
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Abas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Início
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../estudos/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Estudos
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Faculdade
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="LLM Wiki" class="md-nav__button md-logo" aria-label="LLM Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    LLM Wiki
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/jpbezerra/llm-wiki" title="Ir para repositório" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jpbezerra/llm-wiki
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Estudos
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Estudos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/numeros-complexos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NÚMEROS COMPLEXOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/agentes-de-ia/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AGENTES DE IA
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    AGENTES DE IA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_2" id="__nav_2_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HARNESS E CUSTO
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HARNESS E CUSTO
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/harness-e-pi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HARNESS E PI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/engenharia-de-harness-onze-sistemas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENGENHARIA DE HARNESS: ESTUDO DE ONZE SISTEMAS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/otimizacao-tokens-roteamento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OTIMIZAÇÃO DE TOKENS E ROTEAMENTO DE MODELOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/portal-spotify-shunt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PORTAL BY SPOTIFY: 90% MENOS TOKENS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_3" id="__nav_2_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CONTEXTO E MEMÓRIA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CONTEXTO E MEMÓRIA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/engenharia-de-contexto-anthropic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENGENHARIA DE CONTEXTO PARA AGENTES (ANTHROPIC)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/cookbook-ferramentas-contexto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    COOKBOOK: FERRAMENTAS DE CONTEXT ENGINEERING
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/memento-contexto-aprendido/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEMENTO: LLMS QUE GERENCIAM O PRÓPRIO CONTEXTO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/dreaming-memoria-agentes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DREAMING E MEMÓRIA DE AGENTES (LAMIS MUKTA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_4" id="__nav_2_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QUALIDADE E DECISÃO
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    QUALIDADE E DECISÃO
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/fine-tuning-agentico-meta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FINE-TUNING AGÊNTICO: A ABORDAGEM DA META
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/jev-modelos-decisao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    JEV: MODELOS DE DECISÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/camada-de-criterio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAMADA DE CRITÉRIO: JULGAMENTO HUMANO PARA AGENTES
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/agentes-de-ia/travas-pipelines-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TRAVAS PARA PIPELINES DE ML (HUMANOS E AGENTES)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/modelos-para-eventos/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MODELOS DE FUNDAÇÃO PARA EVENTOS
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MODELOS DE FUNDAÇÃO PARA EVENTOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/modelos-para-eventos/arquitetura/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CONCEITO E ARQUITETURA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/modelos-para-eventos/estudos-de-caso/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTUDOS DE CASO: NUBANK, REVOLUT E VISA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/visao-computacional/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VISÃO COMPUTACIONAL
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VISÃO COMPUTACIONAL
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5_2" id="__nav_2_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FUNDAMENTOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    FUNDAMENTOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/geometria/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GEOMETRIA: DA FOTO AO 3D
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/visao-classica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VISÃO CLÁSSICA: BORDAS, SIFT E RANSAC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/modelos-que-enxergam/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MODELOS QUE ENXERGAM: VIT, DINO E VGGT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/imagem-e-texto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IMAGEM E TEXTO: DO CLIP AOS MODELOS QUE CONVERSAM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/movimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MOVIMENTO: FLUXO ÓPTICO E RASTREAMENTO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5_3" id="__nav_2_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TAREFAS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    TAREFAS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/deteccao-yolo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DETECÇÃO DE OBJETOS E YOLO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/rastreamento-de-objetos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RASTREAMENTO DE OBJETOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/segmentacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SEGMENTAÇÃO: DA U-NET AO SAM 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/profundidade-monocular/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PROFUNDIDADE COM UMA FOTO SÓ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/ocr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OCR: LER TEXTO EM IMAGENS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/difusao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MODELOS DE DIFUSÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/gaussian-splatting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NERF E GAUSSIAN SPLATTING
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/visao-computacional/cowtracker2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTUDO DE CASO: COWTRACKER2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/computacao-quantica-ibm/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    COMPUTAÇÃO QUÂNTICA (IBM)
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    COMPUTAÇÃO QUÂNTICA (IBM)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/computacao-quantica-ibm/aula-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AULA 1 - SISTEMAS ÚNICOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/computacao-quantica-ibm/aula-1-qiskit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AULA 1 - IMPLEMENTAÇÃO EM QISKIT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/llm-do-zero/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LLM DO ZERO
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    LLM DO ZERO
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/micrograd-autograd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MICROGRAD E AUTOGRAD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/microgpt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MICROGPT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/makemore/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MAKEMORE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/tokenizacao-bpe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TOKENIZAÇÃO E BPE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/transformer-gpt-nanogpt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TRANSFORMER E GPT (NANOGPT)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/atencao-linear-gated-deltanet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ATENÇÃO LINEAR E GATED DELTANET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/llm-c-kernels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LLM.C: GPT EM C/CUDA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/nanochat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NANOCHAT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/llm-do-zero/autoresearch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AUTORESEARCH
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../estudos/maratona-sbc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PROGRAMAÇÃO COMPETITIVA (REFERÊNCIAS)
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PROGRAMAÇÃO COMPETITIVA (REFERÊNCIAS)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/kmp-automato/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    KMP COMO AUTÔMATO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/offload-cognitivo-programacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OFFLOAD COGNITIVO E PROGRAMAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/editores-telemetria-maratona/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EDITORES DE CÓDIGO NA MARATONA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/divisao-e-conquista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    D&C OPTIMIZATION
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/ufpel-reconstrucao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UFPEL: RECONSTRUINDO UMA CULTURA COMPETITIVA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/raiz-quadrada-batches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RAIZ QUADRADA E BATCHES
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/push-relabel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PUSH-RELABEL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/radix-heap-dijkstra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RADIX HEAP E DIJKSTRA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/maratona-sbc/medianas-crystal-peak/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEDIANAS: CRYSTAL PEAK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/otimizacao-de-joins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OTIMIZAÇÃO DE JOINS (BANCOS DE DADOS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../estudos/bend2-tipos-dependentes-provas-formais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BEND2: TIPOS DEPENDENTES E PROVAS FORMAIS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Faculdade
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Faculdade
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-1/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 1
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-1/calculo-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CÁLCULO 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-1/matematica-discreta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MATEMÁTICA DISCRETA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-1/algebra-vetorial-linear-p-computacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ÁLGEBRA VETORIAL LINEAR P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-2/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 2
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3_2" id="__nav_3_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ALGORITMOS E ESTRUTURAS DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ALGORITMOS E ESTRUTURAS DE DADOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/algoritmos-e-estruturas-de-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ALGORITMOS E ESTRUTURAS DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/algoritmos-e-estruturas-de-dados/c/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3_3" id="__nav_3_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTATÍSTICA PROBABILIDADE P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ESTATÍSTICA PROBABILIDADE P/ COMPUTAÇÃO
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/estatistica-probabilidade-p-computacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTATÍSTICA E PROBABILIDADE P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/estatistica-probabilidade-p-computacao/assuncoes-da-regressao-linear/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assunções da regressão linear
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/estatistica-probabilidade-p-computacao/r/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    R
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/fisica-p-computacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FÍSICA P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/logica-p-computacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LÓGICA P/ COMPUTAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3_6" id="__nav_3_3_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SISTEMAS DIGITAIS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    SISTEMAS DIGITAIS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/sistemas-digitais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SISTEMAS DIGITAIS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-2/sistemas-digitais/assembly/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assembly
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-3/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 3
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4_2" id="__nav_3_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ARQUITETURA DE COMPUTADORES E SISTEMAS OPERACIONAIS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arquitetura de Computadores e Sistemas Operacionais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/introducao-e-desempenho/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introdução, abstração e desempenho
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/arquitetura-de-um-processador/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arquitetura de um processador
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/hierarquia-da-memoria/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hierarquia da memória
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/processadores-paralelos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Processadores paralelos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/introducao-aos-sistemas-operacionais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introdução aos sistemas operacionais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/processos-e-threads/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Processos e threads
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/sincronizacao-e-ipc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sincronização e comunicação entre processos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/arquitetura-de-computadores-e-sistemas-operacionais/gerencia-de-processador/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gerência de processador
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4_3" id="__nav_3_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CONCEPÇÃO DE ARTEFATOS DIGITAIS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CONCEPÇÃO DE ARTEFATOS DIGITAIS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/concepcao-de-artefatos-digitais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepção de Artefatos Digitais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/concepcao-de-artefatos-digitais/grupo-7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grupo 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/desenvolvimento-de-software/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DESENVOLVIMENTO DE SOFTWARE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-3/estruturas-de-dados-orientadas-a-objetos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ESTRUTURAS DE DADOS ORIENTADAS À OBJETOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-4/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 4
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_5" id="__nav_3_5_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/banco-de-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BANCO DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/compiladores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    COMPILADORES
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5_4" id="__nav_3_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INFORMÁTICA TEÓRICA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    INFORMÁTICA TEÓRICA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/informatica-teorica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INFORMÁTICA TEÓRICA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/informatica-teorica/linguagens-regulares/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linguagens regulares
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/informatica-teorica/linguagens-livres-do-contexto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linguagens livres do contexto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/informatica-teorica/tese-de-church-turing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A tese de Church-Turing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/informatica-teorica/decidibilidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decidibilidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/informatica-teorica/redutibilidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Redutibilidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/informatica-teorica/complexidade-de-tempo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Complexidade de tempo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-4/integracao-e-evolucao-de-sistemas-de-informacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INTEGRAÇÃO E EVOLUÇÃO DE SISTEMAS DE INFORMAÇÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 5
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_6" id="__nav_3_6_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 5
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_6_2" id="__nav_3_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APRENDIZAGEM DE MÁQUINA E CIÊNCIA DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_6_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    APRENDIZAGEM DE MÁQUINA E CIÊNCIA DE DADOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APRENDIZAGEM DE MÁQUINA E CIÊNCIA DE DADOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../historia-da-ia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    História da IA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fundamentos-de-machine-learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fundamentos de Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preparacao-dos-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preparação dos dados e tunagem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modelos-supervisionados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelos supervisionados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modelos-nao-supervisionados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelos não supervisionados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#redes-neurais" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redes Neurais
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Redes Neurais">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#anatomia-computacional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Anatomia computacional
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evolucao-dos-modelos-de-neuronio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolução dos modelos de neurônio
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#o-problema-xor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O problema XOR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mlp-multi-layer-perceptron" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MLP (Multi-Layer Perceptron)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MLP (Multi-Layer Perceptron)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arquitetura-e-capacidades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arquitetura e capacidades
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backpropagation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backpropagation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modos-de-aprendizado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modos de aprendizado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#funcoes-de-ativacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Funções de Ativação
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#taxa-de-aprendizado-e-momentum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Taxa de Aprendizado e Momentum
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#generalizacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generalização
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#preparacao-dos-dados-para-deep-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Preparação dos dados para Deep Learning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#redes-neurais-convolucionais-cnns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redes Neurais Convolucionais (CNNs)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Redes Neurais Convolucionais (CNNs)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hiperparametros-e-arquitetura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hiperparâmetros e arquitetura
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pooling-subamostragem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pooling (subamostragem)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modelos-de-sequencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modelos de Sequência
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modelos de Sequência">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#redes-neurais-recorrentes-rnns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redes Neurais Recorrentes (RNNs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#arquiteturas-avancadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arquiteturas avançadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#otimizacao-e-regularizacao-avancada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Otimização e Regularização Avançada
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ataques-adversariais" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ataques Adversariais
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ataques Adversariais">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#taxonomia-dos-ataques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Taxonomia dos ataques
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#estrategias-de-defesa-e-robustez" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Estratégias de defesa e robustez
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#autoencoders-ae" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autoencoders (AE)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Autoencoders (AE)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arquitetura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arquitetura
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bottleneck" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bottleneck
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tipos-de-autoencoders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipos de Autoencoders
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generative-adversarial-networks-gans" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generative Adversarial Networks (GANs)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modelos-de-linguagem-e-nlp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelos de linguagem e NLP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../explicabilidade-de-modelos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explicabilidade de modelos (xAI)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../busca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Busca e busca adversarial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decisoes-sequenciais-e-rl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decisões sequenciais e aprendizagem por reforço
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../projeto-aprendizagem-de-maquina/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projeto Aprendizagem de Máquina
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6_3" id="__nav_3_6_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INTRODUÇÃO À SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_6_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    INTRODUÇÃO À SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introducao-a-sistemas-distribuidos-e-redes-de-computadores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INTRODUÇÃO À SISTEMAS DISTRIBUÍDOS E REDES DE COMPUTADORES
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6_3_2" id="__nav_3_6_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projeto Packet Tracer
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_3_6_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Projeto Packet Tracer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projeto Packet Tracer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/enunciado-do-projeto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Enunciado do Projeto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e1-design-fisico-e-topologia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E1 - Design Físico e Topologia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e2-design-de-enderecamento-vlsm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E2 - Design de Endereçamento VLSM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e3-design-de-segmentacao-vlans-e-dhcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E3 - Design de Segmentação (VLANs e DHCP)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e4-roteamento-inter-vlan-e-conectividade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E4 - Roteamento Inter-VLAN e Conectividade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/e5-apresentacao-final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E5 - Apresentação Final
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introducao-a-sistemas-distribuidos-e-redes-de-computadores/projeto-packet-tracer/referencias-bibliograficas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Referências Bibliográficas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metodologia-e-expressao-tecnico-cientifica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    METODOLOGIA E EXPRESSÃO TÉCNICO-CIENTÍFICA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../paradigmas-de-linguagens-computacionais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PARADIGMAS DE LINGUAGENS COMPUTACIONAIS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-6/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 6
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_7" id="__nav_3_7_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 6
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-6/empreendimentos-em-informatica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EMPREENDIMENTOS EM INFORMÁTICA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-6/engenharia-de-requisitos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENGENHARIA DE REQUISITOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-6/informatica-e-sociedade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    INFORMÁTICA E SOCIEDADE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-6/topicos-avancados-em-si-3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TÓPICOS AVANÇADOS EM SI 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../periodo-7/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PERÍODO 7
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_8" id="__nav_3_8_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PERÍODO 7
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/analise-e-especificacao-avancada-de-requisitos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ANÁLISE E ESPECIFICAÇÃO AVANÇADA DE REQUISITOS DE SISTEMAS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/data-warehousing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DATA WAREHOUSING
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/fundamentos-de-testes-de-software/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FUNDAMENTOS DE TESTES DE SOFTWARE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/redes-neurais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REDES NEURAIS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/tecnologia-diversidade-equidade-e-inclusao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TECNOLOGIA, DIVERSIDADE, EQUIDADE E INCLUSÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../periodo-7/sistemas-de-apoio-a-decisao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SISTEMAS DE APOIO A DECISÃO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#redes-neurais" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redes Neurais
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Redes Neurais">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#anatomia-computacional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Anatomia computacional
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evolucao-dos-modelos-de-neuronio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evolução dos modelos de neurônio
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#o-problema-xor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O problema XOR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mlp-multi-layer-perceptron" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MLP (Multi-Layer Perceptron)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MLP (Multi-Layer Perceptron)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arquitetura-e-capacidades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arquitetura e capacidades
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backpropagation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backpropagation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modos-de-aprendizado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modos de aprendizado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#funcoes-de-ativacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Funções de Ativação
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#taxa-de-aprendizado-e-momentum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Taxa de Aprendizado e Momentum
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#generalizacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generalização
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#preparacao-dos-dados-para-deep-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Preparação dos dados para Deep Learning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#redes-neurais-convolucionais-cnns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redes Neurais Convolucionais (CNNs)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Redes Neurais Convolucionais (CNNs)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hiperparametros-e-arquitetura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hiperparâmetros e arquitetura
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pooling-subamostragem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pooling (subamostragem)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modelos-de-sequencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modelos de Sequência
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modelos de Sequência">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#redes-neurais-recorrentes-rnns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Redes Neurais Recorrentes (RNNs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#arquiteturas-avancadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arquiteturas avançadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#otimizacao-e-regularizacao-avancada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Otimização e Regularização Avançada
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ataques-adversariais" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ataques Adversariais
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ataques Adversariais">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#taxonomia-dos-ataques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Taxonomia dos ataques
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#estrategias-de-defesa-e-robustez" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Estratégias de defesa e robustez
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#autoencoders-ae" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autoencoders (AE)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Autoencoders (AE)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arquitetura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arquitetura
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bottleneck" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bottleneck
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tipos-de-autoencoders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipos de Autoencoders
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generative-adversarial-networks-gans" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generative Adversarial Networks (GANs)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/jpbezerra/llm-wiki/edit/main/docs/faculdade/periodo-5/aprendizagem-de-maquina-e-ciencia-de-dados/deep-learning.md" title="Editar esta página" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="deep-learning">DEEP LEARNING<a class="headerlink" href="#deep-learning" title="Permanent link">&para;</a></h1>
+<p>Deep Learning é um tipo de Machine Learning que usa redes neurais artificiais com muitas camadas (profundas) para imitar o cérebro humano, aprendendo padrões complexos diretamente de grandes volumes de dados, sem precisar de programação explícita para cada tarefa. Isso permite que máquinas identifiquem, classifiquem e prevejam informações de forma autônoma e precisa.</p>
+<h2 id="redes-neurais">Redes Neurais<a class="headerlink" href="#redes-neurais" title="Permanent link">&para;</a></h2>
+<p>As redes neurais representam um paradigma projetado para emular a capacidade do cérebro humano de adquirir e armazenar conhecimento experimental. Biologicamente, o cérebro opera através de componentes estruturais lentos, mas compensa isso com interconectividade densa e processamento massivamente paralelo.</p>
+<h3 id="anatomia-computacional">Anatomia computacional<a class="headerlink" href="#anatomia-computacional" title="Permanent link">&para;</a></h3>
+<p>A modelagem matemática abstrai a complexidade bioquímica do neurônio biológico em componentes funcionais diretos:</p>
+<ul>
+<li><strong>Sinapses e pesos (<span class="arithmatex">\(w_{kj}\)</span>)</strong>: no sistema biológico, a sinapse é a junção onde o sinal é transmitido. No modelo artificial, cada conexão de entrada <span class="arithmatex">\(x_j\)</span> para um neurônio <span class="arithmatex">\(k\)</span> é multiplicada por um peso <span class="arithmatex">\(w_{kj}\)</span>, cujo valor determina a intensidade e o sinal (excitatório se positivo, inibitório se negativo) da conexão.</li>
+<li>
+<p><strong>Soma (agregador linear)</strong>: o corpo celular (soma) biológico integra os sinais recebidos. Matematicamente, isso corresponde à soma ponderada das entradas mais um termo de viés (<em>bias</em>):</p>
+<div class="arithmatex">\[v_k = \sum_{j=1}^{m} w_{kj}x_j + b_k\]</div>
+<details class="note">
+<summary>Imagem de referência (fórmula do agregador linear)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20151.webp" /></p>
+</details>
+</li>
+<li>
+<p><strong>Bias (<span class="arithmatex">\(b_k\)</span>)</strong>: age como um peso conectado a uma entrada fixa de <span class="arithmatex">\(+1\)</span>, permitindo que o hiperplano de decisão seja deslocado da origem, o que aumenta a flexibilidade do modelo.</p>
+</li>
+<li><strong>Função de ativação (<span class="arithmatex">\(\varphi(\cdot)\)</span>)</strong>: define a saída do neurônio em resposta ao campo local induzido <span class="arithmatex">\(v_k\)</span>, introduzindo a não linearidade essencial para que a rede possa resolver problemas complexos.</li>
+</ul>
+<h3 id="evolucao-dos-modelos-de-neuronio">Evolução dos modelos de neurônio<a class="headerlink" href="#evolucao-dos-modelos-de-neuronio" title="Permanent link">&para;</a></h3>
+<p><strong>Modelo de McCulloch-Pitts</strong>: o primeiro passo formal. É um modelo de limiar binário ("tudo ou nada") — se a soma ponderada excede um limiar <span class="arithmatex">\(T\)</span> (threshold do neurônio), a saída é 1; caso contrário, é 0:</p>
+<div class="arithmatex">\[o^{k+1} = \begin{cases} 1 &amp; \text{se } \sum_{i=1}^{n} w_i x_i^k \geq T \\ 0 &amp; \text{se } \sum_{i=1}^{n} w_i x_i^k &lt; T \end{cases}\]</div>
+<p>Um exemplo clássico é a "célula de memória": uma entrada excitatória de peso <span class="arithmatex">\(+1\)</span> e uma inibitória de peso <span class="arithmatex">\(-1\)</span> conectadas a um neurônio com <span class="arithmatex">\(T=1\)</span> e uma conexão recorrente de peso <span class="arithmatex">\(1\)</span>, produzindo <span class="arithmatex">\(o^{k+1} = x^k\)</span> (o neurônio "lembra" a última entrada excitatória, a menos que seja inibida).</p>
+<details class="note">
+<summary>Imagem de referência (fórmula do limiar e diagrama da célula de memória de McCulloch-Pitts)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20152.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20153.webp" /></p>
+</details>
+<p>Sua limitação central é não possuir um mecanismo de aprendizado intrínseco: os pesos precisavam ser calculados analiticamente para realizar funções lógicas (AND, OR, NOT). Por exemplo, para <span class="arithmatex">\(x=[1,1,0,1]\)</span>, <span class="arithmatex">\(w=[1,-1,1,1]\)</span> e <span class="arithmatex">\(T=0\)</span>: <span class="arithmatex">\(x \cdot w = 1\cdot1 + 1\cdot(-1) + 0\cdot1 + 1\cdot1 = 1 \geq 0 \Rightarrow o=1\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (exemplo numérico e diagrama genérico de <span class="arithmatex">\(n\)</span> entradas com pesos fixos <span class="arithmatex">\(\pm1\)</span>)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20154.webp" /></p>
+</details>
+<p><strong>Perceptron de Rosenblatt</strong>: introduziu a regra de aprendizado que faltava no modelo anterior. É construído sobre o modelo de McCulloch-Pitts, mas com pesos ajustáveis via treinamento supervisionado, definindo um hiperplano de decisão no espaço <span class="arithmatex">\(m\)</span>-dimensional. O neurônio calcula a soma ponderada das entradas mais o viés <span class="arithmatex">\(v = \sum_{i=1}^{m} w_i x_i + b\)</span>, aplicando em seguida um limitador rígido (<em>hard limiter</em>) <span class="arithmatex">\(\varphi(\cdot)\)</span> para produzir uma saída <span class="arithmatex">\(+1\)</span> (campo induzido positivo) ou <span class="arithmatex">\(-1\)</span> (campo induzido negativo), classificando os estímulos em duas classes.</p>
+<details class="note">
+<summary>Imagem de referência (diagrama do perceptron com bias e fórmula de v)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20155.webp" /></p>
+</details>
+<p>Existe também um viés, que tem o efeito de deslocar a fronteira de decisão para longe da origem — matematicamente, o bias pode ser tratado como um peso sináptico <span class="arithmatex">\(w_0 = b\)</span> conectado a uma entrada fixa de valor <span class="arithmatex">\(+1\)</span>, de modo que <span class="arithmatex">\(v(n) = \sum_{i=0}^{m} w_i(n)x_i(n) = \mathbf{w}^T(n)\mathbf{x}(n)\)</span>, com <span class="arithmatex">\(\mathbf{x}(n) = [+1, x_1(n), \dots, x_m(n)]^T\)</span> e <span class="arithmatex">\(\mathbf{w}(n) = [b, w_1(n), \dots, w_m(n)]^T\)</span>, onde <span class="arithmatex">\(n\)</span> denota o time-step na aplicação do algoritmo.</p>
+<details class="note">
+<summary>Imagem de referência (notação vetorial com bias incorporado como w0)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20156.webp" /></p>
+</details>
+<p><strong>Interpretação geométrica</strong>: o perceptron define uma região de decisão separada por um hiperplano, definido pela equação <span class="arithmatex">\(wx + b = 0\)</span> — por exemplo, em 2D, <span class="arithmatex">\(w_1x_1 + w_2x_2 + b = 0\)</span> separa o plano em duas regiões, Classe <span class="arithmatex">\(\mathscr{C}_1\)</span> e Classe <span class="arithmatex">\(\mathscr{C}_2\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (fronteira de decisão linear separando duas classes)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20157.webp" /></p>
+</details>
+<p>A fronteira de decisão é o conjunto de pontos onde o perceptron está "indeciso", ou seja, onde <span class="arithmatex">\(wx + b = 0\)</span>. Reorganizando essa equação: <span class="arithmatex">\(w_2x_2 = -w_1x_1 - b \Rightarrow x_2 = -(w_1/w_2)x_1 - (b/w_2)\)</span>, que tem a forma <span class="arithmatex">\(y = mx + c\)</span> de uma reta, onde <span class="arithmatex">\(m = -w_1/w_2\)</span> é o coeficiente angular e <span class="arithmatex">\(c = -b/w_2\)</span> é o coeficiente linear.</p>
+<details class="note">
+<summary>Imagem de referência (reorganização algébrica da fronteira de decisão)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20158.webp" /></p>
+</details>
+<p>O vetor de pesos é perpendicular à reta de decisão, o bias controla a distância da reta até a origem, e o lado da reta determina a classe representada por cada região.</p>
+<p><strong>Perceptron Learning Rule</strong>: para que o perceptron classifique corretamente exemplos <span class="arithmatex">\(x\)</span> como pertencentes a <span class="arithmatex">\(C_1\)</span> ou <span class="arithmatex">\(C_2\)</span>, é necessário encontrar os pesos sinápticos <span class="arithmatex">\(w\)</span> e <span class="arithmatex">\(b\)</span> através de um processo iterativo de correção de erros — a Perceptron Learning Rule, ou Perceptron Convergence Algorithm. Esse procedimento e o próprio perceptron só funcionam corretamente se as classes <span class="arithmatex">\(C_1\)</span> e <span class="arithmatex">\(C_2\)</span> forem <strong>linearmente separáveis</strong> — ou seja, separáveis por uma única fronteira reta, diferentemente de um par de padrões não linearmente separáveis, que exigiriam uma fronteira curva ou múltiplas retas.</p>
+<details class="note">
+<summary>Imagem de referência (padrões linearmente separáveis vs. não linearmente separáveis)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20159.webp" /></p>
+</details>
+<p>Dados dois conjuntos de vetores de treinamento <span class="arithmatex">\(H_1\)</span> e <span class="arithmatex">\(H_2\)</span> (pertencentes a <span class="arithmatex">\(C_1\)</span> e <span class="arithmatex">\(C_2\)</span>, respectivamente), treina-se o perceptron iterativamente, ajustando os pesos <span class="arithmatex">\(w\)</span> e <span class="arithmatex">\(b\)</span> com a Perceptron Learning Rule, até que convirjam e formem um hiperplano de separação tal que <span class="arithmatex">\(w^Tx \geq 0\)</span> para todo <span class="arithmatex">\(x \in C_1\)</span> e <span class="arithmatex">\(w^Tx &lt; 0\)</span> para todo <span class="arithmatex">\(x \in C_2\)</span>. Se os dados forem linearmente separáveis, o algoritmo converge em um número finito de iterações; caso contrário, oscila indefinidamente.</p>
+<p>O algoritmo completo é:</p>
+<ol>
+<li><strong>Inicialização</strong>: os pesos <span class="arithmatex">\(\mathbf{w} = [w_1, w_2, \dots, w_n]\)</span> e o bias <span class="arithmatex">\(b\)</span> são inicializados com valores aleatórios pequenos; a taxa de aprendizado <span class="arithmatex">\(\eta\)</span> é definida geralmente entre <span class="arithmatex">\(0.1\)</span> e <span class="arithmatex">\(1.0\)</span>.</li>
+<li><strong>Para cada exemplo de treinamento</strong>, calcula-se:<ul>
+<li>a saída do perceptron, <span class="arithmatex">\(y = \text{sgn}(\mathbf{w}\cdot\mathbf{x} + b)\)</span>;</li>
+<li>o erro (diferença entre o rótulo desejado <span class="arithmatex">\(d\)</span> e a saída obtida <span class="arithmatex">\(y\)</span>), <span class="arithmatex">\(e = d - y = d - \text{sgn}(\mathbf{w}\cdot\mathbf{x} + b)\)</span>;</li>
+<li>o ajuste nos pesos: <span class="arithmatex">\(\mathbf{w}_{k+1} = \mathbf{w}_k + \eta e\mathbf{x}\)</span> e <span class="arithmatex">\(b_{k+1} = b_k + \eta e x_0\)</span> (com <span class="arithmatex">\(x_0 = 1\)</span>), ou seja, <span class="arithmatex">\(b_{k+1} = b_k + \eta e\)</span>.</li>
+</ul>
+</li>
+<li><strong>Repete-se até a convergência</strong>, isto é, até que todos os exemplos sejam classificados corretamente.</li>
+</ol>
+<details class="note">
+<summary>Imagem de referência (algoritmo completo da Perceptron Learning Rule)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20160.webp" /></p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Exemplo</p>
+<p>Para <span class="arithmatex">\(\mathbf{x}=[2,3]\)</span>, <span class="arithmatex">\(d=1\)</span>, <span class="arithmatex">\(\mathbf{w}=[0{,}1, -0{,}2]\)</span>, <span class="arithmatex">\(b=0{,}3\)</span> e <span class="arithmatex">\(\eta=0{,}5\)</span>:</p>
+<div class="arithmatex">\[y = \text{sgn}(\mathbf{w}\cdot\mathbf{x}+b) = \text{sgn}(0{,}2 - 0{,}6 + 0{,}3) = \text{sgn}(-0{,}1) = -1\]</div>
+<p>O erro é <span class="arithmatex">\(e = d - y = 1 - (-1) = 2\)</span>. Atualizando os pesos:</p>
+<div class="arithmatex">\[\mathbf{w}_{k+1} = \mathbf{w}_k + \eta e\mathbf{x} = [0{,}1, -0{,}2] + 0{,}5\cdot2\cdot[2,3] = [2{,}1,\; 2{,}8]\]</div>
+<div class="arithmatex">\[b_{k+1} = b_k + \eta e = 0{,}3 + 0{,}5\cdot2 = 1{,}3\]</div>
+<p>Reclassificando com os novos parâmetros: <span class="arithmatex">\(y = \text{sgn}(2{,}1\cdot2 + 2{,}8\cdot3 + 1{,}3) = \text{sgn}(13{,}9) = +1\)</span> — o exemplo de treino passa a ser classificado corretamente.</p>
+<details class="note">
+<summary>Imagem de referência (exemplo numérico passo a passo)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20161.webp" /></p>
+</details>
+</div>
+<p><strong>Outras regras de aprendizado</strong> propostas na literatura clássica de redes neurais:</p>
+<ul>
+<li>
+<p><strong>Hebbian Learning Rule</strong>: o sinal de aprendizado é igual à própria saída do neurônio, em vez da sua diferença em relação à saída esperada: <span class="arithmatex">\(\mathbf{w}_{k+1} = \mathbf{w}_k + \eta r\mathbf{x}\)</span>, onde <span class="arithmatex">\(r = f(\mathbf{w}\cdot x)\)</span> (ao invés de <span class="arithmatex">\(e = d - f(\mathbf{w}\cdot x + b)\)</span>). Representa um aprendizado não supervisionado puramente <em>feedforward</em>.</p>
+<details class="note">
+<summary>Imagem de referência (Hebbian Learning Rule)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20162.webp" /></p>
+</details>
+</li>
+<li>
+<p><strong>Delta Learning Rule</strong>: válida apenas para funções de ativação contínuas e no modo de treinamento supervisionado. O sinal de aprendizado, chamado delta, é definido como <span class="arithmatex">\(r = [d - f(\mathbf{w}\cdot x + b)]f'(\mathbf{w}\cdot x + b)\)</span>, onde <span class="arithmatex">\(f'(\mathbf{w}\cdot x + b)\)</span> é a derivada de <span class="arithmatex">\(f(\text{net})\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (Delta Learning Rule)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20163.webp" /></p>
+</details>
+</li>
+<li>
+<p>Widrow-Hoff Learning Rule (LMS — <em>Least Mean Square</em>): foca na minimização do MSE e opera sobre a saída linear, antes da função de ativação degrau. A regra define uma superfície de erro parabólica no espaço de pesos, e o ajuste é feito na direção oposta ao gradiente do erro (<span class="arithmatex">\(\nabla E\)</span>), descendo a encosta da superfície de erro em direção ao mínimo global. Aplicável ao treinamento supervisionado, minimiza o erro quadrático entre a saída desejada e o valor de ativação <span class="arithmatex">\(\mathbf{w}\cdot\mathbf{x}\)</span> do neurônio; o sinal de aprendizado é definido como <span class="arithmatex">\(r = d - \mathbf{w}\cdot\mathbf{x}\)</span>, resultando em <span class="arithmatex">\(\mathbf{w}_{k+1} = \mathbf{w}_k + \eta r\mathbf{x} = \mathbf{w}_k + \eta(d - \mathbf{w}\cdot\mathbf{x})\mathbf{x}\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (Widrow-Hoff / LMS Learning Rule)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20164.webp" /></p>
+</details>
+</li>
+<li>
+<p><strong>Correlation Learning Rule</strong>: caso particular da Hebbian em que o sinal de aprendizado é o próprio rótulo desejado, <span class="arithmatex">\(r = d\)</span>, resultando em <span class="arithmatex">\(\mathbf{w}_{k+1} = \mathbf{w}_k + \eta r\mathbf{x} = \mathbf{w}_k + \eta d\mathbf{x}\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (Correlation Learning Rule)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20165.webp" /></p>
+</details>
+</li>
+<li>
+<p><strong>Winner-Take-All Learning Rule</strong>: exemplo de aprendizado competitivo não supervisionado, tipicamente usado para aprender propriedades estatísticas das entradas. Dado um conjunto de neurônios, aquele com a resposta máxima para uma entrada <span class="arithmatex">\(\mathbf{x}\)</span> é declarado vencedor, e apenas seu vetor de pesos <span class="arithmatex">\(\mathbf{w}_m\)</span> é ajustado: <span class="arithmatex">\(\mathbf{w}_{m,k+1} = \mathbf{w}_{m,k} + \eta(\mathbf{x} - \mathbf{w}_m)\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (Winner-Take-All Learning Rule)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20166.webp" /></p>
+</details>
+</li>
+</ul>
+<h3 id="o-problema-xor">O problema XOR<a class="headerlink" href="#o-problema-xor" title="Permanent link">&para;</a></h3>
+<p>Foi provado matematicamente que o perceptron simples (<em>Single Layer Perceptron</em>) não consegue resolver problemas que não sejam linearmente separáveis, como o exemplo clássico da função XOR: ela requer duas retas de decisão para separar as classes, o que é impossível para um único neurônio linear. Essa limitação desanimou a pesquisa em redes neurais por anos, contribuindo para o primeiro inverno da IA (ver <a href="../historia-da-ia/#desafios-e-o-primeiro-inverno-da-ia">História da IA</a>). A solução reside na adição de camadas intermediárias, criando o <strong>Multilayer Perceptron (MLP)</strong>.</p>
+<h2 id="mlp-multi-layer-perceptron">MLP (Multi-Layer Perceptron)<a class="headerlink" href="#mlp-multi-layer-perceptron" title="Permanent link">&para;</a></h2>
+<h3 id="arquitetura-e-capacidades">Arquitetura e capacidades<a class="headerlink" href="#arquitetura-e-capacidades" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Camadas ocultas</strong>: neurônios entre a entrada e a saída que não têm contato direto com o ambiente externo. Extraem features de ordem superior e constroem representações internas dos dados.</li>
+<li><strong>Não linearidade</strong>: se os neurônios ocultos fossem lineares, a rede colapsaria matematicamente em um único Perceptron Linear. As funções de ativação não lineares permitem que a rede modele fronteiras de decisão complexas e arbitrárias.</li>
+<li><strong>Aproximador universal</strong>: uma MLP com apenas uma camada oculta (com número suficiente de neurônios) e funções de ativação sigmoidais pode aproximar qualquer função contínua com precisão arbitrária.</li>
+</ul>
+<p>Um exemplo simples de arquitetura: uma camada de entrada com dois nós de entrada (<span class="arithmatex">\(x_1\)</span>, <span class="arithmatex">\(x_2\)</span>) e um nó de bias, uma camada oculta com dois neurônios (<span class="arithmatex">\(h_1\)</span>, <span class="arithmatex">\(h_2\)</span>), e uma camada de saída com um neurônio (<span class="arithmatex">\(y_k\)</span>), conectados por pesos <span class="arithmatex">\(w_{ij}\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (exemplo de arquitetura MLP com 2 entradas, 1 camada oculta e 1 saída)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20167.webp" /></p>
+</details>
+<h3 id="backpropagation">Backpropagation<a class="headerlink" href="#backpropagation" title="Permanent link">&para;</a></h3>
+<p>É o método padrão para treinar MLPs, resolvendo o problema de como ajustar os pesos das camadas ocultas. O treinamento ocorre em duas fases distintas para cada exemplo:</p>
+<ol>
+<li><strong>Fase Forward (Propagação)</strong>: os pesos sinápticos ficam fixos. O sinal de entrada entra na rede e se propaga camada por camada até a saída; cada neurônio calcula seu campo local induzido (soma ponderada mais viés) e aplica a função de ativação não linear, cujo resultado serve de entrada para a próxima camada. Nenhuma alteração nos pesos ocorre aqui — apenas os estados de ativação são calculados.</li>
+<li><strong>Fase Backward (Retropropagação)</strong>: é onde o aprendizado ocorre de fato.<ol>
+<li>Calcula-se o erro, comparando a saída da rede com a resposta desejada.</li>
+<li>Propaga-se o erro de trás para frente (da saída para a entrada), calculando o gradiente local de cada neurônio.</li>
+<li>Ajustam-se os pesos para minimizar o erro — o cálculo é direto para a camada de saída, mas mais complexo para as camadas ocultas, onde o erro deve ser distribuído recursivamente com base nos pesos e na derivada da função de ativação.</li>
+</ol>
+</li>
+</ol>
+<details class="note">
+<summary>Imagem de referência (fluxo de sinal entre neurônio oculto j e neurônio de saída k, com erro ek(n) calculado a partir de dk(n))</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20168.webp" /></p>
+</details>
+<h3 id="modos-de-aprendizado">Modos de aprendizado<a class="headerlink" href="#modos-de-aprendizado" title="Permanent link">&para;</a></h3>
+<p>A forma como apresentamos os dados e atualizamos os pesos afeta significativamente a convergência e a qualidade da solução.</p>
+<table>
+<thead>
+<tr>
+<th>Modo</th>
+<th>Quando ajusta os pesos</th>
+<th>Função de custo</th>
+<th>Vantagens</th>
+<th>Desvantagens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Batch Learning</strong></td>
+<td>Após apresentar todos os <span class="arithmatex">\(N\)</span> exemplos (1 época)</td>
+<td>Erro médio quadrático sobre toda a época (<span class="arithmatex">\(E_{av}\)</span>)</td>
+<td>Estimativa precisa do gradiente (converge para um mínimo local em condições simples); permite paralelização</td>
+<td>Requer muito armazenamento; pode ser lento com datasets grandes e redundantes</td>
+</tr>
+<tr>
+<td><strong>Online Learning</strong></td>
+<td>Após cada exemplo individual</td>
+<td>Erro instantâneo (<span class="arithmatex">\(E(n)\)</span>)</td>
+<td>Caráter estocástico torna menos provável ficar presa em mínimos locais; requer menos memória</td>
+<td>Caminho ruidoso (ziguezagueante) em direção ao mínimo; difícil de paralelizar</td>
+</tr>
+</tbody>
+</table>
+<h3 id="funcoes-de-ativacao">Funções de Ativação<a class="headerlink" href="#funcoes-de-ativacao" title="Permanent link">&para;</a></h3>
+<p>Para que o gradiente seja calculado e o backpropagation funcione, a função de ativação precisa ser diferenciável em todos os pontos.</p>
+<table>
+<thead>
+<tr>
+<th>Função</th>
+<th>Faixa de saída</th>
+<th>Características</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sigmoide (Logística)</strong></td>
+<td><span class="arithmatex">\((0, 1)\)</span></td>
+<td>Historicamente a mais usada; interpretada como taxa de disparo neuronal</td>
+</tr>
+<tr>
+<td><strong>Tangente Hiperbólica</strong></td>
+<td><span class="arithmatex">\((-1, 1)\)</span></td>
+<td>Permite valores negativos, podendo acelerar a convergência em relação à sigmoide</td>
+</tr>
+<tr>
+<td><strong>ReLU</strong></td>
+<td><span class="arithmatex">\([0, \infty)\)</span></td>
+<td>Computacionalmente eficiente; evita o desaparecimento do gradiente para valores positivos</td>
+</tr>
+<tr>
+<td><strong>Leaky ReLU</strong></td>
+<td><span class="arithmatex">\((-\infty, \infty)\)</span></td>
+<td>Permite um pequeno gradiente mesmo quando a unidade não está ativa, evitando neurônios mortos</td>
+</tr>
+<tr>
+<td><strong>Linear</strong></td>
+<td><span class="arithmatex">\((-\infty, \infty)\)</span></td>
+<td>Sem transformação não linear; usada na camada de saída para regressão</td>
+</tr>
+<tr>
+<td><strong>Softmax</strong></td>
+<td><span class="arithmatex">\((0,1)\)</span>, somando 1</td>
+<td>Usada na saída para classificação multiclasse; transforma saídas em distribuição de probabilidade</td>
+</tr>
+<tr>
+<td><strong>ELU</strong></td>
+<td><span class="arithmatex">\((-\alpha, \infty)\)</span></td>
+<td>Variação da ReLU que resolve neurônios mortos; para valores negativos usa uma exponencial, mais custosa computacionalmente, mas introduz robustez ao ruído</td>
+</tr>
+<tr>
+<td><strong>Maxout</strong></td>
+<td>—</td>
+<td>Generaliza ReLU e Leaky ReLU; calcula o máximo entre múltiplas funções lineares, aprendendo a própria forma da ativação</td>
+</tr>
+</tbody>
+</table>
+<p>As fórmulas de cada função de ativação:</p>
+<div class="arithmatex">\[\text{Sigmoide: } \varphi_j(v_j(n)) = \frac{1}{1+\exp(-av_j(n))}, \quad a&gt;0 \qquad\qquad \text{Tanh: } \varphi_j(v_j(n)) = a\tanh(bv_j(n))\]</div>
+<div class="arithmatex">\[\text{ReLU: } \varphi(v) = \max(0,v) \qquad\qquad \text{Leaky ReLU: } \varphi(v) = \max(\alpha v, v),\ \alpha \text{ pequeno (ex: 0.01)}\]</div>
+<div class="arithmatex">\[\text{Linear: } \phi(v) = v \qquad\qquad \text{Softmax: } \varphi_i(v) = \frac{e^{v_i}}{\sum_k e^{v_k}}\]</div>
+<div class="arithmatex">\[\text{ELU: } \phi(x) = \begin{cases} x &amp; \text{se } x \geq 0 \\ \alpha(e^x-1) &amp; \text{se } x &lt; 0 \end{cases} \qquad\qquad \text{Maxout: } \phi(x) = \max(w_1^Tx+b_1,\ w_2^Tx+b_2)\]</div>
+<details class="note">
+<summary>Imagem de referência (fórmulas e gráficos de cada função de ativação)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20169.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20170.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20171.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20172.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20173.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20174.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20175.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20176.webp" /></p>
+</details>
+<p><strong>Comparação geral:</strong></p>
+<details class="note">
+<summary>Imagem de referência (gráficos comparativos de sigmoid, tanh, ReLU, Leaky ReLU, Maxout e ELU)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20177.webp" /></p>
+</details>
+<h3 id="taxa-de-aprendizado-e-momentum">Taxa de Aprendizado e Momentum<a class="headerlink" href="#taxa-de-aprendizado-e-momentum" title="Permanent link">&para;</a></h3>
+<p>O algoritmo Backpropagation é uma aplicação do método de Gradient Descent, e sua eficiência depende de como navegamos na superfície de erro.</p>
+<ul>
+<li><strong>Taxa de aprendizado</strong>: determina o tamanho do passo na direção oposta ao gradiente. Pequena demais, a convergência é suave mas extremamente lenta; grande demais, a rede aprende rápido, mas pode se tornar instável, oscilando em torno do mínimo ou até divergindo.</li>
+<li>
+<p><strong>Momentum (<span class="arithmatex">\(\alpha\)</span>)</strong>: para evitar oscilações e acelerar o aprendizado em regiões planas da superfície de erro, modifica-se a regra de atualização adicionando uma fração da alteração de peso anterior — como um objeto com massa descendo uma colina, ganhando inércia:</p>
+<div class="arithmatex">\[\Delta w_{ji}(n) = \alpha \Delta w_{ji}(n-1) + \eta\delta_j(n)y_i(n)\]</div>
+<details class="note">
+<summary>Imagem de referência (fórmula da regra de atualização com momentum)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20178.webp" /></p>
+</details>
+<p><span class="arithmatex">\(\alpha\)</span> é geralmente um número positivo, a constante de momento, que suaviza a trajetória no espaço de pesos.</p>
+</li>
+</ul>
+<h3 id="generalizacao">Generalização<a class="headerlink" href="#generalizacao" title="Permanent link">&para;</a></h3>
+<p>O objetivo final de uma rede neural não é zerar o erro de treinamento, mas sim ter bom desempenho em dados nunca vistos (generalização).</p>
+<div class="admonition warning">
+<p class="admonition-title">Overfitting em redes neurais</p>
+<p>Se a rede for treinada por tempo demais, ela começará a memorizar o ruído dos dados de treinamento: o erro de treino continua caindo, mas o erro no conjunto de validação começa a subir. A técnica de <strong>Early Stopping</strong> monitora o erro de validação durante o treinamento e interrompe o processo assim que ele começa a aumentar, mesmo que o erro de treino continue diminuindo — evitando o overfitting.</p>
+</div>
+<p><strong>Critérios de parada</strong>: como não há uma regra única, usa-se geralmente uma combinação de: o erro médio quadrático cair abaixo de um limiar pequeno; a norma do vetor gradiente ser suficientemente pequena (indicando um mínimo); ou a taxa de mudança do erro ser muito pequena (estagnação).</p>
+<h2 id="preparacao-dos-dados-para-deep-learning">Preparação dos dados para Deep Learning<a class="headerlink" href="#preparacao-dos-dados-para-deep-learning" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Dados estruturados</strong>: MLPs tradicionais funcionam bem com dados tabulares. É crucial reescalar os atributos para uma escala padrão, evitando que variáveis com magnitudes grandes dominem a função de custo em relação a variáveis pequenas. Técnicas comuns incluem a normalização Min-Max e o Z-Score.</li>
+<li><strong>Dados não estruturados</strong>: para entradas como pixels de imagens ou sequências de texto, as MLPs falham, pois não capturam a estrutura espacial ou temporal dos dados. O Deep Learning introduz arquiteturas específicas para essas modalidades — CNNs e modelos de sequência, vistas a seguir.</li>
+</ul>
+<h2 id="redes-neurais-convolucionais-cnns">Redes Neurais Convolucionais (CNNs)<a class="headerlink" href="#redes-neurais-convolucionais-cnns" title="Permanent link">&para;</a></h2>
+<p>São especializadas no processamento de dados com topologia de grade (como imagens), explorando correlações espaciais locais.</p>
+<p><strong>Operação de convolução</strong>: em vez de pesos fixos para cada entrada, a CNN aprende filtros (ou <em>kernels</em>) que deslizam sobre a imagem. Uma convolução é um filtro espacial que opera sobre uma vizinhança <span class="arithmatex">\(S\)</span> ao redor de um ponto para gerar um valor de saída — matematicamente, para uma imagem <span class="arithmatex">\(I\)</span> e um kernel <span class="arithmatex">\(g\)</span>, <span class="arithmatex">\(J(i) = (I * g)(i)\)</span>.</p>
+<p>Propriedades que tornam as CNNs robustas:</p>
+<ul>
+<li><strong>Campos receptivos locais</strong>: cada neurônio se conecta apenas a uma pequena região da entrada, capturando características locais.</li>
+<li><strong>Compartilhamento de pesos</strong>: o mesmo filtro é aplicado a toda a imagem — se ele aprende a detectar uma borda vertical, detectará essa borda em qualquer parte da imagem. Isso reduz drasticamente o número de parâmetros livres.</li>
+<li><strong>Subamostragem (pooling)</strong>: reduz a dimensionalidade e introduz invariância a pequenas translações.</li>
+</ul>
+<h3 id="hiperparametros-e-arquitetura">Hiperparâmetros e arquitetura<a class="headerlink" href="#hiperparametros-e-arquitetura" title="Permanent link">&para;</a></h3>
+<p>Uma camada convolucional transforma um volume de entrada (<span class="arithmatex">\(W_i \times H_i \times D_i\)</span>) em um volume de saída com base em quatro características:</p>
+<ul>
+<li><strong>Filtros (<span class="arithmatex">\(K\)</span>)</strong>: número de mapas de características a aprender.</li>
+<li><strong>Tamanho do kernel (<span class="arithmatex">\(F\)</span>)</strong>: dimensão espacial do filtro.</li>
+<li><strong>Stride (<span class="arithmatex">\(S\)</span>)</strong>: o passo do deslizamento do filtro; passos maiores reduzem a dimensão espacial da saída.</li>
+<li><strong>Padding (<span class="arithmatex">\(P\)</span>)</strong>: adição de bordas para manter as dimensões espaciais.</li>
+</ul>
+<h3 id="pooling-subamostragem">Pooling (subamostragem)<a class="headerlink" href="#pooling-subamostragem" title="Permanent link">&para;</a></h3>
+<p>Geralmente inserido após convoluções para reduzir o custo computacional e controlar overfitting.</p>
+<ul>
+<li><strong>Max Pooling</strong>: seleciona o valor máximo em uma janela (ex: 2×2) — o mais comum, pois preserva as características mais salientes.</li>
+<li><strong>Average Pooling</strong>: calcula a média dos valores na janela.</li>
+</ul>
+<p><strong>Arquitetura típica:</strong> alternam-se camadas de convolução (que extraem mapas de características, ex: 6@28×28) e de subamostragem/pooling (que reduzem a dimensão espacial, ex: 6@14×14), repetindo esse padrão (ex: 16@10×10 → 16@5×5) até achatar o resultado em camadas totalmente conectadas (ex: 120 → 84 neurônios) que alimentam a camada de saída (ex: 10 classes) — o exemplo clássico é a LeNet-5 (LeCun et al., 1998), usada para reconhecimento de dígitos manuscritos.</p>
+<details class="note">
+<summary>Imagem de referência (arquitetura LeNet-5: convoluções, subamostragens e camadas totalmente conectadas)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20179.webp" /></p>
+</details>
+<h2 id="modelos-de-sequencia">Modelos de Sequência<a class="headerlink" href="#modelos-de-sequencia" title="Permanent link">&para;</a></h2>
+<h3 id="redes-neurais-recorrentes-rnns">Redes Neurais Recorrentes (RNNs)<a class="headerlink" href="#redes-neurais-recorrentes-rnns" title="Permanent link">&para;</a></h3>
+<p>Processam informações sequencialmente, mantendo um estado oculto (<span class="arithmatex">\(a^{\langle t \rangle}\)</span>) que funciona como memória do contexto anterior — o estado atual depende tanto da entrada atual <span class="arithmatex">\(x^{\langle t \rangle}\)</span> quanto do estado anterior <span class="arithmatex">\(a^{\langle t-1 \rangle}\)</span>. A mesma célula recorrente é reaplicada a cada passo de tempo <span class="arithmatex">\(t = 1, \dots, T_x\)</span>, recebendo <span class="arithmatex">\(x^{\langle t \rangle}\)</span> e o estado anterior <span class="arithmatex">\(a^{\langle t-1 \rangle}\)</span> (iniciado por <span class="arithmatex">\(a^{\langle 0 \rangle}\)</span>) e produzindo a saída <span class="arithmatex">\(\hat{y}^{\langle t \rangle}\)</span> e o novo estado <span class="arithmatex">\(a^{\langle t \rangle}\)</span>, que segue para o próximo passo.</p>
+<details class="note">
+<summary>Imagem de referência (RNN desenrolada no tempo)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20180.webp" /></p>
+</details>
+<p><strong>Backpropagation Through Time</strong>: o treinamento envolve desenrolar a rede no tempo e propagar o erro do final da sequência até o início — equivalente a treinar uma rede muito profunda com pesos compartilhados em cada passo de tempo. RNNs sofrem com o problema do <strong>desaparecimento de gradiente</strong> (<em>vanishing gradient</em>), tornando difícil aprender dependências de longo prazo.</p>
+<h3 id="arquiteturas-avancadas">Arquiteturas avançadas<a class="headerlink" href="#arquiteturas-avancadas" title="Permanent link">&para;</a></h3>
+<p><strong>LSTM (Long Short-Term Memory)</strong>: introduz "portões" (<em>gates</em>) que regulam o fluxo de informação, permitindo que a rede aprenda o que esquecer e o que manter na memória por longos períodos. A célula mantém um estado interno <span class="arithmatex">\(C_t\)</span> (o <em>cell state</em>), atualizado por três portões: o <strong>forget gate</strong> (<span class="arithmatex">\(f_t\)</span>) decide o que descartar do estado anterior <span class="arithmatex">\(C_{t-1}\)</span>; o <strong>input gate</strong> (<span class="arithmatex">\(i_t\)</span>, combinado com um candidato <span class="arithmatex">\(\tilde{C}_t\)</span> gerado por uma <span class="arithmatex">\(\tanh\)</span>) decide o que adicionar ao estado; e o <strong>output gate</strong> (<span class="arithmatex">\(o_t\)</span>) decide, a partir do novo estado <span class="arithmatex">\(C_t\)</span> passado por uma <span class="arithmatex">\(\tanh\)</span>, o que expor como saída <span class="arithmatex">\(h_t\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (diagrama da célula LSTM com forget/input/output gates)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20181.webp" /></p>
+</details>
+<p><strong>Transformers e Atenção</strong>: a arquitetura moderna dominante (base do BERT/GPT). Utiliza mecanismos de autoatenção para permitir que cada elemento da entrada interaja com todos os outros, ponderando a importância relativa de cada parte do contexto, independentemente da distância sequencial. A entrada <span class="arithmatex">\(X\)</span> é projetada em três matrizes — Query (<span class="arithmatex">\(Q\)</span>, via <span class="arithmatex">\(\theta\)</span>), Key (<span class="arithmatex">\(K\)</span>, via <span class="arithmatex">\(\phi\)</span>, transposta) e Value (<span class="arithmatex">\(V\)</span>, via <span class="arithmatex">\(g\)</span>) — e o <em>attention score</em> é calculado pelo produto <span class="arithmatex">\(Q \times K^T\)</span>, que então pondera <span class="arithmatex">\(V\)</span> para formar a saída.</p>
+<details class="note">
+<summary>Imagem de referência (diagrama de self-attention: projeções Q, K, V e cálculo do attention score)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20182.webp" /></p>
+</details>
+<h2 id="otimizacao-e-regularizacao-avancada">Otimização e Regularização Avançada<a class="headerlink" href="#otimizacao-e-regularizacao-avancada" title="Permanent link">&para;</a></h2>
+<p>Redes profundas têm milhões de parâmetros, o que as torna propensas ao overfitting (alta variância). As principais técnicas de regularização são:</p>
+<ul>
+<li><strong>Dados (Data Augmentation)</strong>: aumentar o dataset é a melhor forma de regularização. A técnica cria novos exemplos artificiais aplicando transformações (rotação, corte, cor) nas imagens originais, ensinando invariâncias à rede — pode ser vista como uma forma de encorajar invariância a transformações conhecidas.</li>
+<li><strong>Dropout</strong>: durante o treinamento, desativa aleatoriamente uma porcentagem de neurônios (ex: 50%). Isso força a rede a não depender de neurônios específicos, criando um efeito de "ensemble" de muitas sub-redes e melhorando a generalização.</li>
+<li><strong>Early Stopping</strong>: monitora o erro em um conjunto de validação e para o treinamento quando esse erro começa a subir, prevenindo que a rede "decore" o ruído dos dados de treino.</li>
+<li><strong>Regularização L1/L2 (Weight Decay)</strong>: adiciona uma penalidade à função de custo proporcional à magnitude dos pesos, forçando a rede a manter pesos pequenos e modelos mais simples.</li>
+</ul>
+<h2 id="ataques-adversariais">Ataques Adversariais<a class="headerlink" href="#ataques-adversariais" title="Permanent link">&para;</a></h2>
+<p>As redes adversariais representam uma área crucial na segurança de sistemas de Machine Learning. Esses ataques exploram vulnerabilidades nos modelos ao criar entradas levemente perturbadas que levam a classificações incorretas, seguindo um roteiro bem definido que explora as fronteiras de decisão dos modelos.</p>
+<p>O cerne dos ataques adversariais é a <strong>não robustez</strong> dos modelos de ML — especialmente redes neurais — a pequenas perturbações nos dados de entrada. Um ataque bem-sucedido envolve criar uma amostra adversarial <span class="arithmatex">\(x'\)</span> adicionando uma pequena perturbação <span class="arithmatex">\(\delta\)</span> a uma amostra original e legítima <span class="arithmatex">\(x\)</span>:</p>
+<div class="arithmatex">\[x' = x + \delta\]</div>
+<p>O objetivo é que o modelo <span class="arithmatex">\(f\)</span> classifique incorretamente <span class="arithmatex">\(x'\)</span> (ou seja, <span class="arithmatex">\(f(x') \neq f(x)\)</span>), enquanto <span class="arithmatex">\(x'\)</span> permanece visualmente idêntica a <span class="arithmatex">\(x\)</span> para um observador humano. O problema é formalmente estabelecido como um desafio de otimização que busca a perturbação mínima <span class="arithmatex">\(\delta\)</span> que garanta a má classificação:</p>
+<div class="arithmatex">\[\min \lVert x_{adv} - x \rVert \quad \text{sujeito a} \quad f(x_{adv}) \neq f(x)\]</div>
+<details class="note">
+<summary>Imagem de referência (formulação do problema de otimização adversarial)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20183.webp" /></p>
+</details>
+<p>A vulnerabilidade reside no fato de que, embora as redes neurais formem fronteiras de decisão complexas e não lineares, a alta dimensionalidade do espaço de entrada (como em imagens) torna essas fronteiras muito próximas dos dados de treinamento. Uma minúscula modificação (<span class="arithmatex">\(\delta\)</span>) pode ser suficiente para mover o ponto de entrada através da superfície de decisão e induzir um erro. O conjunto de técnicas para encontrar essas perturbações e construir amostras adversariais é chamado de <strong>Ataques Adversariais</strong>.</p>
+<h3 id="taxonomia-dos-ataques">Taxonomia dos ataques<a class="headerlink" href="#taxonomia-dos-ataques" title="Permanent link">&para;</a></h3>
+<p>Os ataques são categorizados segundo três dimensões principais:</p>
+<p><strong>Propósito do ataque</strong> (a intenção final do adversário):</p>
+<ul>
+<li><em>Evasão (Evasion)</em>: criar uma amostra adversarial que o modelo classifique mal durante a inferência (tempo de teste) — a forma mais comum de ataque.</li>
+<li><em>Envenenamento (Poisoning)</em>: inserir amostras maliciosas no conjunto de treinamento para corromper o modelo final, explorando a fase de aprendizado.</li>
+<li><em>Trojan/Backdoor</em>: inserir funcionalidade oculta, ativada por um "gatilho" específico.</li>
+<li><em>Inferência de modelo</em>: tentar roubar a arquitetura ou os parâmetros do modelo original.</li>
+<li><em>Inferência de pertencimento de dados (Membership Inference)</em>: determinar se um dado ponto de dados foi incluído no conjunto de treinamento (uma preocupação de privacidade).</li>
+</ul>
+<p><strong>Alvo do ataque</strong> (o resultado desejado da má classificação):</p>
+<ul>
+<li><em>Com alvo (Targeted)</em>: forçar o modelo a classificar <span class="arithmatex">\(x'\)</span> como uma classe específica escolhida pelo atacante (ex: fazer um "gato" ser classificado como "cachorro").</li>
+<li><em>Sem alvo (Untargeted)</em>: apenas fazer o modelo classificar <span class="arithmatex">\(x'\)</span> incorretamente, para qualquer classe errada.</li>
+</ul>
+<p><strong>Conhecimento do atacante</strong> (o nível de informação que o atacante possui sobre o modelo):</p>
+<ul>
+<li>
+<p><strong>White-box (caixa branca)</strong>: o atacante tem conhecimento completo do modelo — arquitetura, todos os pesos e a função de perda usada no treinamento. Esses ataques aproveitam a diferenciabilidade dos modelos (especialmente CNNs), usando métodos baseados em gradiente para calcular a perturbação <span class="arithmatex">\(\delta\)</span> na direção que maximiza o erro (descida do gradiente no espaço de perda do modelo, mas <em>subida</em> do gradiente no espaço de entrada <span class="arithmatex">\(x\)</span>).</p>
+<ul>
+<li>
+<p><strong>Fast Gradient Signed Method (FGSM)</strong>: um dos métodos não iterativos mais simples e eficientes; a perturbação é calculada a partir do gradiente da função de perda <span class="arithmatex">\(J\)</span> em relação à entrada <span class="arithmatex">\(x\)</span>:</p>
+<div class="arithmatex">\[x^* = x + \epsilon \cdot \text{sign}(\nabla_x J_\theta(x,l))\]</div>
+<p>Onde <span class="arithmatex">\(\text{sign}(\cdot)\)</span> é o operador que usa apenas o sinal do gradiente, <span class="arithmatex">\(\nabla_x J(\theta, x, l)\)</span> é o gradiente da perda em relação à entrada <span class="arithmatex">\(x\)</span> (com os parâmetros <span class="arithmatex">\(\theta\)</span> fixos), e <span class="arithmatex">\(\epsilon\)</span> é o tamanho da perturbação (norma máxima de restrição).</p>
+<details class="note">
+<summary>Imagem de referência (fórmula do FGSM e pseudocódigo completo — Algoritmo 1)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20184.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20185.webp" /></p>
+</details>
+</li>
+<li>
+<p><strong>Ataques iterativos</strong>: refinam a perturbação ao longo de múltiplos passos, resultando em perturbações mais fortes e menores.</p>
+<ul>
+<li>
+<p><em>Basic Iterative Method (BIM)</em>: aplica o FGSM em pequenos passos <span class="arithmatex">\(\beta = \epsilon/N\)</span> por <span class="arithmatex">\(N\)</span> iterações, recortando (<em>clip</em>) o resultado a cada passo para a faixa <span class="arithmatex">\([x-\beta, x+\beta]\)</span>, garantindo que a perturbação acumulada total não exceda o limite <span class="arithmatex">\(\epsilon\)</span>:</p>
+<div class="arithmatex">\[x_{n+1}^* = \text{Clip}_{x,\beta}\{x_n^* + \beta \cdot \text{sign}(\nabla_x J(x_n^*, l))\}\]</div>
+<details class="note">
+<summary>Imagem de referência (pseudocódigo do BIM — Algoritmo 2)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20186.webp" /></p>
+</details>
+</li>
+<li>
+<p><em>Projected Gradient Descent (PGD)</em>: variação poderosa que, em cada passo, projeta a perturbação de volta para um limite (tipicamente uma norma <span class="arithmatex">\(L_\infty\)</span>) se exceder <span class="arithmatex">\(\epsilon\)</span>, usando a mesma regra de atualização com clipping do BIM, mas repetindo o processo por várias épocas e atualizando os parâmetros do modelo <span class="arithmatex">\(\theta\)</span> via gradiente estocástico entre elas (treinamento adversarial).</p>
+<details class="note">
+<summary>Imagem de referência (pseudocódigo do PGD — Algoritmo 3)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20187.webp" /></p>
+</details>
+</li>
+<li>
+<p><em>Momentum Iterative Method (MIM)</em>: incorpora o conceito de Momentum, usado para acelerar e estabilizar o treinamento, à direção do ataque. O gradiente acumulado (vetor de velocidade) <span class="arithmatex">\(g_{n+1} = \mu \cdot g_n + \frac{\nabla_x J(x_n^*,l)}{\lVert \nabla_x J(x_n^*,l) \rVert_1}\)</span> guia a perturbação (<span class="arithmatex">\(x_{n+1}^* = x_n^* + \beta \cdot \text{sign}(g_{n+1})\)</span>), ajudando a escapar de mínimos locais na superfície de erro e resultando em ataques mais transferíveis.</p>
+<details class="note">
+<summary>Imagem de referência (pseudocódigo do MIM — Algoritmo 4)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20188.webp" /></p>
+</details>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Black-box (caixa preta)</strong>: o atacante tem conhecimento limitado, com acesso apenas às entradas e saídas (previsões) do modelo. Nesses cenários, o atacante deve inferir informações do modelo sem acesso direto ao gradiente, tipicamente através de consultas (<em>queries</em>). Os ataques de caixa preta se categorizam pela natureza do acesso:</p>
+<ul>
+<li><em>Query-limited</em>: o atacante é restrito ao número de vezes que pode consultar o modelo.</li>
+<li><em>Partial-information</em>: o atacante obtém as pontuações de confiança (scores) ou probabilidades de classe.</li>
+<li><em>Decision-based</em>: o atacante recebe apenas a classificação final (a decisão).</li>
+</ul>
+<p>Algoritmos black-box por busca:</p>
+<ul>
+<li>
+<p><strong>Square Attack</strong>: método eficiente que utiliza busca aleatória para modificar blocos quadrados na imagem de entrada; a perturbação é feita iterativamente — a cada iteração, gera-se uma perturbação <span class="arithmatex">\(\delta\)</span> em um quadrado de lado <span class="arithmatex">\(h^{(i)}\)</span> (decrescente segundo um cronograma), projeta-se <span class="arithmatex">\(\hat{x} + \delta\)</span> de volta à bola de raio <span class="arithmatex">\(\epsilon\)</span> e ao intervalo <span class="arithmatex">\([0,1]^d\)</span>, e a atualização só é aceita se reduzir a função de perda <span class="arithmatex">\(L\)</span> do classificador, até que <span class="arithmatex">\(N\)</span> iterações se esgotem ou um exemplo adversarial seja encontrado.</p>
+<details class="note">
+<summary>Imagem de referência (pseudocódigo do Square Attack)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20189.webp" /></p>
+</details>
+</li>
+<li>
+<p><strong>SimBA (Simple Black-box Adversarial Attack)</strong>: ataque simples que usa pesquisa pixel a pixel, escolhendo aleatoriamente (sem reposição) uma direção ortogonal <span class="arithmatex">\(q\)</span> no espaço de entrada e testando se somar ou subtrair uma perturbação <span class="arithmatex">\(\alpha q\)</span> naquela direção reduz a probabilidade <span class="arithmatex">\(p_y\)</span> da classe correta; repete-se até que a classe prevista deixe de ser a correta.</p>
+<details class="note">
+<summary>Imagem de referência (pseudocódigo do SimBA)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20190.webp" /></p>
+</details>
+</li>
+</ul>
+</li>
+</ul>
+<h3 id="estrategias-de-defesa-e-robustez">Estratégias de defesa e robustez<a class="headerlink" href="#estrategias-de-defesa-e-robustez" title="Permanent link">&para;</a></h3>
+<p>A defesa contra ataques adversariais visa tornar os modelos mais <strong>robustos</strong> e suas fronteiras de decisão mais suaves, dificultando que pequenas perturbações causem más classificações.</p>
+<ul>
+<li><strong>Proteção de acesso (Knowledge and Access Protection)</strong>: medidas de segurança para dificultar a obtenção de informações para um ataque white-box, como ocultar a arquitetura e limitar o número de <em>queries</em> ao modelo.</li>
+<li><strong>Detecção e remoção de perturbações</strong>: sistemas que tentam identificar se a entrada foi adulterada, ou modelos <em>denoising</em> para restaurar a entrada original.</li>
+<li><strong>Suavização de fronteiras de decisão</strong>:<ul>
+<li><em>Gaussian Noise Augmentation (GNA)</em>: aumenta a regularidade das funções de mapeamento, ajudando a prevenir overfitting e suavizar as fronteiras.</li>
+<li><em>Label Smoothing (LS)</em>: em vez de rótulos "rígidos" (1 para a classe correta, 0 para as outras), modifica os rótulos para uma distribuição mais "suave" — por exemplo, o modelo pode ser treinado para prever cerca de <span class="arithmatex">\(1-\epsilon\)</span> para a classe correta e distribuir uma pequena porção <span class="arithmatex">\(\epsilon\)</span> uniformemente entre as outras classes.</li>
+</ul>
+</li>
+<li><strong>Aprimoramento do modelo</strong>:<ul>
+<li><em>Adversarial Training</em>: considerada uma das defesas mais eficazes; consiste em treinar o modelo em um conjunto de dados que inclui amostras adversariais geradas durante o próprio treinamento, injetando conhecimento sobre as direções de ataque e levando à aprendizagem de fronteiras mais robustas.</li>
+</ul>
+</li>
+<li><strong>Modelos múltiplos</strong>: utiliza ensembles, onde a previsão final é determinada pelo voto majoritário de vários modelos independentes — eficaz porque o erro de um comitê é menor quando os erros dos modelos individuais não são correlacionados, adicionando uma camada de resistência às perturbações.</li>
+</ul>
+<h2 id="autoencoders-ae">Autoencoders (AE)<a class="headerlink" href="#autoencoders-ae" title="Permanent link">&para;</a></h2>
+<p>São redes neurais projetadas para aprender representações codificadas dos dados de entrada, de forma não supervisionada. A arquitetura típica é simétrica: uma camada de entrada (<span class="arithmatex">\(x_1, \dots, x_6\)</span>) conectada a uma camada oculta menor — o "bottleneck" (<span class="arithmatex">\(a_1, a_2, a_3\)</span>) — que por sua vez se conecta a uma camada de saída do mesmo tamanho da entrada, cuja tarefa é reconstruir <span class="arithmatex">\(x\)</span> (<span class="arithmatex">\(\hat{x}_1, \dots, \hat{x}_6\)</span>).</p>
+<details class="note">
+<summary>Imagem de referência (arquitetura básica de um autoencoder com bottleneck)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20191.webp" /></p>
+</details>
+<h3 id="arquitetura">Arquitetura<a class="headerlink" href="#arquitetura" title="Permanent link">&para;</a></h3>
+<p>Um autoencoder é composto por duas funções principais:</p>
+<ul>
+<li><strong>Encoder</strong> (<span class="arithmatex">\(z = f(x)\)</span>): comprime a entrada <span class="arithmatex">\(x\)</span> em uma representação latente <span class="arithmatex">\(z\)</span> (o "código").</li>
+<li><strong>Decoder</strong> (<span class="arithmatex">\(\hat{X} = g(z)\)</span>): reconstrói a entrada a partir do código latente <span class="arithmatex">\(z\)</span>, gerando uma aproximação <span class="arithmatex">\(\hat{X}\)</span>.</li>
+</ul>
+<p>A rede é treinada minimizando uma função de perda de reconstrução, tipicamente o MSE:</p>
+<div class="arithmatex">\[\mathcal{L}(x, \hat{x}) = \lVert x - \hat{x} \rVert^2\]</div>
+<details class="note">
+<summary>Imagem de referência (fórmula da perda de reconstrução)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20192.webp" /></p>
+</details>
+<p>Se o encoder e o decoder forem lineares e a função de perda for o MSE, o AE aprende o mesmo subespaço que o PCA. Ao introduzir não linearidades (camadas ocultas com ativações como sigmoide ou ReLU), porém, o AE pode aprender variedades não lineares complexas, superando o PCA.</p>
+<h3 id="bottleneck">Bottleneck<a class="headerlink" href="#bottleneck" title="Permanent link">&para;</a></h3>
+<p>Para que o aprendizado seja útil, impõe-se um gargalo (<em>bottleneck</em>) na rede — sem isso, ela poderia simplesmente aprender a função identidade, sem extrair características significativas.</p>
+<ul>
+<li><strong>Autoencoders subcompletos</strong>: a dimensão do espaço latente <span class="arithmatex">\(z\)</span> é menor que a da entrada <span class="arithmatex">\(x\)</span>, forçando a rede a capturar as características mais salientes dos dados.</li>
+<li><strong>Autoencoders sobrecompletos</strong>: a dimensão latente é maior que a da entrada. Para evitar que a rede apenas copie os dados (overfitting), é necessário o uso de regularização — por exemplo, regularização L1/L2 (Weight Decay), que incentiva pesos pequenos e modelos mais simples.</li>
+</ul>
+<h3 id="tipos-de-autoencoders">Tipos de Autoencoders<a class="headerlink" href="#tipos-de-autoencoders" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Denoising Autoencoders (DAE)</strong>: o modelo é treinado para reconstruir a entrada original <span class="arithmatex">\(x\)</span> a partir de uma versão corrompida <span class="arithmatex">\(\tilde{x}\)</span>, forçando-o a aprender a estrutura robusta dos dados e a projetar as entradas de volta para a variedade correta.</li>
+<li><strong>Convolutional Autoencoder</strong>: substitui as camadas densas por camadas de convolução, ideal para imagens. O encoder usa convoluções para extrair características espaciais, reduzindo a dimensionalidade (<em>downsampling</em>) até o gargalo; o decoder usa convoluções transpostas (<em>DeConv</em>) para fazer o processo inverso (<em>upsampling</em>), reconstruindo a imagem a partir do código latente. São excelentes para preservar estrutura espacial, amplamente usados em remoção de ruído e compressão de imagens.</li>
+<li><strong>Multilayer Autoencoder (Deep Autoencoder)</strong>: estende a arquitetura básica adicionando mais camadas ocultas tanto no encoder quanto no decoder. Enquanto um autoencoder com uma única camada oculta linear se comporta de forma semelhante ao PCA, a adição de camadas extras com ativações não lineares permite aprender relações muito mais complexas — uma redução de dimensionalidade não linear, vista como dois mapeamentos sucessivos: um projetando os dados em um subespaço (possivelmente não linear) e outro mapeando de volta ao espaço original.</li>
+<li><strong>Regularized Autoencoder</strong>: usa técnicas de regularização na função de custo para evitar overfitting e forçar o modelo a aprender características úteis, em vez de apenas copiar a entrada. Técnicas comuns incluem a regularização L1/L2 (penalizando a magnitude dos pesos) ou a Divergência de Kullback-Leibler (KL) — usada para forçar a distribuição do espaço latente a se assemelhar a uma distribuição específica, fundamental nos VAEs.</li>
+<li><strong>Sparse Autoencoder</strong>: impõe uma restrição de esparsidade nas unidades da camada oculta, fazendo com que a maioria dos neurônios fique inativa (saída zero ou próxima disso) para qualquer entrada — apenas um pequeno número deve se ativar para representar uma amostra específica. Diferente da abordagem usual (gargalo <em>undercomplete</em>), o Sparse Autoencoder permite um espaço latente maior que a entrada (<em>overcomplete</em>): sem a restrição de esparsidade, um autoencoder sobrecompleto apenas copiaria a entrada; a esparsidade força a rede a aprender características únicas, mesmo com uma grande dimensão no gargalo.</li>
+<li>
+<p><strong>Variational Autoencoder (VAE)</strong>: autoencoders tradicionais geram um espaço latente descontínuo, o que dificulta a geração de novos dados via interpolação. Os VAEs resolvem isso introduzindo uma abordagem probabilística: o encoder <span class="arithmatex">\(q_\phi(z|x)\)</span> não produz um ponto fixo <span class="arithmatex">\(z\)</span>, mas define, para cada entrada, uma distribuição (média <span class="arithmatex">\(\mu\)</span> e variância <span class="arithmatex">\(\sigma\)</span>) da qual <span class="arithmatex">\(z\)</span> é então amostrado antes de seguir para o decoder <span class="arithmatex">\(p_\theta(x|z)\)</span>, que reconstrói <span class="arithmatex">\(\hat{x}\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (arquitetura do VAE: encoder define média/variância, amostragem de z, decoder reconstrói x)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20193.webp" /></p>
+</details>
+<p>Em vez de mapear a entrada para um ponto fixo no espaço latente, o VAE mapeia a entrada para uma <strong>distribuição de probabilidade</strong> (geralmente Gaussiana). O encoder probabilístico <span class="arithmatex">\(p_\theta(x \mid z)\)</span> reconstrói <span class="arithmatex">\(x\)</span> a partir da amostra <span class="arithmatex">\(z\)</span>.</p>
+<p><strong>Função de custo (ELBO)</strong>: o treinamento maximiza o <em>Evidence Lower Bound</em> (ELBO), que combina dois termos conflitantes:</p>
+<div class="arithmatex">\[\log p_\theta(x^{(i)}) \geq \mathcal{L}(x^{(i)}, \theta, \phi) = \underbrace{\mathbf{E}_z[\log p_\theta(x^{(i)}|z)]}_{\text{Reconstrução dos dados de entrada}} - \underbrace{KL(q_\phi(z|x^{(i)}) \parallel p_\theta(z))}_{\text{Garante que } q \text{ se aproxima de } p}\]</div>
+<p>de modo que <span class="arithmatex">\(\theta^*, \phi^* = \arg\max_{\theta,\phi}\sum_{i=1}^{N}\mathcal{L}(x^{(i)},\theta,\phi)\)</span>.</p>
+<details class="note">
+<summary>Imagem de referência (fórmula do ELBO e do objetivo de treinamento do VAE)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20194.webp" /></p>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20195.webp" /></p>
+</details>
+<ul>
+<li><em>Erro de reconstrução</em>: maximiza a verossimilhança dos dados, fazendo <span class="arithmatex">\(\hat{X} \approx X\)</span>.</li>
+<li><em>Divergência de Kullback-Leibler (DKL)</em>: regulariza o espaço latente, forçando a distribuição aprendida <span class="arithmatex">\(q(z \mid x)\)</span> a ficar próxima de uma distribuição <em>a priori</em> <span class="arithmatex">\(p(z)\)</span> (geralmente uma Gaussiana normal padrão <span class="arithmatex">\(\mathcal{N}(0, 1)\)</span>) — garantindo que o espaço latente seja contínuo e suave, permitindo gerar dados válidos ao amostrar de <span class="arithmatex">\(p(z)\)</span>.</li>
+</ul>
+<p><strong>Reparametrização</strong>: para permitir o treinamento via backpropagation através do processo de amostragem aleatória (que não é diferenciável), utiliza-se o truque da reparametrização:</p>
+<div class="arithmatex">\[z = \mu + \sigma \odot \epsilon, \quad \text{onde } \epsilon \sim \mathcal{N}(0,1)\]</div>
+<details class="note">
+<summary>Imagem de referência (fórmula do truque da reparametrização)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20196.webp" /></p>
+</details>
+<p>Isso move a estocasticidade para a variável auxiliar <span class="arithmatex">\(\epsilon\)</span>, permitindo calcular gradientes em relação a <span class="arithmatex">\(\mu\)</span> e <span class="arithmatex">\(\sigma\)</span>.</p>
+<p><strong>Limitações</strong>: suavização excessiva dos dados gerados, e ajuste do espaço latente a uma distribuição Gaussiana multivariada — que pode não ser a estrutura real dos dados.</p>
+</li>
+</ul>
+<h2 id="generative-adversarial-networks-gans">Generative Adversarial Networks (GANs)<a class="headerlink" href="#generative-adversarial-networks-gans" title="Permanent link">&para;</a></h2>
+<p>Enquanto VAEs usam densidade explícita/aproximada, as GANs utilizam uma abordagem de densidade <strong>implícita</strong>, baseada em teoria dos jogos, para gerar dados de altíssima qualidade.</p>
+<p><strong>Jogo adversarial</strong>: o sistema é composto por duas redes neurais que competem entre si.</p>
+<ul>
+<li><strong>Gerador (G)</strong>: tenta criar dados falsos (<span class="arithmatex">\(G(z)\)</span>) a partir de um ruído aleatório <span class="arithmatex">\(z\)</span> que sejam indistinguíveis dos dados reais — seu objetivo é "enganar" o discriminador.</li>
+<li><strong>Discriminador (D)</strong>: um classificador binário que recebe tanto dados reais (<span class="arithmatex">\(x\)</span>) quanto dados falsos (<span class="arithmatex">\(G(z)\)</span>) e tenta distinguir qual é qual.</li>
+</ul>
+<p><strong>Função objetivo minimax</strong>: o treinamento é formulado como um jogo de soma zero minimax, com a função valor <span class="arithmatex">\(V(D,G)\)</span>:</p>
+<div class="arithmatex">\[\min_G \max_D V(D,G) = \mathbb{E}_{x\sim p_{dados}}[\log D(x)] + \mathbb{E}_{z\sim p_z}[\log(1-D(G(z)))]\]</div>
+<details class="note">
+<summary>Imagem de referência (fórmula da função objetivo minimax da GAN)</summary>
+<p><img alt="image.png" src="../../../../assets/faculdade/periodo5/aprendizagem-de-maquina-e-ciencia-de-dados/image%20197.webp" /></p>
+</details>
+<p>O Discriminador quer maximizar essa função (<span class="arithmatex">\(D(x) \approx 1\)</span> para reais, <span class="arithmatex">\(D(G(z)) \approx 0\)</span> para falsos), e o Gerador quer minimizá-la (quer que <span class="arithmatex">\(D(G(z)) \approx 1\)</span>, enganando o discriminador).</p>
+<p><strong>Processo de treinamento</strong>: ocorre de forma alternada. Fixa-se <span class="arithmatex">\(G\)</span> e treina-se <span class="arithmatex">\(D\)</span> para classificar corretamente reais vs. falsos (gradiente ascendente); depois fixa-se <span class="arithmatex">\(D\)</span> e treina-se <span class="arithmatex">\(G\)</span> — na prática, em vez de minimizar <span class="arithmatex">\(\log(1-D(G(z)))\)</span>, maximiza-se <span class="arithmatex">\(\log(D(G(z)))\)</span> para evitar gradientes saturados (muito pequenos) no início do treino, quando o gerador ainda é ruim e o discriminador vence facilmente.</p>
+<p>O equilíbrio ideal (<strong>Equilíbrio de Nash</strong>) ocorre quando o gerador produz dados perfeitos e o discriminador não consegue mais distingui-los dos reais, resultando em <span class="arithmatex">\(D(x) = 0.5\)</span> para qualquer entrada.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Voltar para o topo
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Rodapé" >
+        
+          
+          <a href="../modelos-nao-supervisionados/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: Modelos não supervisionados">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                Modelos não supervisionados
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../modelos-de-linguagem-e-nlp/" class="md-footer__link md-footer__link--next" aria-label="Próximo: Modelos de linguagem e NLP">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Próximo
+              </span>
+              <div class="md-ellipsis">
+                Modelos de linguagem e NLP
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy", "content.action.edit", "toc.follow"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "mais 1 nesta p\u00e1gina", "search.result.more.other": "# mais nesta p\u00e1gina", "search.result.none": "Nenhum documento encontrado", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="../../../../javascripts/mathjax.js"></script>
+      
+    
+  </body>
+</html>
