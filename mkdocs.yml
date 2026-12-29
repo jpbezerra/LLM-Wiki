@@ -96,6 +96,18 @@ nav:
           - estudos/modelos-para-eventos/index.md
           - CONCEITO E ARQUITETURA: estudos/modelos-para-eventos/arquitetura.md
           - "ESTUDOS DE CASO: NUBANK, REVOLUT E VISA": estudos/modelos-para-eventos/estudos-de-caso.md
+      - VISÃO COMPUTACIONAL:
+          - estudos/visao-computacional/index.md
+          - "TRILHA: DO PIXEL AO MOVIMENTO":
+              - "GEOMETRIA: DA FOTO AO 3D": estudos/visao-computacional/geometria.md
+              - "MODELOS QUE ENXERGAM: VIT, DINO E VGGT": estudos/visao-computacional/modelos-que-enxergam.md
+              - "MOVIMENTO: DO FLUXO ÓPTICO AO WARPING": estudos/visao-computacional/movimento.md
+              - COWTRACKER2 A FUNDO: estudos/visao-computacional/cowtracker2.md
+          - TAREFAS:
+              - DETECÇÃO DE OBJETOS E YOLO: estudos/visao-computacional/deteccao-yolo.md
+              - "SEGMENTAÇÃO: DA U-NET AO SAM 3": estudos/visao-computacional/segmentacao.md
+              - MODELOS DE DIFUSÃO: estudos/visao-computacional/difusao.md
+              - NERF E GAUSSIAN SPLATTING: estudos/visao-computacional/gaussian-splatting.md
       - COMPUTAÇÃO QUÂNTICA (IBM):
           - estudos/computacao-quantica-ibm/index.md
           - AULA 1 - SISTEMAS ÚNICOS: estudos/computacao-quantica-ibm/aula-1.md
