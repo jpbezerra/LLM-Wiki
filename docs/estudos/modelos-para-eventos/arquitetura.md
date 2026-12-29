@@ -28,7 +28,7 @@ Um evento mistura categoria, número, texto e data. Tratar tudo como texto é ru
 | Enxerga | só o passado | os dois lados |
 | Quem usa | Nubank, Visa | Revolut |
 
-Não há vencedor claro: nenhum dos trabalhos compara os dois nos mesmos dados.
+Não há vencedor claro: não encontrei comparação dos dois nos mesmos dados entre esses casos.
 
 Histórico longo é caro com atenção comum. O Nubank usa um híbrido de [Gated DeltaNet](../llm-do-zero/atencao-linear-gated-deltanet.md) com atenção.
 

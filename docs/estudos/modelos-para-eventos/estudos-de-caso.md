@@ -41,7 +41,7 @@ Publicar a falha é o que torna esse artigo mais útil que a média.
 
 ## Visa: pequeno, sobre muito dado
 
-O TREASURE separa o que é fixo no cartão (como o país) do que muda a cada transação, e prevê a próxima transação.
+O TREASURE separa os atributos fixos do cartão dos que mudam a cada transação, e prevê a próxima transação. Os nomes dos campos não são divulgados.
 
 - O problema técnico interessante é o **vocabulário enorme**: são milhões de lojas. Em vez de calcular a probabilidade de todas, ele compara a certa com uma amostra de erradas, compartilhada no lote. Com amostras independentes, o acerto da loja caiu de 14,2% para 6,0%.
 - O artigo cita ganhos de 90% e de 104% para a mesma tarefa de recomendação, em trechos diferentes.
