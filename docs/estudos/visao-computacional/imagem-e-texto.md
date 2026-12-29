@@ -114,7 +114,7 @@ $$
 \text{tokens visuais} = W \cdot \text{CLIP}(\text{imagem})
 $$
 
-$W$ é uma única camada linear, que traduz cada vetor da imagem para o "idioma" dos vetores de palavra do LLM. Para ele, a foto vira mais algumas centenas de palavras no começo da conversa.
+$W$ é uma única camada linear, que traduz cada vetor da imagem para o "idioma" dos vetores de palavra do LLM. Para o LLM, a foto vira mais algumas centenas de palavras no começo da conversa.
 
 O treino tem duas etapas. Na primeira, só $W$ aprende, com cerca de 595 mil pares de foto e legenda. Na segunda, $W$ e o LLM aprendem juntos a seguir instruções. O codificador de imagem fica congelado o tempo todo, então **o que ele não enxerga, o LLM não tem como saber**.
 
@@ -132,6 +132,8 @@ O treino tem duas etapas. Na primeira, só $W$ aprende, com cerca de 595 mil par
 
 !!! note "Não compare semelhanças de tipos diferentes"
     Fotos e textos acabam em regiões separadas do espaço, mesmo quando combinam. É a *lacuna entre modalidades*. Na prática, uma semelhança entre foto e texto não se compara com uma entre foto e foto. Cada tipo de busca precisa do seu próprio limiar.
+
+Para ler texto de verdade, e não só reconhecer que há texto, veja [OCR](ocr.md).
 
 ## CLIP ou DINO?
 

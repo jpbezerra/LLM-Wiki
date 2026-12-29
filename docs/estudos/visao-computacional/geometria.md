@@ -64,7 +64,7 @@ $$
 
     O erro também cresce com a distância. Errar 1 px na parede muda a conta de 2,00 m para 2,08 m ou 1,92 m. Errar 1 px no prédio leva a 14 m ou a 33 m.
 
-Se a câmera só **gira**, sem sair do lugar, não há paralaxe, e nenhuma quantidade de fotos revela a profundidade. O MegaSaM mede essa incerteza e, quando ela é alta, se apoia em uma rede que estima profundidade a partir de uma imagem só.
+Se a câmera só **gira**, sem sair do lugar, não há paralaxe, e nenhuma quantidade de fotos revela a profundidade. O MegaSaM mede essa incerteza e, quando ela é alta, se apoia em uma rede que estima [profundidade a partir de uma imagem só](profundidade-monocular.md).
 
 ## Quem se moveu de verdade
 

@@ -17,7 +17,10 @@ Leia nesta ordem. Elas servem de base para o resto.
 Em qualquer ordem.
 
 - [Detecção de objetos e YOLO](deteccao-yolo.md): achar e nomear objetos com caixas.
+- [Rastreamento de objetos](rastreamento-de-objetos.md): dar um número a cada objeto e mantê-lo no vídeo.
 - [Segmentação: da U-Net ao SAM 3](segmentacao.md): achar o contorno exato.
+- [Profundidade com uma foto só](profundidade-monocular.md): por que é impossível em teoria, por que funciona e quanto confiar.
+- [OCR: ler texto em imagens](ocr.md): do cupom fiscal à página inteira, e o perigo do texto inventado.
 - [Modelos de difusão](difusao.md): gerar imagens a partir de ruído.
 - [NeRF e Gaussian splatting](gaussian-splatting.md): reconstruir uma cena para vê-la de ângulos novos.
 
@@ -26,7 +29,7 @@ Em qualquer ordem.
 - [CoWTracker2 a fundo](cowtracker2.md): um rastreador de pontos de dezembro de 2026 que junta geometria, modelos pré-treinados e movimento. A arquitetura inteira, passo a passo, com o tamanho de cada tensor.
 
 !!! note "O recorte destas páginas"
-    O peso maior está em **3D e movimento**. Ficam de fora, por enquanto, profundidade a partir de uma imagem só, rastreamento de objetos em detalhe, leitura de texto (OCR) e imagens médicas.
+    O peso maior está em **3D e movimento**. Ficam de fora, por enquanto, imagens médicas, reconhecimento de rosto e pose do corpo.
 
 ## Qual ferramenta para qual pergunta
 
@@ -37,6 +40,9 @@ Em qualquer ordem.
 | Há um capacete nesta foto? Onde? | Detecção | YOLO |
 | Qual é o contorno exato dele? | Segmentação | SAM |
 | Onde está *este* objeto nos próximos quadros? | Rastreamento de objeto | SAM 2 ou SAM 3 |
+| Quantos carros passaram? Quem é quem no vídeo? | Rastreamento de vários objetos | YOLO com ByteTrack |
+| O que está escrito aqui? | OCR | PP-OCR ou PaddleOCR-VL |
+| Tenho uma foto só. O que está mais perto? | Profundidade monocular | Depth Anything |
 | Para onde foi cada pixel de um quadro ao seguinte? | Fluxo óptico | RAFT ou WAFT |
 | Onde está *este ponto* daqui a 100 quadros? | Rastreamento de pontos | CoTracker3 ou CoWTracker2 |
 | Onde estava a câmera? A que distância está cada coisa? | Reconstrução | COLMAP, VGGT ou VGGT-Ω |

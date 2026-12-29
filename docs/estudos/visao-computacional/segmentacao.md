@@ -100,6 +100,8 @@ No teste principal dos autores, mais que dobrou a nota do melhor concorrente e c
 
 Um pneu girando mostra a diferença: a máscara fica igual enquanto cada ponto dá uma volta completa.
 
+Para seguir muitos objetos ao mesmo tempo, com um número para cada um, veja [rastreamento de objetos](rastreamento-de-objetos.md).
+
 ## Como se mede
 
 - **IoU** entre a máscara prevista e a real. O *mIoU* é a média entre classes.

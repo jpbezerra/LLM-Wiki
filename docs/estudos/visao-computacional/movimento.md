@@ -160,7 +160,7 @@ Ele é **denso**: rastreia todos os pixels de um quadro. Para caber na memória,
 Correlação e warping não são as únicas respostas:
 
 - **Direto, sem iterar**: uma rede grande vê os dois quadros e devolve o fluxo de uma vez. É simples, mas em geral pede muito mais computação para a mesma precisão.
-- **Detectar e associar**: para seguir *objetos*, roda-se um [detector](deteccao-yolo.md) em cada quadro e ligam-se as caixas por posição e aparência. É o que mais se usa para contar carros e pessoas.
+- **Detectar e associar**: para seguir *objetos*, roda-se um [detector](deteccao-yolo.md) em cada quadro e ligam-se as caixas por posição e aparência. É o que mais se usa para contar carros e pessoas. Tem [página própria](rastreamento-de-objetos.md).
 - **Memória de máscaras**: o [SAM 2](segmentacao.md#sam-2-agora-em-video).
 - **Reconstruir a cena em 4D**: modelos recentes preveem de uma vez a geometria e como ela muda no tempo, e a trajetória sai como consequência.
 

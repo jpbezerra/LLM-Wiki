@@ -106,7 +106,10 @@ nav:
               - "MOVIMENTO: FLUXO ÓPTICO E RASTREAMENTO": estudos/visao-computacional/movimento.md
           - TAREFAS:
               - DETECÇÃO DE OBJETOS E YOLO: estudos/visao-computacional/deteccao-yolo.md
+              - RASTREAMENTO DE OBJETOS: estudos/visao-computacional/rastreamento-de-objetos.md
               - "SEGMENTAÇÃO: DA U-NET AO SAM 3": estudos/visao-computacional/segmentacao.md
+              - PROFUNDIDADE COM UMA FOTO SÓ: estudos/visao-computacional/profundidade-monocular.md
+              - "OCR: LER TEXTO EM IMAGENS": estudos/visao-computacional/ocr.md
               - MODELOS DE DIFUSÃO: estudos/visao-computacional/difusao.md
               - NERF E GAUSSIAN SPLATTING: estudos/visao-computacional/gaussian-splatting.md
           - "ESTUDO DE CASO: COWTRACKER2": estudos/visao-computacional/cowtracker2.md
