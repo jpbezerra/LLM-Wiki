@@ -26,6 +26,8 @@ $$
 
 em que $M$ é a **máscara causal** (0 para posições passadas e $-\infty$ para as futuras), de modo que cada token só enxerga o que veio antes. O fator $1/\sqrt{d}$ evita que os produtos escalares cresçam com a dimensão e saturem o softmax. As saídas das cabeças são concatenadas e passam por uma projeção `c_proj` ($C \to C$). Se o PyTorch for ≥ 2.0, o código usa `scaled_dot_product_attention` (Flash Attention) em vez de materializar a matriz $T \times T$.
 
+O custo dessa conta cresce com $T^2$. Como os modelos atuais contornam isso está em [Atenção linear e Gated DeltaNet](atencao-linear-gated-deltanet.md).
+
 ### MLP
 
 Duas camadas lineares com expansão de 4× e GELU no meio: $C \to 4C \to C$. É onde cada posição "computa" o que a atenção reuniu (a atenção é a comunicação entre posições, o MLP a computação por posição).

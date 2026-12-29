@@ -17,6 +17,10 @@ As páginas desta seção não apontam para vídeos: elas registram o conhecimen
 | 6 | [nanochat: o pipeline inteiro](nanochat.md) | Quanto custa e como se faz o pipeline completo hoje? | Um único botão (`depth`), Muon, scaling laws, ablações |
 | 7 | [autoresearch: um agente rodando o treino](autoresearch.md) | O que acontece quando um agente faz as experiências por você? | Laço keep/discard com métrica fixa |
 
+## Além da trilha
+
+- [Atenção linear e Gated DeltaNet](atencao-linear-gated-deltanet.md): o que substitui a maior parte da atenção nos modelos atuais de contexto longo, da atenção linear (2020) ao Stable GDN-2 (2026). Leia depois da parada 4.
+
 ## Como as peças se encaixam
 
 1. **Aprendizado é cálculo de gradiente.** Tudo o que vem depois é a mesma regra da cadeia, só que em tensores e em escala.

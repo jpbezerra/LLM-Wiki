@@ -103,6 +103,7 @@ nav:
           - MAKEMORE: estudos/llm-do-zero/makemore.md
           - TOKENIZAÇÃO E BPE: estudos/llm-do-zero/tokenizacao-bpe.md
           - TRANSFORMER E GPT (NANOGPT): estudos/llm-do-zero/transformer-gpt-nanogpt.md
+          - ATENÇÃO LINEAR E GATED DELTANET: estudos/llm-do-zero/atencao-linear-gated-deltanet.md
           - "LLM.C: GPT EM C/CUDA": estudos/llm-do-zero/llm-c-kernels.md
           - NANOCHAT: estudos/llm-do-zero/nanochat.md
           - AUTORESEARCH: estudos/llm-do-zero/autoresearch.md
