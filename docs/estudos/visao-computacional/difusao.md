@@ -77,7 +77,7 @@ flowchart LR
 
 Uma imagem de $256 \times 256 \times 3$ vira um bloco de $32 \times 32 \times 4$: **48 vezes menos números**. O autocodificador cuida do detalhe fino, e a difusão, do conteúdo.
 
-O texto entra por **atenção cruzada**: cada região da imagem consulta as palavras do pedido.
+O texto entra por **atenção cruzada**: cada região da imagem consulta as palavras do pedido. No Stable Diffusion 1, quem lê essas palavras é o codificador de texto do [CLIP](imagem-e-texto.md).
 
 ## Orientação: obedecer ao texto
 

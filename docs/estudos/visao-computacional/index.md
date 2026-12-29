@@ -4,11 +4,13 @@ Uma imagem é uma grade de números. Visão computacional é o que se faz para t
 
 ## Fundamentos
 
-Leia nesta ordem. As três servem de base para o resto.
+Leia nesta ordem. Elas servem de base para o resto.
 
 1. [Geometria: da foto ao 3D](geometria.md): câmera, profundidade, paralaxe e bundle adjustment, com contas resolvidas.
-2. [Modelos que enxergam: ViT, DINO e VGGT](modelos-que-enxergam.md): como a imagem vira tokens, como se aprende sem rótulo e como uma rede passou a prever câmera e profundidade.
-3. [Movimento: fluxo óptico e rastreamento](movimento.md): comparar ou buscar, de 1981 a 2026, e o que os experimentos dizem.
+2. [Visão clássica: bordas, SIFT e RANSAC](visao-classica.md): achar pontos em duas fotos, casar os pares e jogar fora os errados.
+3. [Modelos que enxergam: ViT, DINO e VGGT](modelos-que-enxergam.md): como a imagem vira tokens, como se aprende sem rótulo e como uma rede passou a prever câmera e profundidade.
+4. [Imagem e texto: do CLIP aos modelos que conversam](imagem-e-texto.md): buscar, classificar e detectar por texto livre.
+5. [Movimento: fluxo óptico e rastreamento](movimento.md): comparar ou buscar, de 1981 a 2026, e o que os experimentos dizem.
 
 ## Tarefas
 
@@ -21,15 +23,17 @@ Em qualquer ordem.
 
 ## Estudo de caso
 
-- [CoWTracker2 a fundo](cowtracker2.md): um rastreador de pontos de dezembro de 2026 que junta os três fundamentos. A arquitetura inteira, passo a passo, com o tamanho de cada tensor.
+- [CoWTracker2 a fundo](cowtracker2.md): um rastreador de pontos de dezembro de 2026 que junta geometria, modelos pré-treinados e movimento. A arquitetura inteira, passo a passo, com o tamanho de cada tensor.
 
 !!! note "O recorte destas páginas"
-    Os fundamentos cobrem o caminho **3D e movimento**, que é o necessário para o estudo de caso. Ficam de fora, por enquanto, filtros e bordas, descritores clássicos como o SIFT, modelos que ligam imagem e texto, como o CLIP, e profundidade a partir de uma imagem só.
+    O peso maior está em **3D e movimento**. Ficam de fora, por enquanto, profundidade a partir de uma imagem só, rastreamento de objetos em detalhe, leitura de texto (OCR) e imagens médicas.
 
 ## Qual ferramenta para qual pergunta
 
 | A pergunta | Tarefa | Ponto de partida |
 |---|---|---|
+| Estas duas fotos são do mesmo lugar? Como se encaixam? | Casamento de pontos | SIFT com RANSAC, ou LightGlue |
+| Quais fotos do acervo mostram "obra com andaime"? | Busca por texto | CLIP ou SigLIP 2 |
 | Há um capacete nesta foto? Onde? | Detecção | YOLO |
 | Qual é o contorno exato dele? | Segmentação | SAM |
 | Onde está *este* objeto nos próximos quadros? | Rastreamento de objeto | SAM 2 ou SAM 3 |
@@ -39,7 +43,7 @@ Em qualquer ordem.
 | Como seria a cena vista de outro lugar? | Síntese de vistas | Gaussian splatting |
 | Quero uma imagem que não existe | Geração | Difusão |
 
-As três perguntas do meio parecem iguais, mas não são. Rastrear um **objeto** diz onde está o carro. Rastrear um **ponto** diz onde está aquele parafuso da roda. O **fluxo óptico** cobre todos os pixels, mas só entre dois quadros próximos.
+As três perguntas sobre "onde está" e "para onde foi" parecem iguais, mas não são. Rastrear um **objeto** diz onde está o carro. Rastrear um **ponto** diz onde está aquele parafuso da roda. O **fluxo óptico** cobre todos os pixels, mas só entre dois quadros próximos.
 
 ## Uma cena para todas as contas
 

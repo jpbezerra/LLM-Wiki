@@ -100,7 +100,9 @@ nav:
           - estudos/visao-computacional/index.md
           - FUNDAMENTOS:
               - "GEOMETRIA: DA FOTO AO 3D": estudos/visao-computacional/geometria.md
+              - "VISÃO CLÁSSICA: BORDAS, SIFT E RANSAC": estudos/visao-computacional/visao-classica.md
               - "MODELOS QUE ENXERGAM: VIT, DINO E VGGT": estudos/visao-computacional/modelos-que-enxergam.md
+              - "IMAGEM E TEXTO: DO CLIP AOS MODELOS QUE CONVERSAM": estudos/visao-computacional/imagem-e-texto.md
               - "MOVIMENTO: FLUXO ÓPTICO E RASTREAMENTO": estudos/visao-computacional/movimento.md
           - TAREFAS:
               - DETECÇÃO DE OBJETOS E YOLO: estudos/visao-computacional/deteccao-yolo.md

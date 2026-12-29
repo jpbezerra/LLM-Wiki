@@ -105,7 +105,7 @@ flowchart LR
 
 Duas peças seguram o processo:
 
-- **Verificação geométrica.** Casar por aparência gera erros, porque toda janela de um prédio se parece. O **RANSAC** sorteia poucos pares, calcula o movimento de câmera que eles implicam e conta quantos outros pares concordam. Repete e fica com o melhor. Os que discordam são descartados.
+- **Verificação geométrica.** Casar por aparência gera erros, porque toda janela de um prédio se parece. O **RANSAC** sorteia poucos pares, calcula o movimento de câmera que eles implicam e conta quantos outros pares concordam. Repete e fica com o melhor. Os que discordam são descartados. As contas estão em [visão clássica](visao-classica.md#ransac-achar-a-verdade-no-meio-dos-erros).
 - **Posicionar uma foto nova** a partir dos pontos 3D já conhecidos, problema chamado de *PnP*.
 
 O artigo do COLMAP mostra que a ordem importa. Um par inicial ruim pode condenar a reconstrução, e sem refinar com frequência ela "deriva" até não ter volta. Por isso o ajuste se repete a cada poucas fotos, e não só no fim.
@@ -156,4 +156,4 @@ Por isso vídeo com movimento pede uma etapa a mais: descobrir **quais pontos es
 - Wang et al., [DUSt3R](https://arxiv.org/abs/2312.14132) (2023), de onde vem a formulação por mapas de pontos.
 - Os números da cena foram calculados para esta página.
 
-**Próxima:** [modelos que enxergam](modelos-que-enxergam.md).
+**Próxima:** [visão clássica](visao-classica.md), que mostra como achar e casar os pontos.

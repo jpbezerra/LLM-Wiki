@@ -158,4 +158,4 @@ Um modelo que aprendeu a prever câmera e profundidade carrega, nos seus vetores
 - [DUSt3R](https://arxiv.org/abs/2312.14132), [VGGT](https://arxiv.org/abs/2503.11651), [VGGT-Ω](https://arxiv.org/abs/2605.15195) e [DPT](https://arxiv.org/abs/2103.13413).
 - A contagem de tokens vem do código do VGGT-Ω incluído no [repositório do CoWTracker2](https://github.com/facebookresearch/cowtracker2). Nele, 5 das 24 camadas entre quadros usam só registradores e câmera. O artigo arredonda para 25%.
 
-**Próxima:** [movimento: fluxo óptico e rastreamento](movimento.md).
+**Próxima:** [imagem e texto](imagem-e-texto.md).

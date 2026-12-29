@@ -122,7 +122,7 @@ O 63,4 do YOLO original e o 40,9 do YOLO26n **não são comparáveis**: mudaram 
 
 - **Câmera ao vivo, contagem, dispositivo pequeno**: YOLO, no menor tamanho que atenda.
 - **Classe que não existe nos conjuntos prontos**: ajuste fino com imagens suas.
-- **Achar qualquer coisa descrita em texto**: modelos de vocabulário aberto, como o [SAM 3](segmentacao.md#sam-3-clicar-virou-descrever).
+- **Achar qualquer coisa descrita em texto**: modelos de vocabulário aberto, como o [OWL-ViT](imagem-e-texto.md#da-imagem-inteira-para-as-regioes) e o [SAM 3](segmentacao.md#sam-3-clicar-virou-descrever).
 - **Precisa do contorno, e não da caixa**: [segmentação](segmentacao.md).
 
 ## Fontes
